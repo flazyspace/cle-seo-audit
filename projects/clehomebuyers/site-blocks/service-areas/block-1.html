@@ -1,0 +1,59 @@
+<!-- ============================================================
+     CLE HOME BUYERS | /service-areas | BLOCK 1 of 5: Intro (H1, breadcrumb, jump links) — dark
+     2026-11-10 [XX]: new page block (client request: area cards off the homepage).
+     Self-contained (own styles). Non-A2P. No JSON-LD. Copy reused from the live site.
+     Order on page: 1 Intro, 2 Neighborhood cards, 3 How we value + at a glance, 4 FAQ, 5 CTA
+     ============================================================ -->
+<div class="chb-hub">
+<style>
+.chb-hub{--d-bg1:#0B0A06;--d-bg2:#161209;--d-card:#221e10;--d-line:rgba(200,164,74,.22);--d-text:#F7F1E4;--d-soft:#d9d0bb;--d-mute:#a99f86;
+  --l-card:#fff;--l-ink:#0b0b0d;--l-text:#4f493f;--l-mute:#655f52;--l-line:rgba(212,166,42,.22);
+  --gold:#C8A44A;--gold-lt:#DFBE6A;--gold-dk:#9A7220;--gold-ink:#8a6306;
+  font-family:'DM Sans',Arial,Helvetica,sans-serif}
+.chb-hub *{box-sizing:border-box}
+:where(.chb-hub) a{color:inherit}
+.chb-hub a:focus-visible,.chb-hub button:focus-visible,.chb-hub summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.hub-band{padding:80px 20px;scroll-margin-top:100px}
+.hub-wrap{max-width:1200px;margin:0 auto}
+.hub-dark{background:linear-gradient(180deg,var(--d-bg1) 0%,var(--d-bg2) 100%);color:var(--d-text)}
+.hub-light{background:linear-gradient(180deg,#f7f3e8 0%,#fff 100%);color:var(--l-ink)}
+/* headings */
+.hub-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hub-pill i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#f0d470,var(--gold-dk))}
+.hub-dark .hub-pill{border:1px solid var(--d-line);color:var(--gold-lt);background:rgba(200,164,74,.08)}
+.hub-light .hub-pill{border:1px solid var(--l-line);color:var(--l-ink);background:#fff}
+:where(.chb-hub) h1{margin:18px 0 18px;font-size:clamp(32px,4.6vw,54px);line-height:1.07;font-weight:800;letter-spacing:-.02em;color:#fff;max-width:880px}
+:where(.chb-hub) h2{margin:14px 0 10px;font-size:clamp(26px,3vw,36px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hub-dark h2{color:#fff}
+.hub-light h2{color:var(--l-ink)}
+.hub-head{max-width:720px;margin-bottom:32px}
+.hub-head p{margin:0;font-size:16.5px;line-height:1.7}
+.hub-dark .hub-head p{color:var(--d-soft)}
+.hub-light .hub-head p{color:var(--l-mute)}
+:where(.chb-hub) h3{margin:0;font-size:19.5px;line-height:1.3;font-weight:700}
+/* intro */
+.hub-crumb{margin:0 0 26px;padding:0;list-style:none;display:flex;gap:8px;font-size:14px;color:var(--d-mute)}
+.hub-crumb li+li:before{content:"/";margin-right:8px;color:var(--d-mute)}
+.hub-crumb a{text-decoration:none;color:var(--d-soft)}
+.hub-crumb a:hover{color:var(--gold-lt)}
+.hub-lede{margin:0;max-width:760px;font-size:18px;line-height:1.7;color:var(--d-soft)}
+.hub-meta{margin:18px 0 0;font-size:14px;color:var(--d-mute)}
+.hub-jump{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.hub-jump a{display:inline-block;padding:10px 16px;border:1px solid var(--d-line);border-radius:10px;text-decoration:none;font-size:15px;font-weight:600;background:var(--d-card)}
+.hub-jump a:hover{border-color:var(--gold)}
+@media (max-width:640px){.hub-band{padding:56px 16px}}
+</style>
+<header class="hub-band hub-dark" id="service-areas">
+  <div class="hub-wrap">
+    <ol class="hub-crumb" aria-label="Breadcrumb">
+      <li><a href="https://clehomebuyers.com/">Home</a></li>
+      <li aria-current="page">Service Areas</li>
+    </ol>
+    <span class="hub-pill"><i></i>Cleveland Local Expertise</span>
+    <h1>Cleveland Neighborhoods We Buy Houses In</h1>
+    <p class="hub-lede">CLE Home Buyers purchases homes for cash in Tremont, Ohio City, Lakewood, Parma, Brook Park, and Brooklyn, Ohio. Each neighborhood has its own market dynamics — we use local data, not generic estimates, to give you an honest picture of what your home is worth and what makes sense for your situation.</p>
+    <p class="hub-meta">CLE Home Buyers · 3681 Green Road, Suite 306, Beachwood, OH 44122 · <a href="tel:+12167774150">(216) 777-4150</a></p>
+    <ul class="hub-jump" aria-label="Jump to a neighborhood"><li><a href="#area-tremont">Tremont</a></li><li><a href="#area-ohio-city">Ohio City</a></li><li><a href="#area-lakewood">Lakewood</a></li><li><a href="#area-parma">Parma</a></li><li><a href="#area-brook-park">Brook Park</a></li><li><a href="#area-brooklyn">Brooklyn</a></li><li><a href="#how-we-value">How we value</a></li><li><a href="#areas-faq">FAQ</a></li></ul>
+  </div>
+</header>
+</div>

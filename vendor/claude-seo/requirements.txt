@@ -1,0 +1,5 @@
+# Only what the 11 scripts in this folder need (installed by:  .\seo setup-python)
+requests>=2.32,<3
+urllib3>=2.2,<3
+beautifulsoup4>=4.12,<5
+lxml>=5,<7

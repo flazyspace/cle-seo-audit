@@ -1,0 +1,65 @@
+﻿<header class="chb-header" id="chb-header" role="banner">
+  <div class="chb-header-inner">
+
+    <a href="https://clehomebuyers.com/" class="chb-logo" aria-label="CLE Home Buyers — return to homepage">
+      <img
+        src="https://files.leadconnectorhq.com/file/6b0ae0a0927691569c752bf8/cle-logo-200.webp"
+        alt="CLE Home Buyers logo"
+        class="chb-logo-img"
+        width="200" height="146"
+        loading="eager"
+        decoding="async"
+      >
+      <div class="chb-logo-text">
+        <span class="chb-logo-name">CLE Home Buyers</span>
+      </div>
+    </a>
+
+    <nav class="chb-nav" aria-label="Main navigation">
+      <ul class="chb-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/" class="chb-nav-link">Home</a></li>
+        <li><a href="https://clehomebuyers.com/#how-it-works" class="chb-nav-link">How It Works</a></li>
+        <li><a href="https://clehomebuyers.com/#about" class="chb-nav-link">About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas" class="chb-nav-link">Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources" class="chb-nav-link">Educational Resources</a></li>
+        <li><a href="https://clehomebuyers.com/#market-hub" class="chb-nav-link">Market Hub</a></li>
+      </ul>
+    </nav>
+
+    <div class="chb-header-cta">
+      <button type="button" class="chb-header-btn chb-inner-open-modal" aria-label="Get a free cash offer for your Cleveland home">Get My Offer</button>
+    </div>
+
+    <button class="chb-hamburger" id="chb-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="chb-mobile-menu">
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+    </button>
+
+  </div>
+
+  <div class="chb-mobile-menu" id="chb-mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <div class="chb-mobile-logo-wrap">
+      <img
+        src="https://files.leadconnectorhq.com/file/6b0ae0a0927691569c752bf8/cle-logo-200.webp"
+        alt="CLE Home Buyers" class="chb-mobile-logo-img" width="200" height="146" loading="lazy">
+      <span class="chb-mobile-logo-name">CLE Home Buyers</span>
+    </div>
+    <nav aria-label="Mobile main navigation">
+      <ul class="chb-mobile-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">🏠</span>Home</a></li>
+        <li><a href="https://clehomebuyers.com/#how-it-works" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">⚙️</span>How It Works</a></li>
+        <li><a href="https://clehomebuyers.com/#about" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">👋</span>About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📍</span>Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📚</span>Educational Resources</a></li>
+        <li><a href="https://clehomebuyers.com/#market-hub" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📊</span>Market Hub</a></li>
+      </ul>
+      <div class="chb-mobile-cta-wrap">
+        <button type="button" class="chb-mobile-cta-btn chb-inner-open-modal" onclick="closeMobileMenu()">Get My Free Offer →</button>
+        <a href="tel:+12167774150" class="chb-mobile-phone">📞 (216) 777-4150</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="chb-backdrop" id="chb-backdrop" aria-hidden="true" onclick="closeMobileMenu()"></div>
+</header>

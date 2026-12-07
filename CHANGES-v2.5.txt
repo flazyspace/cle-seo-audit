@@ -1,0 +1,41 @@
+SEO toolkit v2.5 patch — Nov 20, 2026 · CLE Home Buyers
+Unzip over the toolkit folder (it only replaces the 4 files below; keys, tokens, reports untouched).
+
+  projects\clehomebuyers\ghl-scripts\ghl-fix-batch.js        v7
+  projects\clehomebuyers\image-kit\heavy-jpgs-to-webp.mjs    v2  (22 JPGs instead of 3)
+  projects\clehomebuyers\browser-scripts\cle-seo-check-full.js v5
+  seo.cmd                                                     help text only
+
+WHAT v7 DOES (SOP-1 step 5, SOP-3 steps 2–3, SOP-7 step 3, SOP-9 step 4)
+  1. Body links from words ALREADY on the page ("probate", "divorce", "vacant", "as-is", "best time to sell",
+     "traditional sale" …) → link to that page. No new words. Max 3 per page, max 5 per target.
+     Never in headings, FAQ, buttons, reviews/quotes, menus, Related boxes or A2P blocks.
+  2. width/height on images (SOP-3 step 3). Images whose CSS sets a fixed height are only listed.
+  3. The 19 remaining JPGs → WebP, once their URLs are filled in (step B below).
+  4. A dated comment in every changed block (SOP standing rule).
+  Tremont + Ohio City are not touched until 2026-12-15.
+
+ORDER
+  A. Images (optional but recommended first — one token job):
+       .\seo prep-images clehomebuyers                  downloads + converts the JPGs (sharp)
+       $env:GHL_PIT = "pit-…"                           NEW Private Integration, scope medias.write, typed here only
+       .\seo prep-images clehomebuyers --upload         uploads + fills the URLs into ghl-fix-batch.js
+       then delete that Private Integration in GHL.
+  B. Dry run in EACH website (Cle Home buyers, Cleveland City Pages, Marketing Hub):
+       .\seo run clehomebuyers ghl-fix-batch
+     Send the dry-run table to Claude/Sam: every new link shows its sentence, e.g. …in [probate], the executor…
+  C. Real run in each website:   .\seo run clehomebuyers ghl-fix-batch --real
+  D. Live check:                  .\seo live clehomebuyers      (v5 shows body links AND Related-box links)
+  E. Request indexing by hand for the changed pages.
+
+Backups: every block it changes is saved first (localStorage chbFixAll-v7:backup:<page>).
+
+NOTE: the dry run shares one link counter across the 3 websites (max 5 links per target page). To reset it before
+a fresh set of dry runs, in the builder console:  localStorage.removeItem("chbFixAll-v7:dry:links")
+The real run has its own counter (chbFixAll-v7:links).
+
+ALSO IN v2.5
+  .\seo speed clehomebuyers            PageSpeed for every sitemap page, mobile + desktop; speed.md shows SOP-3 PASS/FAIL
+                                       per page and a before/after column from the previous run. Run it now = baseline,
+                                       run it again after ghl-fix-batch v7 = comparison.
+  .\seo chrome Moh                     a named toolkit Chrome profile (chrome-profile-Moh\). Log in once; it remembers.

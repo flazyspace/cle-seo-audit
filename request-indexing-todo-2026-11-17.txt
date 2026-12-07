@@ -1,0 +1,86 @@
+REQUEST INDEXING — to-do (2026-11-17) · sc-domain:clehomebuyers.com
+Search Console allows only a few manual requests a day — do the top 10 today, the rest tomorrow.
+For each: open the link → wait for the inspection → "Request indexing" → wait for "Indexing requested".
+
+1. /sell-home-fast-lakewood
+   why:  NOT INDEXED — Crawled - currently not indexed
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=FJ0RYtcn_adcrndXwCCYgg&utm_medium=link&utm_source=api
+
+2. /sell-home-fast-brooklyn
+   why:  NOT INDEXED — Crawled - currently not indexed
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=nCHckMOVw6KXdl0tHZjZdg&utm_medium=link&utm_source=api
+
+3. /cleveland-housing-market-trends-2026
+   why:  NOT INDEXED — Crawled - currently not indexed
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=S2d1dNZkP-tXIsEQ9x4_HQ&utm_medium=link&utm_source=api
+
+4. /what-affects-home-value-in-cleveland
+   why:  NOT INDEXED — Crawled - currently not indexed
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=62eiMBuxbV907n6L1qNFUQ&utm_medium=link&utm_source=api
+
+5. /sell-home-fast-in-ohio-city
+   why:  indexed, but last crawl 2026-09-24 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=gggZxI2Hk4pPXr1Ungx51Q&utm_medium=link&utm_source=api
+
+6. /cash-vs-traditional-sale
+   why:  indexed, but last crawl 2026-10-20 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=mYeLMfXfTgixlwglHYObIQ&utm_medium=link&utm_source=api
+
+7. /cleveland-neighborhoods-growing-fastest
+   why:  indexed, but last crawl 2026-11-13 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=szP7Pc8qboVHmREn3_KfTg&utm_medium=link&utm_source=api
+
+8. /what-determines-your-home-value-in-cleveland
+   why:  indexed, but last crawl 2026-10-16 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=6keZGmwOVimPsqZPH_1xMQ&utm_medium=link&utm_source=api
+
+9. /how-to-sell-house-cleveland
+   why:  indexed, but last crawl 2026-10-20 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=f8NHlTTB3WzUtl5mcMkDCA&utm_medium=link&utm_source=api
+
+10. /how-long-do-homes-take-to-sell-in-cleveland
+   why:  indexed, but last crawl 2026-10-21 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=pQgXzGTcZ77Xy9xipMWJbA&utm_medium=link&utm_source=api
+
+
+── tomorrow ──
+
+11. /sell-house-as-is-cleveland
+   why:  indexed, but last crawl 2026-11-11 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=vnVCYRTokqeH9G4BNPnliQ&utm_medium=link&utm_source=api
+
+12. /sell-house-needs-repairs-cleveland
+   why:  indexed, but last crawl 2026-11-11 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=PEUw_NevfENe0sDv-Jkfeg&utm_medium=link&utm_source=api
+
+13. /sell-rental-property-cleveland
+   why:  indexed, but last crawl 2026-11-11 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=oVwu-FL_3oJnPo2U59ooaA&utm_medium=link&utm_source=api
+
+14. /sell-house-during-divorce-cleveland
+   why:  indexed, but last crawl 2026-11-11 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=NU90O9ZoCdY2G7u3QkZ8Xg&utm_medium=link&utm_source=api
+
+15. /best-time-to-sell-a-house-in-cleveland
+   why:  indexed, but last crawl 2026-11-11 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=DMMLK60TDp7GTBTfcHQByg&utm_medium=link&utm_source=api
+
+16. /sell-inherited-house-cleveland
+   why:  indexed, but last crawl 2026-11-13 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=E-3zfm75dAX3SDK0pYObyQ&utm_medium=link&utm_source=api
+
+17. /sell-house-foreclosure-cleveland
+   why:  indexed, but last crawl 2026-11-13 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=KHdaDAEiUJZZK0xL8-lUZg&utm_medium=link&utm_source=api
+
+18. /sell-probate-house-cleveland
+   why:  indexed, but last crawl 2026-11-13 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=Gb4ImP5G9y5jfJIZK6fDtA&utm_medium=link&utm_source=api
+
+19. /educational-resources
+   why:  indexed, but last crawl 2026-11-13 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=LNVIUkdZHy0wUPjV8C0E0g&utm_medium=link&utm_source=api
+
+20. /service-areas
+   why:  indexed, but last crawl 2026-11-14 is before our 2026-11-16 changes
+   link: https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=T86zLJ-EALrgiTsv38vqkw&utm_medium=link&utm_source=api

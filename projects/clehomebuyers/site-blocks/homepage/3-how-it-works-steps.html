@@ -1,0 +1,723 @@
+<!-- ============================================================
+     CLE HOME BUYERS | HOW IT WORKS / PROCESS SECTION
+     GHL Custom Code Block — paste as-is
+
+     2026-11-10 [XX]: DARK THEME added (override block at the end of the <style>) so the homepage
+        alternates light hero -> dark steps -> light reviews after the area cards moved off the page
+     2026-11-10 [XX]: REVIEWS MOVED OUT
+     ✅ Google Reviews section (cards, map card, footer) removed from this block;
+        it now lives in its own block right after the hero (reviews carousel)
+     ✅ Process section, form popup, script and HowTo schema unchanged
+
+     2026-11-07: GOOGLE MAP ADDED
+     ✅ Google Maps card (CLE Home Buyers GBP, 5.0 / 28 reviews) added
+        inside the Reviews section, under the 6 review cards
+     ✅ Review count 26 -> 28 (Google shows 28)
+     ✅ Process section, form popup, script and schema unchanged
+
+     2026-11-05: SCHEMA CLEANUP
+     ✅ Service + hasOfferCatalog/Offer microdata REMOVED — caused 4
+        validator errors ("Offer is not a valid target for hasOfferCatalog")
+     ✅ HowTo JSON-LD KEPT (validates with 0 errors)
+     ✅ All visible HTML, CSS, JS, and the Google Reviews section unchanged
+
+     PREVIOUS:
+     ✅ FAQPage JSON-LD removed (consolidated into master schema block)
+     ✅ Oct 29 2026: Google Reviews section added below the 4 steps
+     ============================================================ -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Sell Your House Fast in Cleveland with CLE Home Buyers",
+  "description": "CLE Home Buyers makes selling your Cleveland home simple. Here is the 4-step process: initial consultation, property review, receive your cash offer, and close on your schedule.",
+  "totalTime": "P14D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "0"
+  },
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "Property details and address"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Initial Consultation",
+      "text": "Contact CLE Home Buyers by phone at (216) 777-4150 or fill out the online form. We start with a no-pressure conversation to understand your situation, timeline, and basic property details. There is no obligation at this stage."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Property Review",
+      "text": "CLE Home Buyers evaluates your home using local Cleveland market data, recent comparable sales, and your property's condition. We look at your specific neighborhood — not just generic estimates — to determine a fair and honest value range."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Receive Your Cash Offer",
+      "text": "You receive a transparent, no-obligation cash offer with no hidden fees. We explain how we arrived at the number so you can compare it against other options. You are under no pressure to accept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Close on Your Terms",
+      "text": "If you accept, you choose the closing date. CLE Home Buyers can close in as little as 14 days or on a timeline that works for your schedule. There are no agent commissions, no closing costs charged to you, and no repairs required."
+    }
+  ]
+}
+</script>
+
+<section
+  id="how-it-works"
+  class="chb-process-section"
+  aria-labelledby="chb-process-heading"
+>
+
+  <div class="chb-process-wrap">
+
+    <div class="chb-process-header">
+      <span class="chb-process-eyebrow" aria-hidden="true">
+        <span class="chb-process-eyebrow-dot"></span>
+        Guided Selling Process
+      </span>
+
+      <h2 id="chb-process-heading">
+        How to Sell Your Cleveland Home — Our 4-Step Process
+      </h2>
+
+      <p>
+        Selling your home to CLE Home Buyers in Cleveland takes four simple steps: a no-pressure consultation, a local property review using real Cleveland data, a transparent cash offer, and a closing date you choose. No repairs required. No agent commissions. No hidden fees.
+      </p>
+    </div>
+
+    <div
+      class="chb-process-grid"
+      role="list"
+      aria-label="CLE Home Buyers 4-step selling process"
+    >
+
+      <!-- STEP 01 -->
+      <div class="chb-process-step" role="listitem">
+        <div class="chb-process-line" aria-hidden="true"></div>
+        <div class="chb-process-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M8 10.5H16M8 14H13.5M7 4H17C18.6569 4 20 5.34315 20 7V13C20 14.6569 18.6569 16 17 16H11L7 19V16C5.34315 16 4 14.6569 4 13V7C4 5.34315 5.34315 4 7 4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="chb-process-number" aria-label="Step 1 of 4">01</div>
+        <h3>Tell Us About Your Property</h3>
+        <p>Call us at <a href="tel:+12167774150" class="chb-inline-link">(216) 777-4150</a> or fill out our short form. We ask basic questions about your Cleveland property — no obligation, no pressure, and it takes less than two minutes.</p>
+      </div>
+
+      <!-- STEP 02 -->
+      <div class="chb-process-step" role="listitem">
+        <div class="chb-process-line" aria-hidden="true"></div>
+        <div class="chb-process-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M8 4.75H16M8 9.25H16M8 13.75H12.5M7 3H17C18.1046 3 19 3.89543 19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14.5 15.5L16 17L19 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="chb-process-number" aria-label="Step 2 of 4">02</div>
+        <h3>We Review Your Property</h3>
+        <p>We evaluate your home using local Cleveland market data, recent comparable sales in your neighborhood, and your property's current condition — not automated tools or generic estimates that miss local nuance.</p>
+      </div>
+
+      <!-- STEP 03 -->
+      <div class="chb-process-step" role="listitem">
+        <div class="chb-process-line" aria-hidden="true"></div>
+        <div class="chb-process-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M7 12.5L10.25 15.75L17 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="chb-process-number" aria-label="Step 3 of 4">03</div>
+        <h3>Receive Your Cash Offer</h3>
+        <p>You receive a transparent, no-obligation cash offer — with a clear explanation of how we reached the number. No hidden fees. No pressure to accept. Take the time you need to compare your options and decide what makes sense.</p>
+      </div>
+
+      <!-- STEP 04 -->
+      <div class="chb-process-step" role="listitem">
+        <div class="chb-process-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M8 7H16M8 11H16M8 15H13M7 4H17C18.1046 4 19 4.89543 19 6V18C19 19.1046 18.1046 20 17 20H7C5.89543 20 5 19.1046 5 18V6C5 4.89543 5.89543 4 7 4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15.5 17.5L17 19L20 16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="chb-process-number" aria-label="Step 4 of 4">04</div>
+        <h3>Close on Your Schedule</h3>
+        <p>You pick the closing date. We can close in as little as 14 days — or on a timeline that fits your schedule. No repairs needed before closing. No commissions deducted. The cash offer is what you receive.</p>
+      </div>
+
+    </div><!-- /.chb-process-grid -->
+
+    <div class="chb-process-cta-row">
+      <div class="chb-process-cta-text">
+        <p>Ready to see what your Cleveland home is worth? Fill out a quick form or call us directly — we'll walk you through every step, no pressure.</p>
+      </div>
+      <div class="chb-process-cta-btns">
+
+        <button
+          class="chb-proc-btn-primary chb-proc-open-modal"
+          type="button"
+          aria-label="Get your free Cleveland home valuation — fill out the form"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8 4.75H16M8 9.25H16M8 13.75H12.5M7 3H17C18.1046 3 19 3.89543 19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Get My Free Valuation
+        </button>
+
+        <a
+          class="chb-proc-btn-phone"
+          href="tel:+12167774150"
+          aria-label="Call CLE Home Buyers at (216) 777-4150"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.590l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.3.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.28.19 2.47.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z"/>
+          </svg>
+          (216) 777-4150
+        </a>
+
+      </div>
+    </div><!-- /.chb-process-cta-row -->
+
+  </div><!-- /.chb-process-wrap -->
+</section>
+
+<div
+  class="chb-proc-modal"
+  id="chbProcModal"
+  hidden
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="chbProcModalTitle"
+>
+  <div class="chb-proc-modal-bg" data-proc-close aria-hidden="true"></div>
+  <div class="chb-proc-modal-box">
+
+    <div class="chb-proc-modal-head">
+      <h2 id="chbProcModalTitle">Get Your Free Home Valuation</h2>
+      <button
+        class="chb-proc-modal-close"
+        id="chbProcModalClose"
+        type="button"
+        aria-label="Close valuation form"
+      >
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="chb-proc-modal-body">
+      <iframe
+        src="https://link.apisystem.tech/widget/form/SbbW9LzLdT16kXYhlzXa"
+        title="CLE Home Buyers Free Home Valuation Form — Cleveland, Ohio"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen"
+      ></iframe>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  .chb-process-section,
+  .chb-process-section *,
+  .chb-process-section *::before,
+  .chb-process-section *::after,
+  .chb-proc-modal,
+  .chb-proc-modal *,
+  .chb-proc-modal *::before,
+  .chb-proc-modal *::after {
+    box-sizing: border-box;
+  }
+
+  .chb-process-section {
+    --chb-process-black:      #0b0b0d;
+    --chb-process-gold:       #d4a62a;
+    --chb-process-gold-dark:  #a87908;
+    --chb-process-gold-light: #f0d470;
+    --chb-process-ivory:      #f7f3e8;
+    --chb-process-cream:      #fcfaf3;
+    --chb-process-white:      #ffffff;
+    --chb-process-text:       #1a1a1c;
+    --chb-process-text-soft:  #655f52;
+    --chb-process-line:       rgba(212,166,42,0.16);
+    --chb-process-shadow-md:  0 14px 34px rgba(0,0,0,0.06);
+    --chb-process-shadow-lg:  0 20px 44px rgba(0,0,0,0.09);
+    --chb-process-radius-lg:  22px;
+    --chb-process-radius-md:  18px;
+    --chb-process-container:  1240px;
+    --chb-ease:               260ms ease;
+
+    position: relative;
+    width: 100%;
+    padding: 84px 20px;
+    background: linear-gradient(180deg, #ffffff 0%, #f7f3e8 100%);
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .chb-process-section::before {
+    content: "";
+    position: absolute;
+    left: -120px; bottom: -120px;
+    width: 320px; height: 320px;
+    border-radius: 999px;
+    background: radial-gradient(circle, rgba(212,166,42,0.12), transparent);
+    pointer-events: none;
+  }
+
+  .chb-process-wrap {
+    position: relative;
+    max-width: var(--chb-process-container);
+    margin: 0 auto;
+  }
+
+  .chb-process-header {
+    max-width: 760px;
+    margin: 0 auto 48px;
+    text-align: center;
+  }
+
+  .chb-process-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding: 9px 14px;
+    border: 1px solid var(--chb-process-line);
+    border-radius: 999px;
+    background: rgba(255,255,255,0.94);
+    color: var(--chb-process-black);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+  }
+
+  .chb-process-eyebrow-dot {
+    width: 8px; height: 8px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--chb-process-gold-light), var(--chb-process-gold-dark));
+    box-shadow: 0 0 0 6px rgba(212,166,42,0.12);
+    flex: 0 0 auto;
+  }
+
+  .chb-process-header h2 {
+    margin: 0 0 14px;
+    color: var(--chb-process-black);
+    font-size: clamp(28px, 3.8vw, 46px);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  .chb-process-header p {
+    margin: 0;
+    color: var(--chb-process-text-soft);
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: 500;
+  }
+
+  .chb-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 24px;
+    position: relative;
+  }
+
+  .chb-process-step {
+    position: relative;
+    min-height: 286px;
+    padding: 30px 24px 28px;
+    border-radius: var(--chb-process-radius-lg);
+    background: linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(252,250,243,0.98) 100%);
+    border: 1px solid rgba(212,166,42,0.14);
+    box-shadow: var(--chb-process-shadow-md);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  .chb-process-step:hover,
+  .chb-process-step:focus-within {
+    transform: translateY(-4px);
+    box-shadow: var(--chb-process-shadow-lg);
+    border-color: rgba(212,166,42,0.26);
+  }
+
+  .chb-process-line {
+    position: absolute;
+    top: 53px; right: -24px;
+    width: 24px; height: 1px;
+    background: linear-gradient(90deg, rgba(212,166,42,0.28), rgba(212,166,42,0.05));
+    z-index: 2;
+  }
+  .chb-process-step:last-child .chb-process-line { display: none; }
+
+  .chb-process-icon {
+    width: 62px; height: 62px;
+    margin-bottom: 18px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #fffdf7 0%, #f7f0da 100%);
+    border: 1px solid rgba(212,166,42,0.16);
+    color: var(--chb-process-gold-dark);
+    box-shadow: 0 10px 22px rgba(212,166,42,0.12);
+  }
+  .chb-process-icon svg { width: 28px; height: 28px; display: block; }
+
+  .chb-process-number {
+    margin-bottom: 12px;
+    color: #8a7a4d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+  }
+
+  .chb-process-step h3 {
+    margin: 0 0 12px;
+    color: var(--chb-process-black);
+    font-size: 20px;
+    line-height: 1.28;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .chb-process-step p {
+    margin: 0;
+    color: var(--chb-process-text-soft);
+    font-size: 15px;
+    line-height: 1.75;
+    font-weight: 500;
+  }
+
+  .chb-inline-link {
+    color: var(--chb-process-gold-dark);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(212,166,42,0.3);
+    transition: color var(--chb-ease), border-color var(--chb-ease);
+  }
+  .chb-inline-link:hover { color: var(--chb-process-gold); border-color: var(--chb-process-gold); }
+
+  .chb-process-cta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-top: 48px;
+    padding: 36px 40px;
+    border-radius: var(--chb-process-radius-lg);
+    background: linear-gradient(135deg, rgba(255,255,255,0.98), rgba(252,250,243,0.98));
+    border: 1px solid rgba(212,166,42,0.18);
+    box-shadow: var(--chb-process-shadow-md);
+  }
+
+  .chb-process-cta-text { flex: 1; min-width: 220px; }
+  .chb-process-cta-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--chb-process-text-soft);
+    font-weight: 500;
+  }
+
+  .chb-process-cta-btns {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+  }
+
+  .chb-proc-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 52px;
+    padding: 0 26px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #f0d470 0%, #d4a62a 50%, #a87908 100%);
+    border: 1px solid rgba(212,166,42,0.3);
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 10px 26px rgba(212,166,42,0.3);
+    transition: transform var(--chb-ease), box-shadow var(--chb-ease), filter var(--chb-ease);
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .chb-proc-btn-primary:hover,
+  .chb-proc-btn-primary:focus-visible {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+    box-shadow: 0 14px 32px rgba(212,166,42,0.38);
+    outline: none;
+  }
+  .chb-proc-btn-primary:active { transform: translateY(0); filter: brightness(0.96); }
+  .chb-proc-btn-primary:focus-visible { outline: 2px solid #f0d470; outline-offset: 2px; }
+
+  .chb-proc-btn-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 52px;
+    padding: 0 22px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.9);
+    border: 1.5px solid rgba(212,166,42,0.28);
+    color: #1a1a1c;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    transition: transform var(--chb-ease), border-color var(--chb-ease), color var(--chb-ease), background var(--chb-ease), box-shadow var(--chb-ease);
+  }
+  .chb-proc-btn-phone svg { color: #a87908; flex-shrink: 0; transition: color var(--chb-ease); }
+  .chb-proc-btn-phone:hover,
+  .chb-proc-btn-phone:focus-visible {
+    transform: translateY(-2px);
+    border-color: #d4a62a;
+    color: #a87908;
+    background: #fffdf4;
+    box-shadow: 0 10px 24px rgba(212,166,42,0.14);
+    outline: none;
+  }
+  .chb-proc-btn-phone:active { transform: translateY(0); background: #fff8e6; }
+  .chb-proc-btn-phone:focus-visible { outline: 2px solid #f0d470; outline-offset: 2px; }
+
+  .chb-proc-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100002;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .chb-proc-modal[hidden] { display: none !important; }
+
+  .chb-proc-modal-bg {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    cursor: pointer;
+  }
+
+  .chb-proc-modal-box {
+    position: relative;
+    z-index: 1;
+    width: min(96vw, 820px);
+    height: min(88vh, 760px);
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 28px 80px rgba(0,0,0,0.32);
+    display: flex;
+    flex-direction: column;
+    animation: chbProcModalIn 0.3s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  @keyframes chbProcModalIn {
+    from { opacity: 0; transform: translateY(24px) scale(0.97); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  .chb-proc-modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+    padding: 12px 52px;
+    background: #fffdf8;
+    border-bottom: 1px solid rgba(212,166,42,0.2);
+    flex: 0 0 auto;
+    position: relative;
+  }
+  .chb-proc-modal-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #0b0b0d;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .chb-proc-modal-close {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px; height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(212,166,42,0.25);
+    border-radius: 50%;
+    background: #fff;
+    color: #0b0b0d;
+    cursor: pointer;
+    transition: background var(--chb-ease), border-color var(--chb-ease);
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .chb-proc-modal-close:hover { background: #fdf6e3; border-color: #d4a62a; }
+  .chb-proc-modal-close:focus-visible { outline: 2px solid #f0d470; outline-offset: 2px; }
+
+  .chb-proc-modal-body { flex: 1 1 auto; overflow: hidden; }
+  .chb-proc-modal-body iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+  @media (max-width: 1100px) {
+    .chb-process-grid {
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 20px;
+    }
+    .chb-process-line { display: none; }
+    .chb-process-step { min-height: 250px; }
+  }
+
+  @media (max-width: 860px) {
+    .chb-process-cta-row {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 28px 24px;
+      gap: 20px;
+    }
+    .chb-process-cta-btns {
+      width: 100%;
+      flex-direction: column;
+    }
+    .chb-proc-btn-primary,
+    .chb-proc-btn-phone {
+      width: 100%;
+      justify-content: center;
+    }
+    .chb-process-step:hover {
+      transform: none;
+      box-shadow: var(--chb-process-shadow-md);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .chb-process-section { padding: 58px 16px; }
+    .chb-process-header { margin: 0 0 32px; text-align: left; }
+    .chb-process-header h2 { font-size: 28px; }
+    .chb-process-header p { font-size: 15.5px; line-height: 1.7; }
+    .chb-process-grid { grid-template-columns: 1fr; gap: 16px; }
+    .chb-process-step {
+      min-height: auto;
+      padding: 24px 20px;
+      border-radius: var(--chb-process-radius-md);
+    }
+    .chb-process-icon { width: 56px; height: 56px; border-radius: 16px; margin-bottom: 16px; }
+    .chb-process-icon svg { width: 24px; height: 24px; }
+    .chb-process-step h3 { font-size: 19px; margin-bottom: 10px; }
+    .chb-process-step p { font-size: 14.5px; line-height: 1.7; }
+    .chb-process-cta-text p { font-size: 15px; }
+  }
+
+  @media (max-width: 480px) {
+    .chb-process-section { padding: 50px 14px; }
+    .chb-process-header h2 { font-size: 26px; }
+    .chb-process-eyebrow,
+    .chb-process-number { font-size: 11px; }
+    .chb-proc-btn-primary,
+    .chb-proc-btn-phone { font-size: 14px; min-height: 48px; }
+    .chb-proc-modal-box { border-radius: 14px; }
+    .chb-proc-modal-head h2 { font-size: 16px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .chb-process-step,
+    .chb-proc-btn-primary,
+    .chb-proc-btn-phone,
+    .chb-proc-modal-close {
+      transition: none !important;
+    }
+    .chb-proc-modal-box { animation: none; }
+  }
+
+  /* ── 2026-11-10: DARK THEME (homepage rhythm: light hero -> dark steps -> light reviews).
+        Overrides only; remove this block to go back to the light version. Popup form stays light. ── */
+  .chb-process-section{background:linear-gradient(180deg,#0B0A06 0%,#161209 100%)}
+  .chb-process-section::before{background:radial-gradient(circle,rgba(200,164,74,.14),transparent)}
+  .chb-process-eyebrow{background:rgba(200,164,74,.08);border-color:rgba(200,164,74,.28);color:#DFBE6A;box-shadow:none}
+  .chb-process-header h2{color:#fff}
+  .chb-process-header p{color:#d9d0bb}
+  .chb-process-step{background:linear-gradient(180deg,#221e10 0%,#1b1709 100%);border-color:rgba(200,164,74,.22);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+  .chb-process-step:hover,.chb-process-step:focus-within{border-color:rgba(200,164,74,.55);box-shadow:0 20px 44px rgba(0,0,0,.45)}
+  .chb-process-line{background:linear-gradient(90deg,rgba(200,164,74,.5),rgba(200,164,74,.08))}
+  .chb-process-icon{background:linear-gradient(180deg,#2c2611 0%,#1f1b0c 100%);border-color:rgba(200,164,74,.3);color:#DFBE6A;box-shadow:0 10px 22px rgba(0,0,0,.3)}
+  .chb-process-number{color:#c9b27a}
+  .chb-process-step h3{color:#fff}
+  .chb-process-step p{color:#cfc6b0}
+  .chb-process-section .chb-inline-link{color:#DFBE6A;border-bottom-color:rgba(223,190,106,.45)}
+  .chb-process-section .chb-inline-link:hover{color:#f0d470;border-color:#f0d470}
+  .chb-process-cta-row{background:linear-gradient(135deg,#2a2412,#161209);border-color:rgba(200,164,74,.45);box-shadow:none}
+  .chb-process-cta-text p{color:#d9d0bb}
+  .chb-process-section .chb-proc-btn-phone{background:transparent;border-color:rgba(200,164,74,.45);color:#F7F1E4}
+  .chb-process-section .chb-proc-btn-phone:hover{border-color:#DFBE6A;color:#fff}
+</style>
+
+<script>
+(function () {
+  'use strict';
+
+  var modal    = document.getElementById('chbProcModal');
+  var closeBtn = document.getElementById('chbProcModalClose');
+  var openBtns = document.querySelectorAll('.chb-proc-open-modal');
+  var prevOver = '';
+
+  function openModal() {
+    if (!modal) return;
+    prevOver = document.body.style.overflow;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { if (closeBtn) closeBtn.focus(); }, 60);
+  }
+
+  function closeModal() {
+    if (!modal) return;
+    modal.hidden = true;
+    document.body.style.overflow = prevOver;
+  }
+
+  openBtns.forEach(function (btn) { btn.addEventListener('click', openModal); });
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.getAttribute('data-proc-close') !== null) closeModal();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && modal && !modal.hidden) closeModal();
+  });
+
+})();
+</script>

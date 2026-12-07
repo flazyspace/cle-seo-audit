@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://clehomebuyers.com/educational-resources#page",
+  "url": "https://clehomebuyers.com/educational-resources",
+  "name": "Cleveland Home Selling Guides & Local Market Insights",
+  "description": "Free guides for Cleveland home sellers: selling options, home value, cash vs. traditional sale, market updates and neighborhood guides.",
+  "inLanguage": "en-US",
+  "dateModified": "2026-11-10",
+  "publisher": { "@id": "https://clehomebuyers.com/#business" },
+  "about": { "@id": "https://clehomebuyers.com/#business" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clehomebuyers.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Educational Resources", "item": "https://clehomebuyers.com/educational-resources" }
+    ]
+  }
+}

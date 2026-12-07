@@ -1,0 +1,805 @@
+{
+  "site": "https://clehomebuyers.com",
+  "at": "2026-11-17T15:23:50.891Z",
+  "checkOnly": false,
+  "bing": {},
+  "google": {
+    "sitemap": {
+      "submitted": true,
+      "status": {
+        "path": "https://clehomebuyers.com/sitemap.xml",
+        "lastSubmitted": "2026-11-17T15:23:55.887Z",
+        "isPending": true,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-11-17T14:45:19.671Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "26",
+            "indexed": "0"
+          }
+        ]
+      }
+    },
+    "inspect": {
+      "https://clehomebuyers.com": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=xOF84t_vnUVrETlqFER98g&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-16T18:14:15Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com",
+            "userCanonical": "https://clehomebuyers.com/",
+            "referringUrls": [
+              "https://clehomebuyers.com/what-affects-home-value-in-cleveland",
+              "https://agmermer.pro/7b9608f94777e50a20a45b9ed2b163a7-domains.html"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/how-to-sell-house-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=f8NHlTTB3WzUtl5mcMkDCA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-20T17:52:43Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/how-to-sell-house-cleveland",
+            "userCanonical": "https://clehomebuyers.com/how-to-sell-house-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/what-determines-your-home-value-in-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=6keZGmwOVimPsqZPH_1xMQ&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-16T03:17:51Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/what-determines-your-home-value-in-cleveland",
+            "userCanonical": "https://clehomebuyers.com/what-determines-your-home-value-in-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/cash-vs-traditional-sale": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=mYeLMfXfTgixlwglHYObIQ&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-20T19:07:48Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/cash-vs-traditional-sale",
+            "userCanonical": "https://clehomebuyers.com/cash-vs-traditional-sale",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-house-as-is-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=vnVCYRTokqeH9G4BNPnliQ&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-11T17:53:35Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-house-as-is-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-inherited-house-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=E-3zfm75dAX3SDK0pYObyQ&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-13T14:07:44Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-inherited-house-cleveland",
+            "userCanonical": "https://clehomebuyers.com/sell-inherited-house-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-house-needs-repairs-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=PEUw_NevfENe0sDv-Jkfeg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-11T18:55:07Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-house-needs-repairs-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          },
+          "richResultsResult": {
+            "verdict": "PASS",
+            "detectedItems": [
+              {
+                "richResultType": "Breadcrumbs",
+                "items": [
+                  {
+                    "name": "Unnamed item"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-house-foreclosure-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=KHdaDAEiUJZZK0xL8-lUZg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-13T14:09:45Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-house-foreclosure-cleveland",
+            "userCanonical": "https://clehomebuyers.com/sell-house-foreclosure-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-rental-property-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=oVwu-FL_3oJnPo2U59ooaA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-11T18:34:36Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-rental-property-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          },
+          "richResultsResult": {
+            "verdict": "PASS",
+            "detectedItems": [
+              {
+                "richResultType": "Breadcrumbs",
+                "items": [
+                  {
+                    "name": "Unnamed item"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-probate-house-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=Gb4ImP5G9y5jfJIZK6fDtA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-13T14:09:45Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-probate-house-cleveland",
+            "userCanonical": "https://clehomebuyers.com/sell-probate-house-cleveland",
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-house-during-divorce-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=NU90O9ZoCdY2G7u3QkZ8Xg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-11T19:08:24Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-house-during-divorce-cleveland",
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-vacant-house-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=B7oF2LOUipr4FYAZPy1WBA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-16T21:22:47Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-vacant-house-cleveland",
+            "userCanonical": "https://clehomebuyers.com/sell-vacant-house-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/educational-resources": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=LNVIUkdZHy0wUPjV8C0E0g&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-13T14:09:45Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/educational-resources",
+            "userCanonical": "https://clehomebuyers.com/educational-resources",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          },
+          "richResultsResult": {
+            "verdict": "PASS",
+            "detectedItems": [
+              {
+                "richResultType": "Breadcrumbs",
+                "items": [
+                  {
+                    "name": "Unnamed item"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "https://clehomebuyers.com/service-areas": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=T86zLJ-EALrgiTsv38vqkw&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-14T04:05:19Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/service-areas",
+            "userCanonical": "https://clehomebuyers.com/service-areas",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          },
+          "richResultsResult": {
+            "verdict": "PASS",
+            "detectedItems": [
+              {
+                "richResultType": "Breadcrumbs",
+                "items": [
+                  {
+                    "name": "Unnamed item"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-house-fast-tremont": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=UMuooMgHjNS2OtWR73869w&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-16T10:14:22Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-house-fast-tremont",
+            "referringUrls": [
+              "https://clehomebuyers.com/educational-resources",
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-home-fast-lakewood": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=FJ0RYtcn_adcrndXwCCYgg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "Crawled - currently not indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-08-08T22:05:58Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-home-fast-lakewood",
+            "userCanonical": "https://clehomebuyers.com/sell-home-fast-lakewood",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-home-fast-in-ohio-city": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=gggZxI2Hk4pPXr1Ungx51Q&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-09-24T07:38:56Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-home-fast-in-ohio-city",
+            "userCanonical": "https://clehomebuyers.com/sell-home-fast-in-ohio-city",
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          },
+          "richResultsResult": {
+            "verdict": "PASS",
+            "detectedItems": [
+              {
+                "richResultType": "Breadcrumbs",
+                "items": [
+                  {
+                    "name": "Unnamed item"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-home-fast-brook-park": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=02eQH76WOavx9QBQwkFkJw&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-16T19:29:15Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-home-fast-brook-park",
+            "userCanonical": "https://clehomebuyers.com/sell-home-fast-brook-park",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-home-fast-brooklyn": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=nCHckMOVw6KXdl0tHZjZdg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "Crawled - currently not indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-18T17:16:59Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-home-fast-brooklyn",
+            "userCanonical": "https://clehomebuyers.com/sell-home-fast-brooklyn",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/sell-home-fast-parma": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=I-H-dOyS-m-t25OyOsArdA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-16T04:00:25Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/sell-home-fast-parma",
+            "userCanonical": "https://clehomebuyers.com/sell-home-fast-parma",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/cleveland-housing-market-trends-2026": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=S2d1dNZkP-tXIsEQ9x4_HQ&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "Crawled - currently not indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-20T20:22:46Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/cleveland-housing-market-trends-2026",
+            "userCanonical": "https://clehomebuyers.com/cleveland-housing-marketing-trends-2026",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=pQgXzGTcZ77Xy9xipMWJbA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-21T14:11:41Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland",
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          },
+          "richResultsResult": {
+            "verdict": "PASS",
+            "detectedItems": [
+              {
+                "richResultType": "Breadcrumbs",
+                "items": [
+                  {
+                    "name": "Unnamed item"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=DMMLK60TDp7GTBTfcHQByg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-11T05:19:55Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland",
+            "userCanonical": "https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland",
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=szP7Pc8qboVHmREn3_KfTg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-11-13T19:05:36Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest",
+            "userCanonical": "https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      "https://clehomebuyers.com/what-affects-home-value-in-cleveland": {
+        "inspectionResult": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:clehomebuyers.com&id=62eiMBuxbV907n6L1qNFUQ&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "Crawled - currently not indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-07-23T17:20:10Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://clehomebuyers.com/what-affects-home-value-in-cleveland",
+            "userCanonical": "https://clehomebuyers.com/what-affects-home-value-in-cleveland",
+            "sitemap": [
+              "https://clehomebuyers.com/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://clehomebuyers.com/"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      }
+    },
+    "account": "dom@yomarketingco.com"
+  },
+  "pages": [
+    {
+      "url": "https://clehomebuyers.com",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/how-to-sell-house-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/what-determines-your-home-value-in-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/cash-vs-traditional-sale",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-house-as-is-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-inherited-house-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-house-needs-repairs-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-house-foreclosure-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-rental-property-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-probate-house-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-house-during-divorce-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-vacant-house-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/educational-resources",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/service-areas",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-house-fast-tremont",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-home-fast-lakewood",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-home-fast-in-ohio-city",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-home-fast-brook-park",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-home-fast-brooklyn",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/sell-home-fast-parma",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://clehomebuyers.com/cleveland-housing-market-trends-2026",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://clehomebuyers.com/what-affects-home-value-in-cleveland",
+      "lastmod": "2026-11-16"
+    }
+  ]
+}

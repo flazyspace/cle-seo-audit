@@ -1,0 +1,94 @@
+<!-- ============================================================
+     CLE HOME BUYERS | /educational-resources | BLOCK 2 of 7: Seller guides — light
+     2026-11-10 [XX]: new page block. Self-contained (own styles). Non-A2P. No JSON-LD.
+     Order on page: 1 Intro, 2 Guides, 3 Situations, 4 Market, 5 Neighborhoods, 6 FAQ, 7 CTA
+     ============================================================ -->
+<div class="chb-hub">
+<style>
+.chb-hub{--d-bg1:#0B0A06;--d-bg2:#161209;--d-card:#221e10;--d-line:rgba(200,164,74,.22);--d-text:#F7F1E4;--d-soft:#d9d0bb;--d-mute:#a99f86;
+  --l-card:#fff;--l-ink:#0b0b0d;--l-text:#4f493f;--l-mute:#655f52;--l-line:rgba(212,166,42,.22);
+  --gold:#C8A44A;--gold-lt:#DFBE6A;--gold-dk:#9A7220;--gold-ink:#8a6306;
+  font-family:'DM Sans',Arial,Helvetica,sans-serif}
+.chb-hub *{box-sizing:border-box}
+:where(.chb-hub) a{color:inherit}
+.chb-hub a:focus-visible,.chb-hub button:focus-visible,.chb-hub summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.hub-band{padding:80px 20px;scroll-margin-top:100px}
+.hub-wrap{max-width:1200px;margin:0 auto}
+.hub-dark{background:linear-gradient(180deg,var(--d-bg1) 0%,var(--d-bg2) 100%);color:var(--d-text)}
+.hub-light{background:linear-gradient(180deg,#f7f3e8 0%,#fff 100%);color:var(--l-ink)}
+/* headings */
+.hub-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hub-pill i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#f0d470,var(--gold-dk))}
+.hub-dark .hub-pill{border:1px solid var(--d-line);color:var(--gold-lt);background:rgba(200,164,74,.08)}
+.hub-light .hub-pill{border:1px solid var(--l-line);color:var(--l-ink);background:#fff}
+:where(.chb-hub) h1{margin:18px 0 18px;font-size:clamp(32px,4.6vw,54px);line-height:1.07;font-weight:800;letter-spacing:-.02em;color:#fff;max-width:880px}
+:where(.chb-hub) h2{margin:14px 0 10px;font-size:clamp(26px,3vw,36px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hub-dark h2{color:#fff}
+.hub-light h2{color:var(--l-ink)}
+.hub-head{max-width:720px;margin-bottom:32px}
+.hub-head p{margin:0;font-size:16.5px;line-height:1.7}
+.hub-dark .hub-head p{color:var(--d-soft)}
+.hub-light .hub-head p{color:var(--l-mute)}
+:where(.chb-hub) h3{margin:0;font-size:19.5px;line-height:1.3;font-weight:700}
+/* card grids */
+.hub-grid{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hub-card{display:flex;flex-direction:column;gap:12px;padding:26px 24px;border-radius:18px;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.hub-dark .hub-card{background:var(--d-card);border:1px solid var(--d-line)}
+.hub-light .hub-card{background:var(--l-card);border:1px solid var(--l-line);border-top:3px solid var(--gold);box-shadow:0 14px 32px rgba(0,0,0,.06)}
+a.hub-card:hover{transform:translateY(-2px)}
+.hub-dark a.hub-card:hover{border-color:var(--gold)}
+.hub-light a.hub-card:hover{box-shadow:0 18px 40px rgba(0,0,0,.1)}
+.hub-dark .hub-card h3{color:#fff}
+.hub-light .hub-card h3{color:var(--l-ink)}
+.hub-card p{margin:0;font-size:15.5px;line-height:1.68}
+.hub-dark .hub-card p{color:#cfc6b0}
+.hub-light .hub-card p{color:var(--l-text)}
+.hub-card ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.6}
+.hub-light .hub-card ul{color:var(--l-mute)}
+.hub-tag{align-self:flex-start;font-size:13px;font-weight:700}
+.hub-dark .hub-tag{color:var(--gold-lt)}
+.hub-light .hub-tag{color:var(--gold-ink)}
+.hub-go{margin-top:auto;padding-top:8px;font-size:15px;font-weight:700}
+.hub-dark .hub-go{color:var(--gold-lt)}
+.hub-light .hub-go{color:var(--gold-ink)}
+.hub-feature{grid-column:span 2}
+.hub-light .hub-feature{background:linear-gradient(135deg,#fffaf0,#fff)}
+.hub-feature h3{font-size:24px}
+@media (max-width:980px){.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.hub-band{padding:56px 16px}.hub-grid{grid-template-columns:1fr}.hub-feature{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){.hub-card{transition:none}a.hub-card:hover{transform:none}}
+</style>
+<!-- 2. SELLER GUIDES (light) -->
+<section class="hub-band hub-light" id="seller-guides" aria-labelledby="hub-guides">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Start here</span>
+      <h2 id="hub-guides">Start here: Cleveland seller guides</h2>
+      <p>Most Cleveland sellers start with the same three questions: which way to sell, what the house is really worth, and whether a cash sale or a listing makes more sense.</p>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card" href="https://clehomebuyers.com/how-to-sell-house-cleveland">
+        <span class="hub-tag">📋 Seller Guide</span>
+        <h3>How to Sell a House in Cleveland (2026 Complete Guide)</h3>
+        <p>Cleveland homeowners have two main paths: list with an agent or sell directly for cash. The right choice depends on your home’s condition, your timeline, and how much uncertainty you’re willing to manage.</p>
+        <ul><li>Traditional listing vs. direct cash sale — side by side</li><li>What Cleveland buyers expect in 2026</li><li>How to avoid the most costly seller mistakes</li></ul>
+        <span class="hub-go">Read the full guide</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/what-determines-your-home-value-in-cleveland">
+        <span class="hub-tag">💰 Home Value</span>
+        <h3>What Determines Your Home Value in Cleveland?</h3>
+        <p>Home value in Cleveland is driven by five factors: property condition, neighborhood demand, recent comparable sales, your pricing strategy, and the type of buyer you attract.</p>
+        <ul><li>The 5 core value drivers in Cleveland’s market</li><li>Why Zillow and online estimates are often wrong</li><li>How buyers actually calculate what to offer</li></ul>
+        <span class="hub-go">Read the full guide</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/cash-vs-traditional-sale">
+        <span class="hub-tag">⚖️ Compare Options</span>
+        <h3>Cash vs. Traditional Sale — What’s Better for Cleveland Homeowners?</h3>
+        <p>A traditional sale can maximize price if your home is move-in ready and you can wait 30 to 90 days. A cash sale is better when speed, certainty, or condition matters more than squeezing the top dollar.</p>
+        <ul><li>Speed vs. maximum sale price — real trade-offs</li><li>Agent commissions, repairs, and hidden costs</li><li>Which path fits your goals and timeline</li></ul>
+        <span class="hub-go">Read the full guide</span>
+      </a>
+    </div>
+  </div>
+</section>
+</div>

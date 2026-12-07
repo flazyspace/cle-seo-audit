@@ -1,0 +1,103 @@
+<!-- ============================================================
+     CLE HOME BUYERS | /educational-resources | BLOCK 4 of 7: Market updates — light
+     2026-11-10 [XX]: new page block. Self-contained (own styles). Non-A2P. No JSON-LD.
+     Order on page: 1 Intro, 2 Guides, 3 Situations, 4 Market, 5 Neighborhoods, 6 FAQ, 7 CTA
+     ============================================================ -->
+<div class="chb-hub">
+<style>
+.chb-hub{--d-bg1:#0B0A06;--d-bg2:#161209;--d-card:#221e10;--d-line:rgba(200,164,74,.22);--d-text:#F7F1E4;--d-soft:#d9d0bb;--d-mute:#a99f86;
+  --l-card:#fff;--l-ink:#0b0b0d;--l-text:#4f493f;--l-mute:#655f52;--l-line:rgba(212,166,42,.22);
+  --gold:#C8A44A;--gold-lt:#DFBE6A;--gold-dk:#9A7220;--gold-ink:#8a6306;
+  font-family:'DM Sans',Arial,Helvetica,sans-serif}
+.chb-hub *{box-sizing:border-box}
+:where(.chb-hub) a{color:inherit}
+.chb-hub a:focus-visible,.chb-hub button:focus-visible,.chb-hub summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.hub-band{padding:80px 20px;scroll-margin-top:100px}
+.hub-wrap{max-width:1200px;margin:0 auto}
+.hub-dark{background:linear-gradient(180deg,var(--d-bg1) 0%,var(--d-bg2) 100%);color:var(--d-text)}
+.hub-light{background:linear-gradient(180deg,#f7f3e8 0%,#fff 100%);color:var(--l-ink)}
+/* headings */
+.hub-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hub-pill i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#f0d470,var(--gold-dk))}
+.hub-dark .hub-pill{border:1px solid var(--d-line);color:var(--gold-lt);background:rgba(200,164,74,.08)}
+.hub-light .hub-pill{border:1px solid var(--l-line);color:var(--l-ink);background:#fff}
+:where(.chb-hub) h1{margin:18px 0 18px;font-size:clamp(32px,4.6vw,54px);line-height:1.07;font-weight:800;letter-spacing:-.02em;color:#fff;max-width:880px}
+:where(.chb-hub) h2{margin:14px 0 10px;font-size:clamp(26px,3vw,36px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hub-dark h2{color:#fff}
+.hub-light h2{color:var(--l-ink)}
+.hub-head{max-width:720px;margin-bottom:32px}
+.hub-head p{margin:0;font-size:16.5px;line-height:1.7}
+.hub-dark .hub-head p{color:var(--d-soft)}
+.hub-light .hub-head p{color:var(--l-mute)}
+:where(.chb-hub) h3{margin:0;font-size:19.5px;line-height:1.3;font-weight:700}
+/* card grids */
+.hub-grid{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hub-card{display:flex;flex-direction:column;gap:12px;padding:26px 24px;border-radius:18px;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.hub-dark .hub-card{background:var(--d-card);border:1px solid var(--d-line)}
+.hub-light .hub-card{background:var(--l-card);border:1px solid var(--l-line);border-top:3px solid var(--gold);box-shadow:0 14px 32px rgba(0,0,0,.06)}
+a.hub-card:hover{transform:translateY(-2px)}
+.hub-dark a.hub-card:hover{border-color:var(--gold)}
+.hub-light a.hub-card:hover{box-shadow:0 18px 40px rgba(0,0,0,.1)}
+.hub-dark .hub-card h3{color:#fff}
+.hub-light .hub-card h3{color:var(--l-ink)}
+.hub-card p{margin:0;font-size:15.5px;line-height:1.68}
+.hub-dark .hub-card p{color:#cfc6b0}
+.hub-light .hub-card p{color:var(--l-text)}
+.hub-card ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.6}
+.hub-light .hub-card ul{color:var(--l-mute)}
+.hub-tag{align-self:flex-start;font-size:13px;font-weight:700}
+.hub-dark .hub-tag{color:var(--gold-lt)}
+.hub-light .hub-tag{color:var(--gold-ink)}
+.hub-go{margin-top:auto;padding-top:8px;font-size:15px;font-weight:700}
+.hub-dark .hub-go{color:var(--gold-lt)}
+.hub-light .hub-go{color:var(--gold-ink)}
+.hub-feature{grid-column:span 2}
+.hub-light .hub-feature{background:linear-gradient(135deg,#fffaf0,#fff)}
+.hub-feature h3{font-size:24px}
+@media (max-width:980px){.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.hub-band{padding:56px 16px}.hub-grid{grid-template-columns:1fr}.hub-feature{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){.hub-card{transition:none}a.hub-card:hover{transform:none}}
+</style>
+<!-- 4. MARKET UPDATES (light) -->
+<section class="hub-band hub-light" id="market-updates" aria-labelledby="hub-market">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Market Hub</span>
+      <h2 id="hub-market">Cleveland housing market updates for sellers</h2>
+      <p>What is actually driving prices, selling times and buyer demand in Cleveland right now.</p>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card hub-feature" href="https://clehomebuyers.com/cleveland-housing-market-trends-2026">
+        <span class="hub-tag">Featured analysis · 8 min read</span>
+        <h3>Cleveland Housing Market Trends (2026 Update)</h3>
+        <p>Cleveland home prices are showing moderate growth in 2026 — but not uniformly. Updated, move-in ready homes are selling fast with competitive offers. Outdated or overpriced homes face longer timelines and price reductions.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland">
+        <span class="hub-tag">⏱ Selling Time</span>
+        <h3>How Long Do Homes Take to Sell in Cleveland?</h3>
+        <p>Move-in ready Cleveland homes typically sell in 7 to 21 days. Homes that are overpriced or need significant repairs can sit on the market for 120 days or more.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland">
+        <span class="hub-tag">📅 Timing</span>
+        <h3>Best Time to Sell a House in Cleveland</h3>
+        <p>Spring — March through May — brings the most active buyers in Cleveland. However, a well-priced, well-presented home can sell in any season.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest">
+        <span class="hub-tag">📈 Neighborhood Growth</span>
+        <h3>Which Cleveland Neighborhoods Are Growing Fastest?</h3>
+        <p>Tremont, Ohio City, and Lakewood continue to lead Cleveland’s appreciation in 2026, driven by walkability, local investment, and buyer demand.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/what-affects-home-value-in-cleveland">
+        <span class="hub-tag">💰 Home Value</span>
+        <h3>What Affects Home Value in Cleveland?</h3>
+        <p>Five factors drive Cleveland home values. Condition and pricing are the two levers sellers can actually control.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+    </div>
+  </div>
+</section>
+</div>

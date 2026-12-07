@@ -1,0 +1,623 @@
+/* ghl-faq-sync.js — v1.1 (Nov 20, 2026) · SEO toolkit (ANY GoHighLevel website) · FAQ schema = the FAQ the page shows
+   For every page of the website open in the GHL builder, inside its Custom Code blocks:
+     · reads the FAQ the page SHOWS from real markup only: accordion buttons (toggleFaq / faq-btn / faq-q) with the
+       answer right under them, and <details><summary> inside an FAQ area. No headings, no guessing.
+     · rewrites the page's FAQPage schema (JSON-LD) to exactly those questions + answers, in page order.
+       Pages with no FAQ list, or no FAQ schema, are left alone (listed in the notes).
+     · a "chb-faq-extra" box (if a page has one) loses only questions that repeat the page's own FAQ.
+   Same engine as the CLE ghl-faq-fix v6.2 (tested on 25 CLE pages), without anything CLE-specific.
+   Google + AI answers expect the FAQ schema to match the visible FAQ word for word.
+
+   HOW TO RUN (PowerShell, toolkit folder; the website open in the GHL builder, any page, in the toolkit Chrome):
+     .\seo run <project> ghl-faq-sync           dry run: shows what would change, edits nothing
+     .\seo run <project> ghl-faq-sync --real    saves + publishes the changed pages (backup kept first)
+   SITE / BRAND / NAP_CITY / PLACE_WORDS are filled in from projects/<project>.env.
+   By hand: .\seo copy <project> ghl-faq-sync → builder → F12 → Console → frame "page-builder.leadconnectorhq.com"
+   → Ctrl+V → Enter.  Undo: localStorage chbFaqSync-v1:backup:<page> (also in the runner's saved.json).
+*/
+/* v6.2.1 / v1.1 (Nov 20): (1) once "Page published successfully" has shown, a Publish button that stays busy no longer
+   stops the run (it stopped the Nov 20 Lakewood run); (2) an extra-box question that matches a page FAQ question only
+   with singular/plural words ("month"/"months") is listed in the notes for a person to check — never removed. */
+(async () => {
+  // ─── PROJECT (filled in from projects/<name>.env by  .\seo run / .\seo copy  — or type them here) ───
+  const SITE = "";        // https://example.com — only used to recognise the page's address
+  const BRAND = "";       // the business name: its words are ignored when two FAQ questions are compared
+  const NAP_CITY = "";    // the city: ignored the same way
+  const PLACE_WORDS = ""; // more place names used in FAQ questions (suburbs, neighborhoods), comma or space separated
+  // ─── SETTINGS ──────────────────────────────────────────────────────────────
+  const DRY_RUN = true;
+  const PUBLISH = true; // false = save only
+  const FIX = { heavyJpgs: false, footerLogo: false, widthHeight: false, relatedLinks: false, faq: false, moveRelated: false, faqExact: true };
+  const FAQ_MODE = "show";
+  const PAUSE_AFTER_SAVE = [8000, 10000];
+  const PAUSE_AFTER_PUBLISH = [8000, 10000];
+  const REPUBLISH_SHARED = false;
+  const ONLY_PAGES = []; // page names as in the builder's page list; [] = every page of this website
+  const FAQ_MAX_ADD = 2;
+  const FREEZE = {}; // { "page-address": "YYYY-MM-DD" } = no edits on that page until that date
+  const NAME_HINTS = [];
+  const BUTTONS = {
+    save: { id: "pg-website-builder__btn--save", tag: "button", text: "", inTopBar: true },
+    publish: { id: "pg-website-builder__btn--publish", tag: "button", text: "Publish", inTopBar: true },
+  };
+  const PUBLISHED_TOAST = /page published successfully/i;
+  const HEAVY = {}, FOOTER_LOGO = {}, TITLES = {}, RELATED = {};
+  // ───────────────────────────────────────────────────────────────────────────
+
+  const KEY = "chbFaqSync-v1"; // own progress + backups
+  const SITE_HOST = String(SITE || "").replace(/^https?:\/\/(www\.)?/i, "").replace(/\/.*$/, "").toLowerCase();
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const visible = (el) => !!(el && el.getClientRects().length && getComputedStyle(el).visibility !== "hidden" && getComputedStyle(el).display !== "none");
+  const press = (el) => ["pointerdown", "mousedown", "pointerup", "mouseup", "click"].forEach((t) => el.dispatchEvent(new MouseEvent(t, { bubbles: true, cancelable: true, view: window })));
+  const txt = (el) => (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim();
+  const clickables = () => [...document.querySelectorAll('button, [role=button], a, [role=option], [role=menuitem], li, input[type=button], input[type=submit]')].filter((el) => visible(el) && !el.closest("#chbBatchBar"));
+  const until = async (fn, ms = 15000, step = 300) => { const t = Date.now(); while (Date.now() - t < ms) { const v = fn(); if (v) return v; await wait(step); } return null; };
+  const setNative = (el, v) => { const proto = el.tagName === "TEXTAREA" ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype; Object.getOwnPropertyDescriptor(proto, "value").set.call(el, v); ["input", "change", "keyup"].forEach((t) => el.dispatchEvent(new Event(t, { bubbles: true }))); };
+  const norm = (t) => (t || "").toLowerCase().replace(/…|\.\.\./g, "").replace(/[\s_]+/g, "-").trim();
+
+  // ── gold bar with Stop ──
+  document.getElementById("chbBatchBar")?.remove();
+  const bar = document.createElement("div");
+  bar.id = "chbBatchBar";
+  bar.style.cssText = "position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:2147483647;background:#14110b;color:#fff;border:2px solid #C8A44A;border-radius:12px;padding:10px 14px;font:13px/1.45 Arial,sans-serif;max-width:640px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:flex;gap:12px;align-items:center";
+  bar.innerHTML = '<div id="chbBatchMsg" style="flex:1"></div><button id="chbBatchStop" style="padding:6px 12px;border-radius:8px;border:0;background:#5a1d1d;color:#fff;font-weight:700;cursor:pointer">Stop</button>';
+  document.body.appendChild(bar);
+  let stopAsked = false;
+  // the Stop/Close button is found by POSITION at the window (like the recorder v2),
+  // so it still works while a GHL confirm box covers the page or swallows clicks
+  let onStop = () => { stopAsked = true; say("Stopping after this step…"); };
+  const stopBtn = bar.querySelector("#chbBatchStop");
+  const onPointer = (e) => {
+    const r = stopBtn.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (e.type === "click") onStop();
+  };
+  const PT = ["pointerdown", "mousedown", "pointerup", "mouseup", "click"];
+  window.__chbBatchOff?.();
+  PT.forEach((t) => window.addEventListener(t, onPointer, true));
+  window.__chbBatchOff = () => PT.forEach((t) => window.removeEventListener(t, onPointer, true));
+  const say = (html) => { bar.querySelector("#chbBatchMsg").innerHTML = html; };
+
+  // ── the builder's store (proven: hub insert, header swap, homepage images) ──
+  const getStore = () => { let s = null; document.querySelectorAll("*").forEach((n) => { const st = n.__vue_app__?.config?.globalProperties?.$pinia?.state?.value; if (!s && st) for (const k of Object.keys(st)) if (Array.isArray(st[k]?.elements)) { s = st[k]; break; } }); return s; };
+  if (!getStore()) { bar.remove(); return console.warn('Builder store not found. In the Console frame dropdown pick "page-builder.leadconnectorhq.com", then run again.'); }
+  const codeEls = () => (getStore()?.elements || []).filter((e) => e && typeof e.id === "string" && e.id.startsWith("custom-code-"));
+  const codeOf = (e) => String(e?.extra?.customCode?.value?.rawCustomCode ?? "");
+
+  // ── which page is open / switching pages (proven in the header-swap robot) ──
+  const pageNameEl = () => [...document.querySelectorAll("#hl-builder-secondary-action-bar-v2 .page-name-container, .page-name-container")].find(visible);
+  const currentPage = () => { const pn = pageNameEl(); return pn ? norm(txt(pn)) : null; };
+  const pageItems = () => [...document.querySelectorAll('button[id^="hl-page-item-"]')].filter(visible);
+  const searchBox = () => [...document.querySelectorAll("#pages-search-input input, .pages-popover input")].find(visible);
+  const listOpen = () => pageItems().length > 0 || !!searchBox();
+  const dbg = (...a) => console.log("%c[switch]", "color:#9A7220;font-weight:bold", ...a);
+  const bare = (t) => (t || "").replace(/(…|\.\.\.)\s*$/, "").trim(); // "…Value in Cleve..." → "…Value in Cleve"
+  // 🔴 v5 — ONE click, then check. v4 clicked twice (press + .click()), which opens
+  // and immediately closes a list that opens on click; and it clicked even when
+  // the list was already open (that CLOSES it).
+  async function openList() {
+    if (listOpen()) return true;
+    const pn = pageNameEl(); if (!pn) { dbg("no page name in the top bar"); return false; }
+    const target = pn.closest(".cursor-pointer") || pn;
+    for (const how of ["press", "click", "press-name"]) {
+      if (how === "press") press(target); else if (how === "click") target.click(); else press(pn);
+      if (await until(listOpen, 2500, 150)) { dbg(`page list opened (${how})`); return true; }
+    }
+    dbg("the page list didn't open");
+    return false;
+  }
+  async function closeList() {
+    if (!listOpen()) return;
+    const sb = searchBox();
+    [sb, document.activeElement, document.body].filter(Boolean).forEach((el) => el.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", code: "Escape", bubbles: true })));
+    if (await until(() => !listOpen(), 1200, 150)) return;
+    const pn = pageNameEl(); if (pn) press(pn.closest(".cursor-pointer") || pn); // toggle it shut
+    await until(() => !listOpen(), 1500, 150);
+  }
+  async function listPages() {
+    if (!(await openList())) return null;
+    await wait(600);
+    const names = [...new Set(pageItems().map((b) => txt(b)).filter(Boolean))];
+    await closeList();
+    return names;
+  }
+  // 🔴 v5 — SAME PAGE only if the names match EXACTLY. A shorter match is allowed
+  // only when GHL cut a name off ("…in Cleve...") and the visible part is long:
+  // "sell home fast brook park" must never pass for "sell home fast brooklyn".
+  const cut = (t) => /(…|\.\.\.)\s*$/.test(t || "");
+  const samePage = (shown, full) => {
+    const a = norm(bare(shown)), b = norm(bare(full));
+    if (!a || !b) return false;
+    if (a === b) return true;
+    if (!cut(shown) && !cut(full)) return false;
+    const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+    return short.length >= 20 && long.startsWith(short);
+  };
+  const currentPageRaw = () => { const pn = pageNameEl(); return pn ? txt(pn) : ""; };
+  async function switchTo(name, retry = 1) {
+    const isOpen = () => samePage(currentPageRaw(), name);
+    if (isOpen()) return "already open";
+    if (!(await openList())) return null;
+    const match = () => pageItems().find((b) => samePage(txt(b), name));
+    const sb = searchBox();
+    if (sb) { sb.focus(); setNative(sb, bare(name)); await wait(900); }
+    let opt = await until(match, 4000);
+    if (!opt && sb) { dbg(`search for "${bare(name)}" found nothing — scanning the whole list`); setNative(sb, ""); await wait(900); opt = await until(match, 4000); }
+    if (!opt) { dbg(`"${name}" not in the list; visible:`, pageItems().map((b) => txt(b))); await closeList(); return null; }
+    dbg(`opening "${txt(opt)}"`);
+    press(opt);
+    // an "unsaved changes" box only appears if something is unsaved — that should never happen here
+    const leave = await until(() => clickables().find((b) => /^(save( and| &)? (continue|leave)|discard|leave|yes)$/i.test(txt(b))), 1500);
+    if (leave) return "unsaved-box";
+    if (await until(isOpen, 60000, 500)) { await wait(2500); return "switched"; }
+    dbg(`clicked "${txt(opt)}" but the top bar still shows "${currentPage()}"${retry ? " — trying once more" : ""}`);
+    if (retry) return switchTo(name, retry - 1);
+    return null;
+  }
+
+  // ── the code editor (proven: CodeMirror in your builder) ──
+  function setEditor(code) {
+    const cm5 = [...document.querySelectorAll(".CodeMirror")].filter(visible).pop();
+    if (cm5 && cm5.CodeMirror) { cm5.CodeMirror.setValue(code); return "CodeMirror"; }
+    const cm6 = [...document.querySelectorAll(".cm-content")].filter(visible).pop();
+    const view = cm6 && (cm6.cmView?.view || cm6.cmView?.rootView?.view);
+    if (view) { view.dispatch({ changes: { from: 0, to: view.state.doc.length, insert: code } }); return "CodeMirror6"; }
+    const ta = [...document.querySelectorAll("textarea")].filter(visible).pop();
+    if (ta) { setNative(ta, code); return "textarea"; }
+    return null;
+  }
+  // v6.1: the canvas only draws a block once it is near the screen — scroll down step by step to find it
+  async function findBlockNode(id) {
+    let node = document.getElementById(id);
+    if (node) return node;
+    const scrollers = [...document.querySelectorAll("div, main, section")].filter((el) => el.scrollHeight > el.clientHeight + 200 && /(auto|scroll)/.test(getComputedStyle(el).overflowY));
+    for (let step = 0; step < 40 && !node; step++) {
+      scrollers.forEach((s) => { s.scrollTop += Math.max(400, s.clientHeight * 0.8); });
+      window.scrollBy(0, 600);
+      await wait(400);
+      node = document.getElementById(id);
+    }
+    return node || (await until(() => document.getElementById(id), 10000, 400));
+  }
+  async function writeBlock(id, newCode) {
+    const node = await findBlockNode(id); if (!node) return "block not on screen";
+    node.scrollIntoView({ block: "center" }); await wait(400); press(node); await wait(700);
+    const open = clickables().find((b) => /^open code editor$/i.test(txt(b)));
+    if (!open) return 'no "Open Code Editor" button';
+    press(open); await wait(1000);
+    const kind = setEditor(newCode); if (!kind) return "editor not found (nothing written)";
+    await wait(300);
+    const save = clickables().filter((b) => /^(save|done|apply|update|ok)$/i.test(txt(b)) && b.getBoundingClientRect().top > 80).pop();
+    if (!save) return "no Save button in the code editor";
+    press(save); await wait(1000);
+    const now = codeEls().find((e) => e.id === id);
+    return codeOf(now) === newCode ? "OK" : "didn't take — check this block";
+  }
+
+  // ── Save / Publish: the recorded buttons, else by text in the top bar ──
+  const topBar = () => clickables().filter((b) => { const r = b.getBoundingClientRect(); return r.top < 80 && r.height < 60; });
+  const findRecorded = (d) => {
+    if (!d) return null;
+    if (d.id) { const byId = document.getElementById(d.id); if (byId && visible(byId)) return byId; }
+    let best = null, bestScore = 0;
+    for (const el of clickables()) {
+      let s = 0;
+      if (d.id && el.id === d.id) s += 6;
+      if (d.dataTestid && (el.getAttribute("data-testid") || el.getAttribute("data-test")) === d.dataTestid) s += 6;
+      if (d.text && txt(el) === d.text) s += 3;
+      if (d.aria && el.getAttribute("aria-label") === d.aria) s += 3;
+      if (el.tagName.toLowerCase() === d.tag) s += 1;
+      const cls = typeof el.className === "string" ? el.className.split(/\s+/) : [];
+      s += Math.min(3, (d.classes || []).filter((c) => cls.includes(c)).length);
+      if (d.inTopBar && el.getBoundingClientRect().top < 80) s += 1;
+      if (s > bestScore) { best = el; bestScore = s; }
+    }
+    return bestScore >= 4 ? best : null;
+  };
+  async function clickStep(recorded, textRe, where) {
+    const el = (await until(() => findRecorded(recorded), recorded ? 6000 : 1)) ||
+      (textRe && (await until(() => (where === "top" ? topBar() : clickables()).filter((b) => textRe.test(txt(b))).sort((a, b) => b.getBoundingClientRect().left - a.getBoundingClientRect().left)[0], 6000)));
+    if (!el) return null;
+    press(el); return el;
+  }
+  // 🔴 v3 — GHL shows no confirm box: Save / Publish just take a few seconds.
+  // Wait until the button is itself again (not disabled / busy / spinning /
+  // "Saving…") AND no full-screen loading layer is up — at least 2 s, at most 45 s.
+  const busy = (el) => {
+    if (!el || !el.isConnected) return false;
+    if (el.disabled || el.getAttribute("aria-busy") === "true" || el.getAttribute("aria-disabled") === "true") return true;
+    if (/ing(…|\.\.\.)?$/i.test(txt(el))) return true; // "Saving…", "Publishing"
+    if (el.querySelector('[class*="spin"], [class*="loading"], [class*="loader"], svg[class*="animate"]')) return true;
+    return false;
+  };
+  const loadingLayer = () => [...document.querySelectorAll('[class*="loading"], [class*="loader"], [class*="overlay"], [class*="spinner"]')]
+    .some((n) => { if (!visible(n) || n.closest("#chbBatchBar")) return false; const r = n.getBoundingClientRect(); return r.width > innerWidth * 0.6 && r.height > innerHeight * 0.6; });
+  async function settle(el, label) {
+    await wait(2000);
+    const ok = await until(() => !busy(el) && !loadingLayer(), 45000, 400);
+    if (!ok) return `${label} still busy after 45 s`;
+    await wait(800);
+    return null;
+  }
+  const publishedToasts = () => [...document.querySelectorAll("body *")]
+    .filter((n) => n.childElementCount === 0 && PUBLISHED_TOAST.test(n.textContent || "") && !n.closest("#chbBatchBar")).length;
+  let pauseLabel = "";
+  async function pause([min, max], what) {
+    const ms = min + Math.round(Math.random() * Math.max(0, max - min));
+    const end = Date.now() + ms;
+    while (Date.now() < end) {
+      say(`${pauseLabel} — ${what}, waiting ${Math.ceil((end - Date.now()) / 1000)} s…`);
+      await wait(Math.min(500, end - Date.now()));
+    }
+  }
+  async function saveAndPublish() {
+    const save = await clickStep(BUTTONS?.save, /^save$/i, "top");
+    if (!save) return "Save button not found";
+    const s1 = await settle(save, "Save"); if (s1) return s1;
+    await pause(PAUSE_AFTER_SAVE, "saved");
+    if (!PUBLISH) return "saved";
+    const toastsBefore = publishedToasts();
+    const pub = await clickStep(BUTTONS?.publish, /^publish$/i, "top");
+    if (!pub) return "saved · Publish button not found";
+    // proof it published: a NEW "Page published successfully" (they pile up, so count them)
+    const confirmed = await until(() => publishedToasts() > toastsBefore, 45000, 400);
+    if (!confirmed) return "saved · published? — no \"Page published successfully\" within 45 s";
+    // v6.2.1: "Page published successfully" above is the proof — a Publish button that stays busy afterwards no longer stops the run
+    const s2 = await settle(pub, "Publish");
+    if (s2) console.log(`  note: ${s2} — but "Page published successfully" was shown, so the run goes on`);
+    await pause(PAUSE_AFTER_PUBLISH, "published");
+    return "saved + published";
+  }
+
+  // ── 1–5: what changes on the open page ──
+  const SWAPS = { ...(FIX.heavyJpgs ? HEAVY : {}), ...(FIX.footerLogo ? FOOTER_LOGO : {}) };
+  const swaps = Object.entries(SWAPS).filter(([, u]) => /^https:\/\/\S+$/i.test(u || ""));
+  const skippedHeavy = FIX.heavyJpgs ? Object.entries(HEAVY).filter(([, u]) => !u).map(([id]) => id) : [];
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const flat = (s) => String(s || "").toLowerCase().replace(/&[a-z#0-9]+;/g, " ").replace(/<[^>]*>/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
+  const stripLayout = (code) => code.replace(/<header\b[\s\S]*?<\/header>/gi, " ").replace(/<footer\b[\s\S]*?<\/footer>/gi, " ").replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ");
+  const words = (code) => flat(stripLayout(code)).split(" ").filter(Boolean).length;
+  // a header/footer block = little real content once its <header>/<footer> part is left out
+  const isLayoutBlock = (code) => /<header\b|<footer\b|chb-ft\b|chb-header\b/i.test(code) && words(code) < 80;
+  // add at the end of the block — but before its footer, if the footer is in the same block
+  // v4: which quote/article/figure/aside is still open at position `at` (a <footer> inside one of these is NOT the page footer)
+  const openTags = (code, at) => ["blockquote", "article", "figure", "aside"].filter((t) => { const pre = code.slice(0, at); return (pre.match(new RegExp(`<${t}\\b`, "gi")) || []).length > (pre.match(new RegExp(`</${t}>`, "gi")) || []).length; });
+  // v4: where a box goes — before </main>, else before a page-level <footer>, else at the end
+  const placeAt = (code) => { const m = code.toLowerCase().lastIndexOf("</main>"); if (m >= 0) return m; for (const f of code.matchAll(/<footer\b/gi)) if (!openTags(code, f.index).length) return f.index; return code.length; };
+  const appendTo = (b, html) => { const i = placeAt(b.out); b.out = b.out.slice(0, i) + html + "\n" + b.out.slice(i); };
+  const RELATED_RX = /\n?<!-- chb-related \(Nov 18\)[\s\S]*?<\/nav>\n?/;
+  // v5: FAQ helpers — read the FAQ the page actually shows (questions + answers) from its HTML
+  const FAQ_STOP = new Set("a an the to of in on for and or is are do does can i my me you your we our it if what when how why which with be will should than then that this from at by as get home homes house houses sell selling sold".split(" "));
+  const faqToks = (s) => new Set(flat(s).split(" ").filter((w) => w.length > 2 && !FAQ_STOP.has(w)));
+  const clean = (s) => String(s || "").replace(/\s+/g, " ").trim();
+  const decodeHtml = (s) => new DOMParser().parseFromString(String(s || ""), "text/html").body.textContent || "";
+  // v6: question text without the toggle icon some FAQ buttons carry ("…Cleveland? +")
+  const cleanQ = (s) => clean(s).replace(/[\s+\-−–×✕▾▸▼▲›»⌄⌃]+$/u, "").trim();
+  const hasHtml = (code) => /<(section|div|article|main|p|h[1-6])\b/i.test(code.replace(/<script[\s\S]*?<\/script>/gi, "").replace(/<style[\s\S]*?<\/style>/gi, ""));
+  const pageText = () => { const b = document.getElementById("chbBatchBar"); const t = flat(document.body.innerText || ""); return b ? t.replace(flat(b.innerText), "") : t; };
+
+  // which page is this? its canonical / og:url in the code, else the page name
+  function currentSlug(pageName) {
+    for (const e of SITE_HOST ? codeEls() : []) {
+      const m = codeOf(e).match(new RegExp(`(?:rel=["']canonical["'][^>]*href|property=["']og:url["'][^>]*content)=["']https?:\\/\\/(?:www\\.)?${SITE_HOST.replace(/\./g, "\\.")}\\/?([^"'?#]*)["']`, "i"));
+      if (m) return m[1].replace(/\/+$/, "");
+    }
+    const n = norm(bare(pageName)).replace(/-+/g, "-").replace(/-?clone$/, "");
+    const exact = Object.keys(TITLES).find((s) => s === n || s.replace(/-/g, "") === n.replace(/-/g, ""));
+    if (exact) return exact;
+    const hint = NAME_HINTS.find(([rx]) => rx.test(n));
+    return hint ? hint[1] : null;
+  }
+
+  // natural size of an image (cached)
+  const sizes = new Map();
+  const naturalSize = (src) => {
+    if (!sizes.has(src)) sizes.set(src, new Promise((res) => { const im = new Image(); const t = setTimeout(() => res(null), 10000); im.onload = () => { clearTimeout(t); res(im.naturalWidth ? { w: im.naturalWidth, h: im.naturalHeight } : null); }; im.onerror = () => { clearTimeout(t); res(null); }; im.src = src; }));
+    return sizes.get(src);
+  };
+  const fileKey = (u) => String(u || "").split("?")[0].split("/").pop();
+  const shownOnCanvas = (src) => [...document.querySelectorAll("img")].filter((im) => !im.closest("#chbBatchBar") && fileKey(im.getAttribute("src")) === fileKey(src))
+    .map((im) => im.getBoundingClientRect()).find((r) => r.width > 2 && r.height > 2) || null;
+
+  async function planPage(pageName) {
+    const plan = [], pageNotes = [];
+    const slug = currentSlug(pageName);
+    const blocks = codeEls().map((e) => ({ id: e.id, before: codeOf(e), out: codeOf(e), notes: [] }));
+    // "on the page" = in the canvas text OR in the page's own HTML (scripts/styles left out)
+    const text = pageText() + " " + flat(blocks.map((b) => b.before.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")).join(" "));
+
+    // 1 + 2 swaps (img src, srcset, CSS url(...))
+    for (const b of blocks) for (const [id, url] of swaps) {
+      const re = new RegExp(`https?:\\/\\/[^"'\\s()<>]*?${id}\\.(?:png|jpe?g|svg|webp)`, "gi");
+      const n = (b.out.match(re) || []).length;
+      if (n) { b.out = b.out.replace(re, url); b.notes.push(`${HEAVY[id] !== undefined ? "WebP" : "footer logo"} ${id.slice(0, 8)}…×${n}`); }
+    }
+    for (const id of skippedHeavy) if (blocks.some((b) => b.out.includes(id))) pageNotes.push(`heavy JPG ${id.slice(0, 8)}… is here but has no WebP URL yet (run heavy-jpgs-to-webp.mjs)`);
+    const allStore = JSON.stringify(getStore()?.elements || []);
+    for (const id of Object.keys(SWAPS)) if (allStore.includes(id) && !blocks.some((b) => b.before.includes(id))) pageNotes.push(`${id.slice(0, 8)}… is in a GHL image element, not a code block — change that image by hand`);
+
+    // 3 width/height
+    if (FIX.widthHeight) for (const b of blocks) {
+      const tags = [...b.out.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]);
+      let added = 0;
+      for (const tag of new Set(tags)) {
+        if (/\bwidth\s*=/i.test(tag) && /\bheight\s*=/i.test(tag)) continue;
+        const src = (tag.match(/\bsrc\s*=\s*["']([^"']+)["']/i) || [])[1];
+        if (!src || /^data:/i.test(src) || /\{\{|\$\{/.test(src)) continue;
+        const nat = await naturalSize(src.replace(/&amp;/g, "&"));
+        if (!nat || nat.w < 2) { b.notes.push(`size? ${fileKey(src).slice(0, 24)}`); continue; }
+        // measure on the canvas by the ORIGINAL file (the page still shows the old one before a swap)
+        const orig = (b.before.match(new RegExp(`<img\\b[^>]*>`, "gi")) || [])[tags.indexOf(tag)] || tag;
+        const origSrc = (orig.match(/\bsrc\s*=\s*["']([^"']+)["']/i) || [])[1] || src;
+        const r = shownOnCanvas(origSrc) || shownOnCanvas(src);
+        if (!r) { pageNotes.push(`image not visible on the canvas, left as is: ${fileKey(src).slice(0, 40)}`); continue; }
+        const naturalShape = Math.abs(r.width / r.height - nat.w / nat.h) / (nat.w / nat.h) < 0.03;
+        // add only what is missing; keep an existing width or height and match the other to the real shape
+        const hasW = (tag.match(/\bwidth\s*=\s*["']?(\d+)/i) || [])[1], hasH = (tag.match(/\bheight\s*=\s*["']?(\d+)/i) || [])[1];
+        const W = hasW ? Number(hasW) : hasH ? Math.round(Number(hasH) * nat.w / nat.h) : nat.w;
+        const H = hasH ? Number(hasH) : Math.round(W * nat.h / nat.w);
+        let t2 = tag.replace(/<img\b/i, `<img${hasW ? "" : ` width="${W}"`}${hasH ? "" : ` height="${H}"`}`);
+        if (naturalShape && !/\bstyle\s*=\s*["'][^"']*height/i.test(t2)) t2 = /\bstyle\s*=\s*"/i.test(t2) ? t2.replace(/\bstyle\s*=\s*"/i, 'style="height:auto;') : t2.replace(/<img\b/i, '<img style="height:auto"');
+        if (t2 !== tag) { b.out = b.out.split(tag).join(t2); added++; }
+      }
+      if (added) b.notes.push(`width/height×${added}`);
+    }
+
+    // main content block = the last code block with page content (not header/footer/schema-only)
+    const content = [...blocks].reverse().find((b) => !isLayoutBlock(b.before) && hasHtml(b.before) && words(b.before) >= 80);
+    if (slug && FREEZE[slug] && new Date() < new Date(FREEZE[slug])) {
+      pageNotes.push(`SOP-8 test page — no page edits until ${FREEZE[slug]} (a shared footer still updates)`);
+      return { plan: [], pageNotes, slug };
+    }
+
+    // v4: Related box sitting inside a quote/article/figure → move it to the right place
+    if (FIX.moveRelated) for (const b of blocks) {
+      const m = b.out.match(RELATED_RX); if (!m) continue;
+      const inside = openTags(b.out, m.index);
+      if (!inside.length) { pageNotes.push(`related box is in a good place (${b.id})`); continue; }
+      b.out = b.out.slice(0, m.index) + "\n" + b.out.slice(m.index + m[0].length);
+      appendTo(b, "\n" + m[0].trim() + "\n");
+      b.notes.push(`related box moved out of <${inside.join("/")}>`);
+    }
+    for (const b of blocks) { const i = b.out.indexOf("chb-faq-extra"); if (i >= 0 && openTags(b.out, i).length) pageNotes.push(`chb-faq-extra box is inside <${openTags(b.out, i).join("/")}> (${b.id}) — left for the FAQ cleanup`); }
+
+    // v6.2: FAQ EXACT — schema = the FAQ list the page shows, read from its real markup only (no headings, no guessing)
+    if (FIX.faqExact) {
+      const PLACE = new Set([BRAND, NAP_CITY, PLACE_WORDS, String(new Date().getFullYear()), String(new Date().getFullYear() - 1), String(new Date().getFullYear() + 1)].join(" ").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean));
+      const coreToks = (s) => new Set([...faqToks(s)].filter((w) => !PLACE.has(w)));
+      const repeatQ = (a, b) => { if (flat(a) === flat(b)) return true; const A = coreToks(a), B = coreToks(b); if (!A.size || !B.size) return false; let n = 0; A.forEach((w) => { if (B.has(w)) n++; }); return n >= 2 && n / Math.max(A.size, B.size) >= 0.6; };
+      // v6.2.1: same question with singular/plural words ("month" / "months") → only a NOTE for a person, never removed
+      const stem = (w) => (w.length > 3 && w.endsWith("s") && !w.endsWith("ss") ? w.slice(0, -1) : w);
+      const nearQ = (a, b) => { const A = new Set([...coreToks(a)].map(stem)), B = new Set([...coreToks(b)].map(stem)); if (!A.size || !B.size) return false; let n = 0; A.forEach((w) => { if (B.has(w)) n++; }); return n >= 2 && n / Math.max(A.size, B.size) >= 0.6; };
+      const FAQ_AREA = (n) => !!n.closest('.chb-faq-extra, [id*="faq" i], [class*="faq" i], [aria-labelledby*="faq" i]');
+      const readFaq = (html) => {
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        doc.querySelectorAll("script, style, nav.chb-related").forEach((n) => n.remove());
+        const items = [];
+        const push = (q, a, extra) => { q = cleanQ(q); a = clean(a); if (!q || !a || !/\?$/.test(q) || q.length > 200) return; if (items.some((i) => flat(i.q) === flat(q))) return; items.push({ q, a, extra }); };
+        // A) accordion buttons + the answer element right under them
+        for (const btn of doc.querySelectorAll('button[onclick*="toggleFaq"], button[class*="faq-btn"], button[class*="faq-q"]')) {
+          const qEl = btn.querySelector('[class*="faq-q"]') || btn.querySelector("span") || btn;
+          const ans = btn.nextElementSibling;
+          if (ans) push(qEl.textContent, ans.textContent, false);
+        }
+        // B) <details><summary> inside an FAQ area or the extra box
+        for (const d of doc.querySelectorAll("details")) {
+          const s = d.querySelector("summary"); if (!s || !FAQ_AREA(d)) continue;
+          push(s.textContent, d.textContent.replace(s.textContent, ""), !!d.closest(".chb-faq-extra"));
+        }
+        return [...items.filter((i) => !i.extra), ...items.filter((i) => i.extra)];
+      };
+      const allHtml = () => blocks.map((x) => x.out).join("\n");
+      // a) extra box: drop only real repeats of the page's own FAQ list
+      const mainList = readFaq(allHtml()).filter((i) => !i.extra);
+      for (const b of blocks) {
+        const sm = b.out.match(/\n?<!-- chb-faq-extra[^>]*-->\n?<section class="chb-faq-extra"[\s\S]*?<\/section>\n?/);
+        if (!sm || !mainList.length) continue;
+        let sec = sm[0]; const removed = [];
+        for (const dm of [...sm[0].matchAll(/[ \t]*<details\b[\s\S]*?<\/details>\n?/gi)]) {
+          const q = cleanQ(decodeHtml((dm[0].match(/<summary[^>]*>([\s\S]*?)<\/summary>/i) || [])[1] || ""));
+          const hit = mainList.find((m) => repeatQ(m.q, q));
+          if (hit) { sec = sec.replace(dm[0], ""); removed.push(`"${q}" = "${hit.q}"`); }
+          else { const near = mainList.find((m) => nearQ(m.q, q)); if (near) pageNotes.push(`FAQ extra box: "${q}" looks like the page's "${near.q}" — kept; check by hand (remove it in the builder if it is the same question)`); }
+        }
+        if (removed.length) {
+          const left = /<details\b/i.test(sec);
+          b.out = b.out.replace(sm[0], left ? sec : "\n");
+          b.notes.push(`FAQ extra box: removed ${removed.length} repeat(s) [${removed.join(" · ")}]${left ? "" : " — empty box removed"}`);
+        }
+      }
+      // b) schema = what the page shows
+      const shown = readFaq(allHtml());
+      const key = (q, a) => flat(q) + "=" + flat(a);
+      let hasSchema = false;
+      if (!shown.length) pageNotes.push("FAQ: no accordion / <details> FAQ list found on this page — schema left as is");
+      else for (const b of blocks) for (const m of [...b.out.matchAll(/(<script[^>]*application\/ld\+json[^>]*>)([\s\S]*?)(<\/script>)/gi)]) {
+        let data; try { data = JSON.parse(m[2]); } catch { continue; }
+        const nodes = [].concat(data, data?.["@graph"] || []).flat().filter((n) => n && /FAQPage/.test([].concat(n["@type"]).join(" ")));
+        if (!nodes.length) continue;
+        hasSchema = true;
+        let changed = false;
+        for (const node of nodes) {
+          const qs = [].concat(node.mainEntity || []);
+          if (qs.map((q) => key(q?.name, q?.acceptedAnswer?.text)).join("|") === shown.map((i) => key(i.q, i.a)).join("|")) continue;
+          node.mainEntity = shown.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } }));
+          changed = true;
+          b.notes.push(`FAQ schema = the page: ${qs.length} → ${shown.length} [${shown.map((i) => `"${i.q}"`).join(" · ")}]`);
+        }
+        if (changed) b.out = b.out.replace(m[0], m[1] + "\n" + JSON.stringify(data, null, 2) + "\n" + m[3]);
+      }
+      if (shown.length && !hasSchema) pageNotes.push(`FAQ: ${shown.length} visible question(s) but no FAQ schema on this page (left as is)`);
+    }
+
+    // 5 FAQ: schema questions that are not on the page
+    if (FIX.faq) for (const b of blocks) {
+      for (const m of b.out.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+        let data; try { data = JSON.parse(m[1]); } catch { continue; }
+        const nodes = [].concat(data, data?.["@graph"] || []).flat().filter((n) => n && /FAQPage/.test([].concat(n["@type"]).join(" ")));
+        for (const node of nodes) {
+          const qs = [].concat(node.mainEntity || []);
+          const missing = qs.filter((q) => { const f = flat(q?.name); return f && !text.includes(f) && !(f.length > 40 && text.includes(f.slice(0, 40))); });
+          if (!missing.length) continue;
+          if (missing.length > FAQ_MAX_ADD && FAQ_MODE !== "remove") {
+            pageNotes.push(`FAQ: ${missing.length} of ${qs.length} schema questions aren't worded the same on the page — left for a person to check (not added): ${missing.map((q) => `"${q.name}"`).join(" · ")}`);
+            continue;
+          }
+          if (FAQ_MODE === "remove") {
+            node.mainEntity = qs.filter((q) => !missing.includes(q));
+            b.out = b.out.replace(m[1], "\n" + JSON.stringify(data, null, 2) + "\n");
+            b.notes.push(`FAQ schema: removed ${missing.length} question(s) not on the page`);
+            continue;
+          }
+          const answer = (q) => { const a = q?.acceptedAnswer?.text || ""; return /</.test(a) ? a : esc(a); };
+          // add them next to the page's own FAQ (<details> list) if there is one, copying its markup
+          const host = blocks.find((x) => /<details\b/i.test(stripLayout(x.out)) && !isLayoutBlock(x.out));
+          if (host) {
+            const all = [...host.out.matchAll(/<details\b[\s\S]*?<\/details>/gi)]; const last = all[all.length - 1];
+            const d = last[0];
+            const open = d.match(/^<details\b[^>]*>/i)[0].replace(/\sopen(=["'][^"']*["'])?/i, "");
+            const sOpen = (d.match(/<summary\b[^>]*>/i) || ["<summary>"])[0];
+            const sInner = d.slice(d.indexOf(sOpen) + sOpen.length, d.search(/<\/summary>/i));
+            const oldQ = sInner.replace(/<[^>]*>/g, "").trim();
+            const rest = d.slice(d.search(/<\/summary>/i) + 10, d.search(/<\/details>\s*$/i));
+            const wrap = (rest.match(/^\s*(<div\b[^>]*>)/i) || [])[1];
+            const pOpen = (rest.match(/<p\b[^>]*>/i) || ["<p>"])[0];
+            const items = missing.map((q) => `\n${open}${sOpen}${oldQ && sInner.includes(oldQ) ? sInner.replace(oldQ, esc(q.name)) : esc(q.name)}</summary>${wrap ? wrap : ""}${pOpen}${answer(q)}</p>${wrap ? "</div>" : ""}</details>`).join("");
+            const at = last.index + d.length;
+            host.out = host.out.slice(0, at) + items + host.out.slice(at);
+            host.notes.push(`FAQ: added ${missing.length} question(s) from the schema: ${missing.map((q) => `"${q.name}"`).join(", ")}`);
+          } else if (content) {
+            appendTo(content, `\n<!-- chb-faq-extra (Nov 18): questions from the FAQ schema, now also on the page -->\n<section class="chb-faq-extra" style="max-width:900px;margin:32px auto;padding:0 20px">\n${missing.map((q) => `  <details style="border-bottom:1px solid rgba(200,164,74,.3);padding:12px 0"><summary style="cursor:pointer;font-weight:700">${esc(q.name)}</summary><p>${answer(q)}</p></details>`).join("\n")}\n</section>\n`);
+            content.notes.push(`FAQ: added ${missing.length} question(s) from the schema (no FAQ list found, new box): ${missing.map((q) => `"${q.name}"`).join(", ")}`);
+          } else pageNotes.push(`FAQ: ${missing.length} schema question(s) not on the page, but no content block to add them to`);
+        }
+      }
+    }
+
+    // 4 related links
+    if (FIX.relatedLinks && slug && RELATED[slug]) {
+      if (blocks.some((b) => b.before.includes("chb-related"))) pageNotes.push("related links box already on this page");
+      else if (!content) pageNotes.push("no content block for the related links box");
+      else {
+        const links = [...new Set(RELATED[slug].links)].filter((s) => s !== slug && TITLES[s]);
+        const li = links.map((s) => `    <li><a href="${SITE}/${s}">${esc(TITLES[s])}</a></li>`).join("\n");
+        appendTo(content, `\n<!-- chb-related (Nov 18): internal links to related pages -->\n<style>.chb-related{max-width:900px;margin:40px auto;padding:22px 24px;border-top:2px solid #C8A44A;font-family:'DM Sans',Arial,sans-serif}.chb-related h2{font-size:20px;margin:0 0 12px}.chb-related ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px 24px}.chb-related a{color:#9A7220;font-weight:600;text-decoration:none}.chb-related a:hover{text-decoration:underline}</style>\n<nav class="chb-related" aria-label="${esc(RELATED[slug].heading)}">\n  <h2>${esc(RELATED[slug].heading)}</h2>\n  <ul>\n${li}\n  </ul>\n</nav>\n`);
+        content.notes.push(`related links ×${links.length}: ${links.join(", ")}`);
+      }
+    } else if (FIX.relatedLinks && !slug) pageNotes.push("page address not found — no related links box");
+
+    for (const b of blocks) if (b.out !== b.before) plan.push({ id: b.id, before: b.before, out: b.out, notes: b.notes.join(" · ") });
+    return { plan, pageNotes, slug };
+  }
+
+  // ═══════════════════════════════ RUN ═══════════════════════════════
+  const progress = JSON.parse(localStorage.getItem(KEY) || "{}"); // { pageName: "done" }  (real run)
+  const DKEY = KEY + ":dry"; // dry run: { rows: [...report rows], seen: [...shared block ids] }
+  let dry = { rows: [], seen: [] };
+  try { dry = JSON.parse(localStorage.getItem(DKEY) || "null") || dry; } catch {}
+  const report = [];
+  const backupAll = {};
+  const done = (page, result, extra = {}) => { report.push({ page, result, ...extra }); console.log(`[${page}] ${result}`); };
+
+  say("Reading this website's page list…");
+  const all = await listPages();
+  if (!all || !all.length) { say("Couldn't open the page list (the page name in the top bar). Stopped — nothing changed."); return; }
+  const pages = ONLY_PAGES.length ? all.filter((n) => ONLY_PAGES.some((w) => norm(w) === norm(n))) : all;
+  console.log(`${pages.length} page(s):`, pages);
+  if (!DRY_RUN && !confirm(`REAL RUN on ${pages.length} page(s) of this website:\n\n${pages.join("\n")}\n\nPages with nothing to change are skipped. Each changed page is saved${PUBLISH ? " and PUBLISHED" : ""}.\n\nGo?`)) { bar.remove(); return console.log("Cancelled — nothing changed."); }
+
+  let stoppedAt = null;
+  const changedThisRun = new Set(); // block ids written (real run) — shared headers
+  const seenBlockIds = new Set(); // dry run: blocks already counted on an earlier page (global sections)
+  const dryDone = new Set();
+  if (DRY_RUN && dry.rows.length) {
+    const last = dry.rows[dry.rows.length - 1].page;
+    if (confirm(`An earlier DRY RUN stopped after ${dry.rows.length} page(s) (last: "${last}").\n\nOK = continue from the next page\nCancel = start the dry run over`)) {
+      dry.rows.forEach((r) => { report.push(r); dryDone.add(r.page); });
+      dry.seen.forEach((id) => seenBlockIds.add(id));
+      console.log(`Continuing the dry run — ${dryDone.size} page(s) already checked.`);
+    } else dry = { rows: [], seen: [] };
+  }
+  const saveDry = () => { if (DRY_RUN) try { localStorage.setItem(DKEY, JSON.stringify({ rows: report, seen: [...seenBlockIds] })); } catch {} };
+  for (const [i, page] of pages.entries()) {
+    if (stopAsked) { stoppedAt = "you pressed Stop"; break; }
+    if (!DRY_RUN && progress[page] === "done") { done(page, "done in an earlier run — skipped"); continue; }
+    if (DRY_RUN && dryDone.has(page)) continue;
+    say(`${DRY_RUN ? "DRY RUN · " : ""}Page ${i + 1}/${pages.length}: <b>${page}</b> — opening…`);
+    const sw = await switchTo(page);
+    if (sw === "unsaved-box") { stoppedAt = `"${page}": the builder asked about UNSAVED changes on the page before — stopped so nothing is lost or saved by mistake`; break; }
+    if (!sw) { stoppedAt = `couldn't open "${page}"`; break; }
+    await wait(800);
+    say(`${DRY_RUN ? "DRY RUN · " : ""}Page ${i + 1}/${pages.length}: <b>${page}</b> — waiting for the images, then measuring…`);
+    await until(() => [...document.querySelectorAll("img")].every((im) => im.complete), 8000, 400);
+    const { plan, pageNotes, slug } = await planPage(page);
+    for (const n of pageNotes) console.log(`  [${page}] note: ${n}`);
+    if (!plan.length) {
+      const shared = codeEls().map((e) => e.id).filter((id) => changedThisRun.has(id));
+      if (!DRY_RUN && REPUBLISH_SHARED && shared.length) {
+        pauseLabel = `Page ${i + 1}/${pages.length}: <b>${page}</b>`;
+        say(`${pauseLabel} — uses the changed shared header — saving${PUBLISH ? " + publishing" : ""} (no edit)…`);
+        const sp = await saveAndPublish();
+        done(page, `republished — uses shared ${shared.join(", ")} (no edit): ${sp}`);
+        if (!/^saved( \+ published)?$/.test(sp)) { stoppedAt = `"${page}" — ${sp}`; break; }
+      } else done(page, "nothing to change", { notes: pageNotes.join(" · ") });
+      if (!DRY_RUN) { progress[page] = "done"; localStorage.setItem(KEY, JSON.stringify(progress)); }
+      saveDry();
+      continue;
+    }
+    const summary = plan.map((p) => `${p.id}: ${p.notes}`).join(" | ");
+    if (DRY_RUN) {
+      // a GLOBAL section (the header) shows up on every page in a dry run, because
+      // nothing is saved; in the real run it is fixed on the first page only.
+      const shared = plan.filter((p) => seenBlockIds.has(p.id)).map((p) => p.id);
+      plan.forEach((p) => seenBlockIds.add(p.id));
+      done(page, `would change ${plan.length} block(s)${slug ? " (/" + slug + ")" : ""}` + (shared.length === plan.length ? ` — only shared blocks (edited on an earlier page; ${REPUBLISH_SHARED ? "this page is then republished, no edit" : "not republished"})` : ""), { changes: summary, notes: pageNotes.join(" · ") });
+      for (const p of plan) {
+        const before = new Set(p.before.split("\n").map((l) => l.trim()));
+        console.groupCollapsed(`  ${page} · ${p.id} — ${p.notes}  (new lines)`);
+        p.out.split("\n").map((l) => l.trim()).filter((l) => l && !before.has(l)).forEach((l) => console.log(l.length > 200 ? l.slice(0, 200) + " …" : l));
+        console.groupEnd();
+      }
+      saveDry();
+      continue;
+    }
+    // REAL: back up this page first, then edit block by block
+    backupAll[page] = Object.fromEntries(plan.map((p) => [p.id, p.before]));
+    try { localStorage.setItem(`${KEY}:backup:${page}`, JSON.stringify(backupAll[page])); } catch {}
+    let bad = null, written = 0;
+    for (const p of plan) {
+      say(`Page ${i + 1}/${pages.length}: <b>${page}</b> — writing ${p.id}…`);
+      const r = await writeBlock(p.id, p.out);
+      if (r !== "OK") { bad = `${p.id}: ${r}`; break; }
+      changedThisRun.add(p.id); written++;
+    }
+    // v6.1: nothing written yet and the block just can't be found → skip this page, go on (it is NOT marked done)
+    if (bad && !written && /not on screen/.test(bad)) { done(page, "SKIPPED — block not found on the canvas, nothing written (run again later)", { problem: bad }); continue; }
+    if (bad) { done(page, "STOPPED — not saved", { problem: bad }); stoppedAt = `"${page}" — ${bad}. The page was NOT saved: reload the builder to drop the half-done edit`; break; }
+    pauseLabel = `Page ${i + 1}/${pages.length}: <b>${page}</b>`;
+    say(`${pauseLabel} — saving${PUBLISH ? " + publishing" : ""}…`);
+    const sp = await saveAndPublish();
+    done(page, sp, { changes: summary });
+    if (!/^saved( \+ published)?$/.test(sp)) { stoppedAt = `"${page}" — ${sp}`; break; }
+    progress[page] = "done"; localStorage.setItem(KEY, JSON.stringify(progress));
+  }
+
+  if (DRY_RUN && !stoppedAt) localStorage.removeItem(DKEY); // finished → next dry run starts fresh
+  console.table(report);
+  if (!DRY_RUN && Object.keys(backupAll).length) {
+    // copy() only exists while a pasted script first runs — not after it has waited,
+    // so the backup is kept in this browser and handed to you as one command.
+    window.chbBatchBackup = backupAll;
+    try { localStorage.setItem(`${KEY}:backup:all`, JSON.stringify(backupAll)); } catch {}
+    console.log("%cBACKUP kept in this browser. To copy it, type this in the Console and press Enter:%c  copy(chbBatchBackup)", "font-weight:bold;color:#b91c1c", "font-weight:bold;font-family:monospace");
+  }
+  if (skippedHeavy.length) console.log(`%c${skippedHeavy.length} heavy JPG swap(s) skipped: no WebP URL yet. Run image-kit\\heavy-jpgs-to-webp.mjs, then this script again.`, "color:#b45309;font-weight:bold");
+  const changed = report.filter((r) => /would change|saved/.test(r.result) && !/only shared blocks|republished/.test(r.result)).length;
+  const republished = report.filter((r) => /^republished/.test(r.result) || /only shared blocks.*then republished/.test(r.result)).length;
+  say(stoppedAt
+    ? `<b>Stopped:</b> ${stoppedAt}.<br>${report.length} page(s) handled before that — see the Console table.`
+    : `<b>${DRY_RUN ? "DRY RUN finished" : "Finished"}.</b> ${changed} page(s) ${DRY_RUN ? "would change" : "changed"} · ${republished} ${DRY_RUN ? "would be" : ""} republished for the shared header · ${report.length - changed - republished} with nothing to change. ${DRY_RUN ? "Set DRY_RUN = false to do it." : ""}`);
+  stopBtn.textContent = "Close";
+  onStop = () => { window.__chbBatchOff?.(); bar.remove(); };
+})();

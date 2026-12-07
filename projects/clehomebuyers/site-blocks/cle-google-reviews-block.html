@@ -1,0 +1,176 @@
+<!-- 2026-11-10 [XX]: NEW block - Google reviews via Places API (custom UI). Replaces homepage area/guide cards per client request. Non-A2P block. No JSON-LD (master block only, SOP-4). -->
+<section id="cle-rv" class="cle-rv" aria-labelledby="cle-rv-title" hidden>
+  <style>
+    .cle-rv{
+      --rv-bg:transparent;
+      --rv-card:#1c1711;
+      --rv-line:#3a3022;
+      --rv-gold:#d9a94e;
+      --rv-text:#f3ede3;
+      --rv-muted:#a99f8f;
+      max-width:1120px;margin:0 auto;padding:72px 24px;
+      color:var(--rv-text);font-family:inherit;box-sizing:border-box;
+    }
+    .cle-rv *{box-sizing:border-box}
+    .cle-rv__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:32px}
+    .cle-rv__title{margin:0;font-size:clamp(26px,3.2vw,36px);line-height:1.15;font-weight:700;max-width:22ch;color:var(--rv-text)}
+    .cle-rv__summary{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--rv-muted)}
+    .cle-rv__score{font-size:40px;line-height:1;font-weight:700;color:var(--rv-gold)}
+    .cle-rv__summary strong{color:var(--rv-text);font-weight:600}
+    .cle-rv__stars{display:inline-flex;gap:2px;color:var(--rv-gold)}
+    .cle-rv__stars svg{width:16px;height:16px;display:block}
+    .cle-rv__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none;min-height:260px}
+    .cle-rv__item{background:var(--rv-card);border:1px solid var(--rv-line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px}
+    .cle-rv__item:first-child{border-color:var(--rv-gold)}
+    .cle-rv__text{margin:0;font-size:15.5px;line-height:1.65;color:var(--rv-text);display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+    .cle-rv__item.is-open .cle-rv__text{-webkit-line-clamp:unset;display:block}
+    .cle-rv__more{align-self:flex-start;background:none;border:0;padding:0;color:var(--rv-gold);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+    .cle-rv__who{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--rv-line)}
+    .cle-rv__avatar{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none;background:var(--rv-line)}
+    .cle-rv__name{font-size:14.5px;font-weight:600;color:var(--rv-text);text-decoration:none}
+    .cle-rv__name:hover{text-decoration:underline}
+    .cle-rv__when{display:block;font-size:13px;color:var(--rv-muted)}
+    .cle-rv__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px}
+    .cle-rv__all{display:inline-block;padding:12px 22px;border-radius:8px;background:var(--rv-gold);color:#1a140c;font-weight:700;font-size:15px;text-decoration:none}
+    .cle-rv__all:hover{filter:brightness(1.08)}
+    .cle-rv__attr{font-size:13px;color:var(--rv-muted)}
+    .cle-rv__attr span{color:#fff;font-family:Roboto,Arial,sans-serif;font-weight:500}
+    .cle-rv a:focus-visible,.cle-rv button:focus-visible{outline:2px solid var(--rv-gold);outline-offset:3px;border-radius:4px}
+    @media (max-width:900px){
+      .cle-rv{padding:56px 18px}
+      .cle-rv__list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px;min-height:0}
+      .cle-rv__item{flex:0 0 84%;scroll-snap-align:start}
+    }
+  </style>
+
+  <div class="cle-rv__head">
+    <h2 id="cle-rv-title" class="cle-rv__title">What Cleveland homeowners say after selling to us</h2>
+    <div class="cle-rv__summary" aria-live="polite">
+      <span class="cle-rv__score" id="cle-rv-score"></span>
+      <div>
+        <span class="cle-rv__stars" id="cle-rv-stars" aria-hidden="true"></span><br>
+        <strong id="cle-rv-count"></strong> on Google
+      </div>
+    </div>
+  </div>
+
+  <ul class="cle-rv__list" id="cle-rv-list"></ul>
+
+  <div class="cle-rv__foot">
+    <a class="cle-rv__all" id="cle-rv-all" href="#" target="_blank" rel="noopener">Read all reviews on Google</a>
+    <p class="cle-rv__attr">Reviews from <span>Google Maps</span></p>
+  </div>
+</section>
+
+<script>
+(function () {
+  /* ---- Settings (edit only these) ---- */
+  var API_KEY = 'PASTE_MAPS_KEY_HERE';   // Maps JS key: restrict to clehomebuyers.com + Maps JS API & Places API (New)
+  var PLACE_ID = 'PASTE_PLACE_ID_HERE';     // from Google's Place ID Finder
+  var MAX_REVIEWS = 3;                      // Google returns up to 5
+  var TIMEOUT_MS = 8000;                    // hide section if Google doesn't answer
+  /* ------------------------------------ */
+
+  var root = document.getElementById('cle-rv');
+  if (!root || API_KEY.indexOf('PASTE_') === 0 || PLACE_ID.indexOf('PASTE_') === 0) return; // stays hidden until configured
+
+  var done = false;
+  function hide() { done = true; root.hidden = true; }
+  window.gm_authFailure = hide; // bad key, wrong domain or quota reached -> hide, never show a broken box
+
+  var STAR = '<svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></svg>';
+  function stars(n) {
+    var s = ''; for (var i = 0; i < Math.round(n || 0); i++) s += STAR; return s;
+  }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text; // textContent: review text is never treated as HTML
+    return e;
+  }
+
+  function render(place) {
+    var reviews = (place.reviews || []).filter(function (r) { return r && r.text; }).slice(0, MAX_REVIEWS);
+    if (!place.rating || !reviews.length) return hide();
+
+    document.getElementById('cle-rv-score').textContent = place.rating.toFixed(1);
+    document.getElementById('cle-rv-stars').innerHTML = stars(place.rating);
+    document.getElementById('cle-rv-count').textContent =
+      place.userRatingCount + (place.userRatingCount === 1 ? ' review' : ' reviews');
+    if (place.googleMapsURI) document.getElementById('cle-rv-all').href = place.googleMapsURI;
+
+    var list = document.getElementById('cle-rv-list');
+    reviews.forEach(function (r) {
+      var li = el('li', 'cle-rv__item');
+      var st = el('span', 'cle-rv__stars');
+      st.innerHTML = stars(r.rating);
+      st.setAttribute('aria-label', r.rating + ' out of 5 stars');
+      var p = el('p', 'cle-rv__text', r.text);
+      li.appendChild(st); li.appendChild(p);
+
+      var who = el('div', 'cle-rv__who');
+      var a = r.authorAttribution || {};
+      if (a.photoURI) {
+        var img = el('img', 'cle-rv__avatar');
+        img.src = a.photoURI; img.alt = ''; img.width = 36; img.height = 36;
+        img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+        who.appendChild(img);
+      }
+      var box = el('div');
+      var name = el(a.uri ? 'a' : 'span', 'cle-rv__name', a.displayName || 'Google user');
+      if (a.uri) { name.href = a.uri; name.target = '_blank'; name.rel = 'noopener'; }
+      box.appendChild(name);
+      box.appendChild(el('span', 'cle-rv__when', r.relativePublishTimeDescription || ''));
+      who.appendChild(box);
+      li.appendChild(who);
+      list.appendChild(li);
+
+      requestAnimationFrame(function () {
+        if (p.scrollHeight > p.clientHeight + 2) {
+          var more = el('button', 'cle-rv__more', 'Read full review');
+          more.type = 'button';
+          more.setAttribute('aria-expanded', 'false');
+          more.addEventListener('click', function () {
+            var open = li.classList.toggle('is-open');
+            more.textContent = open ? 'Show less' : 'Read full review';
+            more.setAttribute('aria-expanded', String(open));
+          });
+          li.insertBefore(more, who);
+        }
+      });
+    });
+    done = true;
+    root.hidden = false;
+    root.style.visibility = '';
+  }
+
+  window.__cleRvInit = function () {
+    google.maps.importLibrary('places').then(function (lib) {
+      var place = new lib.Place({ id: PLACE_ID, requestedLanguage: 'en' });
+      return place.fetchFields({ fields: ['rating', 'userRatingCount', 'reviews', 'googleMapsURI'] })
+        .then(function () { render(place); });
+    }).catch(hide);
+  };
+
+  function load() {
+    var s = document.createElement('script');
+    s.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(API_KEY) +
+            '&v=weekly&loading=async&callback=__cleRvInit';
+    s.async = true;
+    s.onerror = hide;
+    document.head.appendChild(s);
+    setTimeout(function () { if (!done) hide(); }, TIMEOUT_MS);
+  }
+
+  // Load only when the visitor is about to reach this section: keeps the homepage fast (SOP-3)
+  // and uses one API call per real view, not per page load.
+  // The section needs a layout box to be observed, so it is invisible (not hidden) until reviews arrive.
+  root.hidden = false; root.style.visibility = 'hidden';
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { io.disconnect(); load(); }
+    }, { rootMargin: '300px 0px' });
+    io.observe(root);
+  } else { load(); }
+})();
+</script>

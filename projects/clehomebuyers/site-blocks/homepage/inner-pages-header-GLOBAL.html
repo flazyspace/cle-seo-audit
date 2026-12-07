@@ -1,0 +1,797 @@
+<!-- ============================================================
+     2026-11-10 [XX]: "Educational Resources" -> /educational-resources and "Service Areas" -> /service-areas menu links. Nothing else changed.
+     CLE HOME BUYERS — GLOBAL HEADER
+     VERSION: Inner Pages (article pages, city pages, guides)
+     
+     FIXES APPLIED:
+     ✅ Desktop CTA: href → button + modal (was navigating user away)
+     ✅ Mobile CTA: href → button + modal (same issue)
+     ✅ Mobile phone: emoji replaced with inline SVG (consistent with site)
+     ✅ CTA label: "Get My Offer" → "Get Free Valuation" (fits research intent)
+     
+     NOTES:
+     - Modal ID: chbInnerModal (unique — no conflict with homepage modals)
+     - Form ID: SbbW9LzLdT16kXYhlzXa (matches all other modals on site)
+     - All nav links use absolute URLs — safe for any inner page slug
+     - body { padding-top: 72px } injected — check for conflicts in GHL
+     ============================================================ -->
+
+<header class="chb-header" id="chb-header" role="banner">
+  <div class="chb-header-inner">
+
+    <!-- LOGO + BUSINESS NAME -->
+    <a
+      href="https://clehomebuyers.com/"
+      class="chb-logo"
+      aria-label="CLE Home Buyers — return to homepage"
+    >
+      <img
+        src="https://assets.cdn.filesafe.space/0fnv3A5xDCC5HpP1fo1e/media/69d819399c84d38e9e8898e3.svg"
+        alt="CLE Home Buyers logo"
+        class="chb-logo-img"
+        width="40"
+        height="40"
+        loading="eager"
+        decoding="async"
+      >
+      <div class="chb-logo-text">
+        <span class="chb-logo-name">CLE Home Buyers</span>
+      </div>
+    </a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="chb-nav" aria-label="Main navigation">
+      <ul class="chb-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/"                         class="chb-nav-link">Home</a></li>
+        <li><a href="https://clehomebuyers.com/#how-it-works"             class="chb-nav-link">How It Works</a></li>
+        <li><a href="https://clehomebuyers.com/#about"                    class="chb-nav-link">About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas"            class="chb-nav-link">Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources"    class="chb-nav-link">Educational Resources</a></li>
+        <li><a href="https://clehomebuyers.com/#market-hub"               class="chb-nav-link">Market Hub</a></li>
+      </ul>
+    </nav>
+
+    <!-- FIXED: CTA opens modal instead of navigating away from article -->
+    <div class="chb-header-cta">
+      <button
+        type="button"
+        class="chb-header-btn chb-inner-open-modal"
+        aria-label="Get a free home valuation from CLE Home Buyers"
+      >
+        Get Free Valuation
+      </button>
+    </div>
+
+    <!-- MOBILE HAMBURGER -->
+    <button
+      class="chb-hamburger"
+      id="chb-hamburger"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="chb-mobile-menu"
+    >
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+    </button>
+
+  </div><!-- /.chb-header-inner -->
+
+  <!-- MOBILE MENU -->
+  <div
+    class="chb-mobile-menu"
+    id="chb-mobile-menu"
+    aria-hidden="true"
+    role="dialog"
+    aria-label="Mobile navigation"
+  >
+
+    <div class="chb-mobile-logo-wrap">
+      <img
+        src="https://assets.cdn.filesafe.space/0fnv3A5xDCC5HpP1fo1e/media/69d819399c84d38e9e8898e3.svg"
+        alt="CLE Home Buyers"
+        class="chb-mobile-logo-img"
+        width="32"
+        height="32"
+        loading="lazy"
+      >
+      <span class="chb-mobile-logo-name">CLE Home Buyers</span>
+    </div>
+
+    <nav aria-label="Mobile main navigation">
+      <ul class="chb-mobile-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/"                       class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">🏠</span>Home</a></li>
+        <li><a href="https://clehomebuyers.com/#how-it-works"           class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">⚙️</span>How It Works</a></li>
+        <li><a href="https://clehomebuyers.com/#about"                  class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">👋</span>About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas"          class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📍</span>Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources"  class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📚</span>Educational Resources</a></li>
+        <li><a href="https://clehomebuyers.com/#market-hub"             class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📊</span>Market Hub</a></li>
+      </ul>
+
+      <div class="chb-mobile-cta-wrap">
+
+        <!-- FIXED: opens modal instead of navigating away -->
+        <button
+          type="button"
+          class="chb-mobile-cta-btn chb-inner-open-modal"
+          onclick="closeMobileMenu()"
+          aria-label="Get a free home valuation"
+        >
+          Get Free Valuation →
+        </button>
+
+        <!-- FIXED: SVG phone icon instead of emoji -->
+        <a href="tel:+12167774150" class="chb-mobile-phone" aria-label="Call CLE Home Buyers at (216) 777-4150">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.3.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.28.19 2.47.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z"/>
+          </svg>
+          (216) 777-4150
+        </a>
+
+      </div>
+    </nav>
+  </div><!-- /.chb-mobile-menu -->
+
+  <div class="chb-backdrop" id="chb-backdrop" aria-hidden="true" onclick="closeMobileMenu()"></div>
+
+</header>
+
+<!-- MODAL — unique ID chbInnerModal, no conflict with homepage modals -->
+<div
+  class="chb-inner-modal"
+  id="chbInnerModal"
+  hidden
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="chbInnerModalTitle"
+>
+  <div class="chb-inner-modal-bg" data-inner-modal-close aria-hidden="true"></div>
+  <div class="chb-inner-modal-box">
+
+    <div class="chb-inner-modal-head">
+      <h2 id="chbInnerModalTitle">Get Your Free Home Valuation</h2>
+      <button
+        class="chb-inner-modal-close"
+        id="chbInnerModalClose"
+        type="button"
+        aria-label="Close valuation form"
+      >
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="chb-inner-modal-body">
+      <iframe
+        src="https://api.leadconnectorhq.com/widget/form/SbbW9LzLdT16kXYhlzXa?notrack=true"
+        title="CLE Home Buyers Free Home Valuation Form"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen"
+      ></iframe>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.chb-header,
+.chb-header *,
+.chb-header *::before,
+.chb-header *::after,
+.chb-inner-modal,
+.chb-inner-modal *,
+.chb-inner-modal *::before,
+.chb-inner-modal *::after {
+  box-sizing: border-box;
+}
+
+.chb-header {
+  --chh-black:     #0B0A06;
+  --chh-charcoal:  #161209;
+  --chh-gold:      #C8A44A;
+  --chh-gold-lt:   #DFBE6A;
+  --chh-gold-pale: #F4DC96;
+  --chh-gold-dk:   #9A7220;
+  --chh-cream:     #F7F1E4;
+  --chh-gray-lt:   #9C9278;
+  --chh-white:     #FFFFFF;
+  --chh-ease:      all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --chh-h:         72px;
+  --chh-container: 1200px;
+  --chh-z:         9000;
+
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--chh-h);
+  z-index: var(--chh-z);
+  font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+  background: rgba(11, 10, 6, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(200, 164, 74, 0.14);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chb-header.chb-scrolled {
+  background: rgba(11, 10, 6, 0.97);
+  border-bottom-color: rgba(200, 164, 74, 0.22);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.chb-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: var(--chh-container);
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ── LOGO ── */
+.chb-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: opacity 0.25s ease;
+}
+
+.chb-logo:hover { opacity: 0.82; }
+
+.chb-logo:focus-visible {
+  outline: 2px solid var(--chh-gold-lt);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.chb-logo-img {
+  display: block;
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  order: 0;
+}
+
+.chb-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  order: 2;
+}
+
+.chb-logo-name {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--chh-white);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* Thin vertical divider between logo image and name */
+.chb-logo::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 22px;
+  background: rgba(200, 164, 74, 0.3);
+  flex-shrink: 0;
+  order: 1;
+}
+
+/* Mobile drawer logo */
+.chb-mobile-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 20px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(200, 164, 74, 0.12);
+}
+
+.chb-mobile-logo-img {
+  display: block;
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.chb-mobile-logo-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--chh-white);
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+/* ── DESKTOP NAV ── */
+.chb-nav {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+}
+
+.chb-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.chb-nav-link {
+  display: inline-block;
+  padding: 7px 11px;
+  color: var(--chh-gray-lt);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: var(--chh-ease);
+  position: relative;
+}
+
+.chb-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: 11px; right: 11px;
+  height: 1.5px;
+  background: var(--chh-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.chb-nav-link:hover {
+  color: var(--chh-white);
+  background: rgba(200, 164, 74, 0.08);
+}
+
+.chb-nav-link:hover::after { transform: scaleX(1); }
+
+.chb-nav-link:focus-visible {
+  outline: 2px solid var(--chh-gold-lt);
+  outline-offset: 2px;
+}
+
+/* ── CTA BUTTON — now a <button> that opens modal ── */
+.chb-header-cta { flex-shrink: 0; }
+
+.chb-header-btn {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, var(--chh-gold) 0%, var(--chh-gold-dk) 100%);
+  color: var(--chh-black);
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: var(--chh-ease);
+  box-shadow: 0 4px 16px rgba(200, 164, 74, 0.24);
+}
+
+.chb-header-btn:hover {
+  background: linear-gradient(135deg, var(--chh-gold-pale) 0%, var(--chh-gold) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(200, 164, 74, 0.36);
+}
+
+.chb-header-btn:active {
+  transform: translateY(0);
+  background: linear-gradient(135deg, var(--chh-gold-dk) 0%, #6a5010 100%);
+}
+
+.chb-header-btn:focus-visible {
+  outline: 2px solid var(--chh-gold-lt);
+  outline-offset: 2px;
+}
+
+/* ── HAMBURGER ── */
+.chb-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px; height: 40px;
+  background: rgba(200, 164, 74, 0.1);
+  border: 1px solid rgba(200, 164, 74, 0.22);
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 10px 9px;
+  flex-shrink: 0;
+  transition: var(--chh-ease);
+}
+
+.chb-hamburger:hover {
+  background: rgba(200, 164, 74, 0.18);
+  border-color: rgba(200, 164, 74, 0.38);
+}
+
+.chb-hamburger:focus-visible {
+  outline: 2px solid var(--chh-gold-lt);
+  outline-offset: 2px;
+}
+
+.chb-ham-line {
+  display: block;
+  width: 100%; height: 2px;
+  background: var(--chh-gold-lt);
+  border-radius: 2px;
+  transition: transform 0.28s ease, opacity 0.28s ease;
+  transform-origin: center;
+}
+
+.chb-header.chb-menu-open .chb-ham-line:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.chb-header.chb-menu-open .chb-ham-line:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.chb-header.chb-menu-open .chb-ham-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── MOBILE MENU ── */
+.chb-mobile-menu {
+  position: fixed;
+  top: var(--chh-h);
+  right: 0;
+  width: min(340px, 90vw);
+  height: calc(100vh - var(--chh-h));
+  background: var(--chh-charcoal);
+  border-left: 1px solid rgba(200, 164, 74, 0.18);
+  box-shadow: -8px 0 40px rgba(0, 0, 0, 0.5);
+  transform: translateX(100%);
+  transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow-y: auto;
+  z-index: calc(var(--chh-z) - 1);
+  padding: 24px 24px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chb-mobile-menu.chb-menu-visible { transform: translateX(0); }
+
+.chb-mobile-nav-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.chb-mobile-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  color: var(--chh-cream);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: var(--chh-ease);
+}
+
+.chb-mobile-link:hover {
+  background: rgba(200, 164, 74, 0.08);
+  border-color: rgba(200, 164, 74, 0.16);
+  color: var(--chh-white);
+}
+
+.chb-mobile-link:focus-visible {
+  outline: 2px solid var(--chh-gold-lt);
+  outline-offset: 2px;
+}
+
+.chb-mobile-icon {
+  font-size: 1.05rem;
+  width: 22px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.chb-mobile-cta-wrap {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(200, 164, 74, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* FIXED: now a <button> that opens modal */
+.chb-mobile-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--chh-gold) 0%, var(--chh-gold-dk) 100%);
+  color: var(--chh-black);
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 14px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  transition: var(--chh-ease);
+  box-shadow: 0 4px 16px rgba(200, 164, 74, 0.28);
+}
+
+.chb-mobile-cta-btn:hover {
+  background: linear-gradient(135deg, var(--chh-gold-pale) 0%, var(--chh-gold) 100%);
+  transform: translateY(-1px);
+}
+
+.chb-mobile-cta-btn:focus-visible {
+  outline: 2px solid var(--chh-gold-lt);
+  outline-offset: 2px;
+}
+
+/* FIXED: SVG phone button */
+.chb-mobile-phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--chh-gold-lt);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px;
+  border: 1px solid rgba(200, 164, 74, 0.22);
+  border-radius: 8px;
+  transition: var(--chh-ease);
+}
+
+.chb-mobile-phone svg { color: var(--chh-gold-lt); flex-shrink: 0; }
+
+.chb-mobile-phone:hover {
+  background: rgba(200, 164, 74, 0.08);
+  color: var(--chh-white);
+  border-color: rgba(200, 164, 74, 0.38);
+}
+
+.chb-mobile-phone:hover svg { color: var(--chh-white); }
+
+/* ── BACKDROP ── */
+.chb-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: calc(var(--chh-z) - 2);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.32s ease;
+  backdrop-filter: blur(2px);
+}
+
+.chb-backdrop.chb-backdrop-visible {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* ── PAGE OFFSET — pushes content below fixed header ── */
+body { padding-top: var(--chh-h, 72px); }
+
+/* ── MODAL ── */
+.chb-inner-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100004;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.chb-inner-modal[hidden] { display: none !important; }
+
+.chb-inner-modal-bg {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  cursor: pointer;
+}
+
+.chb-inner-modal-box {
+  position: relative;
+  z-index: 1;
+  width: min(96vw, 820px);
+  height: min(88vh, 760px);
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.32);
+  display: flex;
+  flex-direction: column;
+  animation: chbInnerModalIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes chbInnerModalIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.97); }
+  to   { opacity: 1; transform: none; }
+}
+
+.chb-inner-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 12px 52px;
+  background: #fffdf8;
+  border-bottom: 1px solid rgba(212, 166, 42, 0.2);
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.chb-inner-modal-head h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0b0b0d;
+  text-align: center;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+.chb-inner-modal-close {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px; height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(212, 166, 42, 0.25);
+  border-radius: 50%;
+  background: #fff;
+  color: #0b0b0d;
+  cursor: pointer;
+  transition: background 0.22s ease, border-color 0.22s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.chb-inner-modal-close:hover { background: #fdf6e3; border-color: #d4a62a; }
+
+.chb-inner-modal-close:focus-visible {
+  outline: 2px solid #f0d470;
+  outline-offset: 2px;
+}
+
+.chb-inner-modal-body { flex: 1 1 auto; overflow: hidden; }
+.chb-inner-modal-body iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1100px) {
+  .chb-header-inner { padding: 0 28px; }
+}
+
+@media (max-width: 960px) {
+  .chb-nav          { display: none; }
+  .chb-header-cta   { display: none; }
+  .chb-hamburger    { display: flex; }
+}
+
+@media (max-width: 400px) {
+  .chb-logo-text  { display: none; }
+  .chb-logo::after { display: none; }
+  .chb-logo-img   { height: 30px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chb-header,
+  .chb-ham-line,
+  .chb-mobile-menu,
+  .chb-backdrop,
+  .chb-nav-link,
+  .chb-mobile-link,
+  .chb-header-btn,
+  .chb-mobile-cta-btn,
+  .chb-logo,
+  .chb-inner-modal-close {
+    transition: none !important;
+    animation: none !important;
+  }
+  .chb-inner-modal-box { animation: none; }
+}
+</style>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── Scroll darken ── */
+  var header = document.getElementById('chb-header');
+  function onScroll() {
+    header.classList.toggle('chb-scrolled', window.scrollY > 10);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── Mobile menu ── */
+  var hamburger = document.getElementById('chb-hamburger');
+  var menu      = document.getElementById('chb-mobile-menu');
+  var backdrop  = document.getElementById('chb-backdrop');
+
+  function openMobileMenu() {
+    header.classList.add('chb-menu-open');
+    menu.classList.add('chb-menu-visible');
+    backdrop.classList.add('chb-backdrop-visible');
+    menu.removeAttribute('aria-hidden');
+    hamburger.setAttribute('aria-expanded', 'true');
+    hamburger.setAttribute('aria-label', 'Close navigation menu');
+    document.body.style.overflow = 'hidden';
+  }
+
+  window.closeMobileMenu = function () {
+    header.classList.remove('chb-menu-open');
+    menu.classList.remove('chb-menu-visible');
+    backdrop.classList.remove('chb-backdrop-visible');
+    menu.setAttribute('aria-hidden', 'true');
+    hamburger.setAttribute('aria-expanded', 'false');
+    hamburger.setAttribute('aria-label', 'Open navigation menu');
+    document.body.style.overflow = '';
+  };
+
+  hamburger.addEventListener('click', function () {
+    header.classList.contains('chb-menu-open') ? closeMobileMenu() : openMobileMenu();
+  });
+
+  /* ── Modal ── */
+  var modal    = document.getElementById('chbInnerModal');
+  var closeBtn = document.getElementById('chbInnerModalClose');
+  var openBtns = document.querySelectorAll('.chb-inner-open-modal');
+  var prevOver = '';
+
+  function openModal() {
+    if (!modal) return;
+    prevOver = document.body.style.overflow || '';
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { if (closeBtn) closeBtn.focus(); }, 60);
+  }
+
+  function closeModal() {
+    if (!modal) return;
+    modal.hidden = true;
+    document.body.style.overflow = prevOver;
+  }
+
+  openBtns.forEach(function (btn) { btn.addEventListener('click', openModal); });
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.getAttribute('data-inner-modal-close') !== null) closeModal();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (modal && !modal.hidden) { closeModal(); return; }
+      if (header.classList.contains('chb-menu-open')) closeMobileMenu();
+    }
+  });
+
+})();
+</script>

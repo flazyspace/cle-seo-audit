@@ -1,0 +1,193 @@
+<!-- ============================================================
+     2026-11-10 [XX]: "Educational Resources" menu links -> /educational-resources page (section moved off homepage).
+     2026-11-10 [XX]: "Service Areas" menu links -> /service-areas page (area cards moved off homepage).
+     2026-11-10 [XX]: "Get My Offer" (desktop + mobile) now opens the free-valuation popup form; falls back to #how-it-works.
+     CLE HOME BUYERS — GLOBAL HEADER
+     VERSION: Homepage ONLY
+     2026-09-02: Phone updated (440) 429-1744 → (216) 859-0452
+     FIXES APPLIED:
+     ✅ Business name: "CLE Home Buyers" (consistent, no missing S)
+     ✅ All anchor links correct (#how-it-works, #about, etc.)
+     ✅ Tel link: href="tel:+12168590452" (+ prefix on all instances)
+     ✅ Logo SVG from CDN
+     ============================================================ -->
+
+<header class="chb-header" id="chb-header" role="banner">
+  <div class="chb-header-inner">
+
+    <a href="https://clehomebuyers.com/" class="chb-logo" aria-label="CLE Home Buyers — return to homepage">
+      <img
+        src="https://assets.cdn.filesafe.space/0fnv3A5xDCC5HpP1fo1e/media/69d819399c84d38e9e8898e3.svg"
+        alt="CLE Home Buyers logo"
+        class="chb-logo-img"
+        width="40" height="40"
+        loading="eager"
+        decoding="async"
+      >
+      <div class="chb-logo-text">
+        <span class="chb-logo-name">CLE Home Buyers</span>
+      </div>
+    </a>
+
+    <nav class="chb-nav" aria-label="Main navigation">
+      <ul class="chb-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/" class="chb-nav-link">Home</a></li>
+        <li><a href="#how-it-works" class="chb-nav-link">How It Works</a></li>
+        <li><a href="#about" class="chb-nav-link">About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas" class="chb-nav-link">Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources" class="chb-nav-link">Educational Resources</a></li>
+        <li><a href="#market-hub" class="chb-nav-link">Market Hub</a></li>
+      </ul>
+    </nav>
+
+    <div class="chb-header-cta">
+      <a href="#how-it-works" class="chb-header-btn" aria-label="Get a free cash offer for your Cleveland home">
+        Get My Offer
+      </a>
+    </div>
+
+    <button class="chb-hamburger" id="chb-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="chb-mobile-menu">
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+    </button>
+
+  </div>
+
+  <div class="chb-mobile-menu" id="chb-mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <div class="chb-mobile-logo-wrap">
+      <img
+        src="https://assets.cdn.filesafe.space/0fnv3A5xDCC5HpP1fo1e/media/69d819399c84d38e9e8898e3.svg"
+        alt="CLE Home Buyers" class="chb-mobile-logo-img" width="32" height="32" loading="lazy">
+      <span class="chb-mobile-logo-name">CLE Home Buyers</span>
+    </div>
+    <nav aria-label="Mobile main navigation">
+      <ul class="chb-mobile-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">🏠</span>Home</a></li>
+        <li><a href="#how-it-works" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">⚙️</span>How It Works</a></li>
+        <li><a href="#about" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">👋</span>About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📍</span>Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📚</span>Educational Resources</a></li>
+        <li><a href="#market-hub" class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📊</span>Market Hub</a></li>
+      </ul>
+      <div class="chb-mobile-cta-wrap">
+        <a href="#how-it-works" class="chb-mobile-cta-btn" onclick="closeMobileMenu()">Get My Free Offer →</a>
+        <!-- 2026-09-02: tel link updated to +1 (216) 859-0452 -->
+        <a href="tel:+12167774150" class="chb-mobile-phone">📞 (216) 777-4150</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="chb-backdrop" id="chb-backdrop" aria-hidden="true" onclick="closeMobileMenu()"></div>
+</header>
+
+<style>
+.chb-header, .chb-header *, .chb-header *::before, .chb-header *::after { box-sizing: border-box; }
+
+.chb-header {
+  --chh-black:     #0B0A06;
+  --chh-charcoal:  #161209;
+  --chh-gold:      #C8A44A;
+  --chh-gold-lt:   #DFBE6A;
+  --chh-gold-pale: #F4DC96;
+  --chh-gold-dk:   #9A7220;
+  --chh-cream:     #F7F1E4;
+  --chh-gray-lt:   #9C9278;
+  --chh-white:     #FFFFFF;
+  --chh-ease:      all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --chh-h:         72px;
+  --chh-container: 1200px;
+  --chh-z:         9000;
+  position: fixed; top: 0; left: 0; right: 0;
+  height: var(--chh-h); z-index: var(--chh-z);
+  font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+  background: rgba(11,10,6,0.88);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(200,164,74,0.14);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.chb-header.chb-scrolled {
+  background: rgba(11,10,6,0.97);
+  border-bottom-color: rgba(200,164,74,0.22);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+}
+.chb-header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 20px; max-width: var(--chh-container); height: 100%;
+  margin: 0 auto; padding: 0 40px;
+}
+.chb-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; transition: opacity 0.25s ease; }
+.chb-logo:hover { opacity: 0.82; }
+.chb-logo:focus-visible { outline: 2px solid var(--chh-gold-lt); outline-offset: 3px; border-radius: 4px; }
+.chb-logo-img { display: block; height: 36px; width: auto; object-fit: contain; flex-shrink: 0; }
+.chb-logo-text { display: flex; flex-direction: column; line-height: 1; }
+.chb-logo-name { font-size: 15px; font-weight: 800; color: var(--chh-white); letter-spacing: -0.02em; white-space: nowrap; }
+.chb-logo::after { content: ''; display: block; width: 1px; height: 22px; background: rgba(200,164,74,0.3); flex-shrink: 0; order: 1; }
+.chb-logo-img { order: 0; } .chb-logo-text { order: 2; }
+.chb-nav { display: flex; align-items: center; flex: 1; justify-content: center; }
+.chb-nav-list { display: flex; align-items: center; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.chb-nav-link { display: inline-block; padding: 7px 11px; color: var(--chh-gray-lt); text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.01em; border-radius: 6px; white-space: nowrap; transition: var(--chh-ease); position: relative; }
+.chb-nav-link::after { content: ''; position: absolute; bottom: 4px; left: 11px; right: 11px; height: 1.5px; background: var(--chh-gold); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease; }
+.chb-nav-link:hover { color: var(--chh-white); background: rgba(200,164,74,0.08); }
+.chb-nav-link:hover::after { transform: scaleX(1); }
+.chb-nav-link:focus-visible { outline: 2px solid var(--chh-gold-lt); outline-offset: 2px; }
+.chb-header-cta { flex-shrink: 0; }
+.chb-header-btn { display: inline-flex; align-items: center; background: linear-gradient(135deg, var(--chh-gold) 0%, var(--chh-gold-dk) 100%); color: var(--chh-black); font-family: 'DM Sans', Arial, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase; padding: 10px 20px; border-radius: 6px; text-decoration: none; white-space: nowrap; transition: var(--chh-ease); box-shadow: 0 4px 16px rgba(200,164,74,0.24); }
+.chb-header-btn:hover { background: linear-gradient(135deg, var(--chh-gold-pale) 0%, var(--chh-gold) 100%); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(200,164,74,0.36); }
+.chb-header-btn:focus-visible { outline: 2px solid var(--chh-gold-lt); outline-offset: 2px; }
+.chb-hamburger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 40px; height: 40px; background: rgba(200,164,74,0.1); border: 1px solid rgba(200,164,74,0.22); border-radius: 8px; cursor: pointer; padding: 10px 9px; flex-shrink: 0; transition: var(--chh-ease); }
+.chb-hamburger:hover { background: rgba(200,164,74,0.18); border-color: rgba(200,164,74,0.38); }
+.chb-ham-line { display: block; width: 100%; height: 2px; background: var(--chh-gold-lt); border-radius: 2px; transition: transform 0.28s ease, opacity 0.28s ease; transform-origin: center; }
+.chb-header.chb-menu-open .chb-ham-line:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.chb-header.chb-menu-open .chb-ham-line:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.chb-header.chb-menu-open .chb-ham-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.chb-mobile-menu { position: fixed; top: var(--chh-h); right: 0; width: min(340px, 90vw); height: calc(100vh - var(--chh-h)); background: var(--chh-charcoal); border-left: 1px solid rgba(200,164,74,0.18); box-shadow: -8px 0 40px rgba(0,0,0,0.5); transform: translateX(100%); transition: transform 0.32s cubic-bezier(0.4,0,0.2,1); overflow-y: auto; z-index: calc(var(--chh-z) - 1); padding: 24px 24px 40px; display: flex; flex-direction: column; }
+.chb-mobile-menu.chb-menu-visible { transform: translateX(0); }
+.chb-mobile-logo-wrap { display: flex; align-items: center; gap: 10px; padding-bottom: 20px; margin-bottom: 16px; border-bottom: 1px solid rgba(200,164,74,0.12); }
+.chb-mobile-logo-img { display: block; height: 30px; width: auto; object-fit: contain; flex-shrink: 0; }
+.chb-mobile-logo-name { font-size: 14px; font-weight: 800; color: var(--chh-white); letter-spacing: -0.015em; white-space: nowrap; }
+.chb-mobile-nav-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.chb-mobile-link { display: flex; align-items: center; gap: 12px; padding: 13px 16px; color: var(--chh-cream); text-decoration: none; font-size: 15px; font-weight: 600; border-radius: 10px; border: 1px solid transparent; transition: var(--chh-ease); }
+.chb-mobile-link:hover { background: rgba(200,164,74,0.08); border-color: rgba(200,164,74,0.16); color: var(--chh-white); }
+.chb-mobile-icon { font-size: 1.05rem; width: 22px; text-align: center; flex-shrink: 0; }
+.chb-mobile-cta-wrap { margin-top: auto; padding-top: 24px; border-top: 1px solid rgba(200,164,74,0.14); display: flex; flex-direction: column; gap: 12px; }
+.chb-mobile-cta-btn { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--chh-gold) 0%, var(--chh-gold-dk) 100%); color: var(--chh-black); font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; padding: 14px 20px; border-radius: 8px; text-decoration: none; transition: var(--chh-ease); box-shadow: 0 4px 16px rgba(200,164,74,0.28); }
+.chb-mobile-cta-btn:hover { background: linear-gradient(135deg, var(--chh-gold-pale) 0%, var(--chh-gold) 100%); transform: translateY(-1px); }
+.chb-mobile-phone { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--chh-gold-lt); text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px; border: 1px solid rgba(200,164,74,0.22); border-radius: 8px; transition: var(--chh-ease); }
+.chb-mobile-phone:hover { background: rgba(200,164,74,0.08); color: var(--chh-white); }
+.chb-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: calc(var(--chh-z) - 2); opacity: 0; pointer-events: none; transition: opacity 0.32s ease; backdrop-filter: blur(2px); }
+.chb-backdrop.chb-backdrop-visible { opacity: 1; pointer-events: all; }
+body { padding-top: var(--chh-h, 72px); }
+#how-it-works, #about, #service-areas, #educational-resources, #market-hub { scroll-margin-top: 80px; }
+@media (max-width: 1100px) { .chb-header-inner { padding: 0 28px; } }
+@media (max-width: 960px) { .chb-nav { display: none; } .chb-header-cta { display: none; } .chb-hamburger { display: flex; } }
+@media (max-width: 400px) { .chb-logo-text { display: none; } .chb-logo::after { display: none; } .chb-logo-img { height: 30px; } }
+@media (prefers-reduced-motion: reduce) { .chb-header, .chb-ham-line, .chb-mobile-menu, .chb-backdrop, .chb-nav-link, .chb-mobile-link, .chb-header-btn, .chb-mobile-cta-btn, .chb-logo { transition: none !important; animation: none !important; } }
+</style>
+
+<script>
+(function () {
+  var header = document.getElementById('chb-header');
+  var hamburger = document.getElementById('chb-hamburger');
+  var menu = document.getElementById('chb-mobile-menu');
+  var backdrop = document.getElementById('chb-backdrop');
+  function onScroll() { header.classList.toggle('chb-scrolled', window.scrollY > 10); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  function openMobileMenu() { header.classList.add('chb-menu-open'); menu.classList.add('chb-menu-visible'); backdrop.classList.add('chb-backdrop-visible'); menu.removeAttribute('aria-hidden'); hamburger.setAttribute('aria-expanded', 'true'); hamburger.setAttribute('aria-label', 'Close navigation menu'); document.body.style.overflow = 'hidden'; }
+  window.closeMobileMenu = function () { header.classList.remove('chb-menu-open'); menu.classList.remove('chb-menu-visible'); backdrop.classList.remove('chb-backdrop-visible'); menu.setAttribute('aria-hidden', 'true'); hamburger.setAttribute('aria-expanded', 'false'); hamburger.setAttribute('aria-label', 'Open navigation menu'); document.body.style.overflow = ''; };
+  hamburger.addEventListener('click', function () { header.classList.contains('chb-menu-open') ? closeMobileMenu() : openMobileMenu(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('chb-menu-open')) closeMobileMenu(); });
+  // 2026-11-10: "Get My Offer" opens the free-valuation popup form (hero form, same form as the rest of the site)
+  // instead of only scrolling. Falls back to scrolling to #how-it-works if no popup is on the page.
+  function openOfferForm(e) {
+    var opener = document.querySelector('.chb-open-modal') || document.querySelector('.chb-proc-open-modal') || document.querySelector('.chb-cta-open-modal');
+    if (!opener) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (header.classList.contains('chb-menu-open')) closeMobileMenu();
+    opener.click();
+  }
+  document.querySelectorAll('.chb-header-btn, .chb-mobile-cta-btn').forEach(function (b) { b.addEventListener('click', openOfferForm); });
+  var anchorLinks = document.querySelectorAll('.chb-nav-link[href^="#"], .chb-mobile-link[href^="#"], .chb-header-btn[href^="#"], .chb-mobile-cta-btn[href^="#"]');
+  anchorLinks.forEach(function (link) { link.addEventListener('click', function (e) { var target = document.querySelector(this.getAttribute('href')); if (!target) return; e.preventDefault(); var top = target.getBoundingClientRect().top + window.pageYOffset - (header.offsetHeight || 72) - 8; window.scrollTo({ top: top, behavior: 'smooth' }); }); });
+})();
+</script>

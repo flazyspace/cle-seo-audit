@@ -1,0 +1,338 @@
+<!-- ============================================================
+     CLE HOME BUYERS | EDUCATIONAL RESOURCES HUB PAGE (/educational-resources)
+     GHL Custom Code Block — paste as-is into the new page (inner header + footer stay as global sections)
+
+     2026-11-10 [XX]: NEW PAGE (client request: guides off the homepage)
+     ✅ Dark + light bands alternate, matching the homepage (dark hero/guides, light reviews)
+     ✅ Hub for every guide: 3 seller guides + 5 market articles + 6 neighborhood pages
+     ✅ Added: "Guides by situation", seller FAQ (visible only — FAQ schema stays in the
+        master block per SOP-4), breadcrumb, "Updated" date
+     ✅ Figures reused from live site pages only; general guidance has no new claims
+     ✅ One H1; no JSON-LD in this block (page schema goes in the page head, see head file)
+     ✅ "Get Free Valuation" opens the inner-header popup form; falls back to the phone number
+     ============================================================ -->
+<div class="chb-hub">
+<style>
+.chb-hub{--d-bg1:#0B0A06;--d-bg2:#161209;--d-card:#221e10;--d-line:rgba(200,164,74,.22);--d-text:#F7F1E4;--d-soft:#d9d0bb;--d-mute:#a99f86;
+  --l-card:#fff;--l-ink:#0b0b0d;--l-text:#4f493f;--l-mute:#655f52;--l-line:rgba(212,166,42,.22);
+  --gold:#C8A44A;--gold-lt:#DFBE6A;--gold-dk:#9A7220;--gold-ink:#8a6306;
+  font-family:'DM Sans',Arial,Helvetica,sans-serif}
+.chb-hub *{box-sizing:border-box}
+.chb-hub a{color:inherit}
+.chb-hub a:focus-visible,.chb-hub button:focus-visible,.chb-hub summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.hub-band{padding:80px 20px;scroll-margin-top:100px}
+.hub-wrap{max-width:1200px;margin:0 auto}
+.hub-dark{background:linear-gradient(180deg,var(--d-bg1) 0%,var(--d-bg2) 100%);color:var(--d-text)}
+.hub-light{background:linear-gradient(180deg,#f7f3e8 0%,#fff 100%);color:var(--l-ink)}
+
+/* headings */
+.hub-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hub-pill i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#f0d470,var(--gold-dk))}
+.hub-dark .hub-pill{border:1px solid var(--d-line);color:var(--gold-lt);background:rgba(200,164,74,.08)}
+.hub-light .hub-pill{border:1px solid var(--l-line);color:var(--l-ink);background:#fff}
+.chb-hub h1{margin:18px 0 18px;font-size:clamp(32px,4.6vw,54px);line-height:1.07;font-weight:800;letter-spacing:-.02em;color:#fff;max-width:880px}
+.chb-hub h2{margin:14px 0 10px;font-size:clamp(26px,3vw,36px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hub-dark h2{color:#fff}.hub-light h2{color:var(--l-ink)}
+.hub-head{max-width:720px;margin-bottom:32px}
+.hub-head p{margin:0;font-size:16.5px;line-height:1.7}
+.hub-dark .hub-head p{color:var(--d-soft)}.hub-light .hub-head p{color:var(--l-mute)}
+.chb-hub h3{margin:0;font-size:19.5px;line-height:1.3;font-weight:700}
+
+/* intro */
+.hub-crumb{margin:0 0 26px;padding:0;list-style:none;display:flex;gap:8px;font-size:14px;color:var(--d-mute)}
+.hub-crumb li+li:before{content:"/";margin-right:8px;color:var(--d-mute)}
+.hub-crumb a{text-decoration:none;color:var(--d-soft)}.hub-crumb a:hover{color:var(--gold-lt)}
+.hub-lede{margin:0;max-width:760px;font-size:18px;line-height:1.7;color:var(--d-soft)}
+.hub-meta{margin:18px 0 0;font-size:14px;color:var(--d-mute)}
+.hub-jump{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.hub-jump a{display:inline-block;padding:10px 16px;border:1px solid var(--d-line);border-radius:10px;text-decoration:none;font-size:15px;font-weight:600;background:var(--d-card)}
+.hub-jump a:hover{border-color:var(--gold)}
+
+/* card grids */
+.hub-grid{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hub-card{display:flex;flex-direction:column;gap:12px;padding:26px 24px;border-radius:18px;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.hub-dark .hub-card{background:var(--d-card);border:1px solid var(--d-line)}
+.hub-light .hub-card{background:var(--l-card);border:1px solid var(--l-line);border-top:3px solid var(--gold);box-shadow:0 14px 32px rgba(0,0,0,.06)}
+a.hub-card:hover{transform:translateY(-2px)}
+.hub-dark a.hub-card:hover{border-color:var(--gold)}
+.hub-light a.hub-card:hover{box-shadow:0 18px 40px rgba(0,0,0,.1)}
+.hub-dark .hub-card h3{color:#fff}.hub-light .hub-card h3{color:var(--l-ink)}
+.hub-card p{margin:0;font-size:15.5px;line-height:1.68}
+.hub-dark .hub-card p{color:#cfc6b0}.hub-light .hub-card p{color:var(--l-text)}
+.hub-card ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.6}
+.hub-light .hub-card ul{color:var(--l-mute)}
+.hub-tag{align-self:flex-start;font-size:13px;font-weight:700}
+.hub-dark .hub-tag{color:var(--gold-lt)}.hub-light .hub-tag{color:var(--gold-ink)}
+.hub-go{margin-top:auto;padding-top:8px;font-size:15px;font-weight:700}
+.hub-dark .hub-go{color:var(--gold-lt)}.hub-light .hub-go{color:var(--gold-ink)}
+.hub-feature{grid-column:span 2}
+.hub-light .hub-feature{background:linear-gradient(135deg,#fffaf0,#fff)}
+.hub-feature h3{font-size:24px}
+
+/* situations */
+.hub-sit{padding:24px;border-radius:18px;background:var(--d-card);border:1px solid var(--d-line);display:flex;flex-direction:column;gap:10px}
+.hub-sit h3{color:#fff;font-size:18.5px}
+.hub-sit p{margin:0;font-size:15px;line-height:1.65;color:#cfc6b0}
+.hub-sit a{margin-top:auto;padding-top:6px;font-size:14.5px;font-weight:700;color:var(--gold-lt);text-decoration:none}
+.hub-sit a:hover{text-decoration:underline}
+
+/* neighborhoods */
+.hub-areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hub-area{display:block;padding:20px 22px;border-radius:14px;text-decoration:none;background:var(--d-card);border:1px solid var(--d-line)}
+.hub-area:hover{border-color:var(--gold)}
+.hub-area b{display:block;font-size:17px;color:#fff;margin-bottom:6px}
+.hub-area span{display:block;font-size:14.5px;line-height:1.55;color:#bfb59c}
+.hub-area em{display:block;margin-top:10px;font-style:normal;font-size:14px;font-weight:700;color:var(--gold-lt)}
+
+/* faq */
+.hub-faq{max-width:860px}
+.hub-faq details{background:#fff;border:1px solid var(--l-line);border-radius:14px;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.04)}
+.hub-faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 22px;position:relative;font-weight:700;font-size:17px;color:var(--l-ink)}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--gold-ink)}
+.hub-faq details[open] summary:after{content:"–"}
+.hub-faq .hub-ans{padding:0 22px 20px;font-size:15.5px;line-height:1.72;color:var(--l-text)}
+.hub-faq .hub-ans p{margin:0 0 10px}
+.hub-faq .hub-ans a{color:var(--gold-ink);font-weight:700}
+
+/* cta */
+.hub-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px;padding:36px;border:1px solid rgba(200,164,74,.45);border-radius:20px;background:linear-gradient(135deg,#2a2412,#161209)}
+.hub-cta h2{margin:0;color:#fff}
+.hub-cta p{margin:8px 0 0;color:var(--d-soft);font-size:16.5px;max-width:560px}
+.hub-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hub-btn{display:inline-block;padding:15px 24px;border-radius:10px;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer;border:0;font-family:inherit}
+.hub-btn--gold{background:linear-gradient(135deg,#f0d470,var(--gold) 55%,var(--gold-dk));color:#0B0A06}
+.hub-btn--line{background:transparent;color:var(--d-text);border:1px solid var(--d-line)}
+.hub-btn--line:hover{border-color:var(--gold)}
+.hub-note{margin:34px auto 0;max-width:820px;font-size:14px;line-height:1.6;color:var(--d-mute);text-align:center}
+
+@media (max-width:980px){.hub-grid,.hub-areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.hub-band{padding:56px 16px}.hub-grid,.hub-areas{grid-template-columns:1fr}.hub-feature{grid-column:auto}.hub-cta{padding:24px}.hub-faq summary{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.hub-card{transition:none}a.hub-card:hover{transform:none}}
+</style>
+
+<!-- 1. INTRO (dark) -->
+<header class="hub-band hub-dark" id="educational-resources">
+  <div class="hub-wrap">
+    <ol class="hub-crumb" aria-label="Breadcrumb">
+      <li><a href="https://clehomebuyers.com/">Home</a></li>
+      <li aria-current="page">Educational Resources</li>
+    </ol>
+    <span class="hub-pill"><i></i>Educational Resources</span>
+    <h1>Cleveland Home Selling Guides &amp; Local Market Insights</h1>
+    <p class="hub-lede">Selling a home in Cleveland involves understanding your options, knowing what your property is worth in today’s market, and choosing the path that fits your situation. These free guides give you clear, local answers — no pressure, no sales pitch.</p>
+    <p class="hub-meta">Written by the CLE Home Buyers team in Cleveland, Ohio · Updated November 2026</p>
+    <ul class="hub-jump" aria-label="Jump to a section">
+      <li><a href="#seller-guides">Selling guides</a></li>
+      <li><a href="#by-situation">Guides by situation</a></li>
+      <li><a href="#market-updates">Market updates</a></li>
+      <li><a href="#neighborhoods">Your neighborhood</a></li>
+      <li><a href="#seller-faq">Seller FAQ</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- 2. SELLER GUIDES (light) -->
+<section class="hub-band hub-light" id="seller-guides" aria-labelledby="hub-guides">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Start here</span>
+      <h2 id="hub-guides">How to sell a house in Cleveland: the three essential guides</h2>
+      <p>Most Cleveland sellers start with the same three questions: which way to sell, what the house is really worth, and whether a cash sale or a listing makes more sense.</p>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card" href="https://clehomebuyers.com/how-to-sell-house-cleveland">
+        <span class="hub-tag">📋 Seller Guide</span>
+        <h3>How to Sell a House in Cleveland (2026 Complete Guide)</h3>
+        <p>Cleveland homeowners have two main paths: list with an agent or sell directly for cash. The right choice depends on your home’s condition, your timeline, and how much uncertainty you’re willing to manage.</p>
+        <ul><li>Traditional listing vs. direct cash sale — side by side</li><li>What Cleveland buyers expect in 2026</li><li>How to avoid the most costly seller mistakes</li></ul>
+        <span class="hub-go">Read the full guide</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/what-determines-your-home-value-in-cleveland">
+        <span class="hub-tag">💰 Home Value</span>
+        <h3>What Determines Your Home Value in Cleveland?</h3>
+        <p>Home value in Cleveland is driven by five factors: property condition, neighborhood demand, recent comparable sales, your pricing strategy, and the type of buyer you attract.</p>
+        <ul><li>The 5 core value drivers in Cleveland’s market</li><li>Why Zillow and online estimates are often wrong</li><li>How buyers actually calculate what to offer</li></ul>
+        <span class="hub-go">Read the full guide</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/cash-vs-traditional-sale">
+        <span class="hub-tag">⚖️ Compare Options</span>
+        <h3>Cash vs. Traditional Sale — What’s Better for Cleveland Homeowners?</h3>
+        <p>A traditional sale can maximize price if your home is move-in ready and you can wait 30 to 90 days. A cash sale is better when speed, certainty, or condition matters more than squeezing the top dollar.</p>
+        <ul><li>Speed vs. maximum sale price — real trade-offs</li><li>Agent commissions, repairs, and hidden costs</li><li>Which path fits your goals and timeline</li></ul>
+        <span class="hub-go">Read the full guide</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. GUIDES BY SITUATION (dark) -->
+<section class="hub-band hub-dark" id="by-situation" aria-labelledby="hub-sit">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Find your situation</span>
+      <h2 id="hub-sit">Which guide fits your situation?</h2>
+      <p>Every sale starts from a different place. Pick the one closest to yours and start with the guide that answers it best.</p>
+    </div>
+    <div class="hub-grid">
+      <div class="hub-sit">
+        <h3>The house needs repairs or updates</h3>
+        <p>Listing usually means fixing the house first or pricing it for the repairs a buyer will make. A direct cash sale skips repairs entirely. Compare what you would actually keep both ways before deciding.</p>
+        <a href="https://clehomebuyers.com/cash-vs-traditional-sale">Compare cash vs. traditional sale</a>
+      </div>
+      <div class="hub-sit">
+        <h3>You need to sell on a deadline</h3>
+        <p>A job move, a new home or a financial deadline changes the math. Selling time depends mostly on condition and pricing, so start by knowing how long similar homes take in your part of Cleveland.</p>
+        <a href="https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland">See how long homes take to sell</a>
+      </div>
+      <div class="hub-sit">
+        <h3>You inherited a house</h3>
+        <p>An inherited home usually has to go through the estate or probate process before it can be sold, and timing depends on the estate. The executor or an estate attorney can confirm what is needed before you set a sale date.</p>
+        <a href="https://clehomebuyers.com/how-to-sell-house-cleveland">Read the Cleveland selling guide</a>
+      </div>
+      <div class="hub-sit">
+        <h3>You own a rental you no longer want</h3>
+        <p>Your options depend on the lease. Selling after tenants move out opens the house to all buyers; selling with tenants in place usually means selling to an investor. Know your lease dates before you choose.</p>
+        <a href="https://clehomebuyers.com/how-to-sell-house-cleveland">Read the Cleveland selling guide</a>
+      </div>
+      <div class="hub-sit">
+        <h3>You’re not sure what it’s worth</h3>
+        <p>Online estimates often miss local details like condition, street-by-street demand and recent nearby sales. Learn what Cleveland buyers actually pay for before you pick a price or accept an offer.</p>
+        <a href="https://clehomebuyers.com/what-determines-your-home-value-in-cleveland">Learn what sets your home’s value</a>
+      </div>
+      <div class="hub-sit">
+        <h3>You’re deciding when to sell</h3>
+        <p>Season matters less than most people think. Pricing and presentation usually outweigh timing, but buyer activity does change through the year in Cleveland.</p>
+        <a href="https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland">Find the best time to sell</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. MARKET UPDATES (light) -->
+<section class="hub-band hub-light" id="market-updates" aria-labelledby="hub-market">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Market Hub</span>
+      <h2 id="hub-market">Cleveland housing market updates for sellers</h2>
+      <p>What is actually driving prices, selling times and buyer demand in Cleveland right now.</p>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card hub-feature" href="https://clehomebuyers.com/cleveland-housing-market-trends-2026">
+        <span class="hub-tag">Featured analysis · 8 min read</span>
+        <h3>Cleveland Housing Market Trends (2026 Update)</h3>
+        <p>Cleveland home prices are showing moderate growth in 2026 — but not uniformly. Updated, move-in ready homes are selling fast with competitive offers. Outdated or overpriced homes face longer timelines and price reductions.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland">
+        <span class="hub-tag">⏱ Selling Time</span>
+        <h3>How Long Do Homes Take to Sell in Cleveland?</h3>
+        <p>Move-in ready Cleveland homes typically sell in 7 to 21 days. Homes that are overpriced or need significant repairs can sit on the market for 120 days or more.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland">
+        <span class="hub-tag">📅 Timing</span>
+        <h3>Best Time to Sell a House in Cleveland</h3>
+        <p>Spring — March through May — brings the most active buyers in Cleveland. However, a well-priced, well-presented home can sell in any season.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest">
+        <span class="hub-tag">📈 Neighborhood Growth</span>
+        <h3>Which Cleveland Neighborhoods Are Growing Fastest?</h3>
+        <p>Tremont, Ohio City, and Lakewood continue to lead Cleveland’s appreciation in 2026, driven by walkability, local investment, and buyer demand.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+      <a class="hub-card" href="https://clehomebuyers.com/what-affects-home-value-in-cleveland">
+        <span class="hub-tag">💰 Home Value</span>
+        <h3>What Affects Home Value in Cleveland?</h3>
+        <p>Five factors drive Cleveland home values. Condition and pricing are the two levers sellers can actually control.</p>
+        <span class="hub-go">Read the article</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. NEIGHBORHOODS (dark) -->
+<section class="hub-band hub-dark" id="neighborhoods" aria-labelledby="hub-areas">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Local markets</span>
+      <h2 id="hub-areas">Selling a house in your Cleveland neighborhood</h2>
+      <p>Each neighborhood has its own market dynamics. Pick yours for local detail and a home value based on local data, not generic estimates.</p>
+    </div>
+    <div class="hub-areas">
+      <a class="hub-area" href="https://clehomebuyers.com/sell-house-fast-tremont"><b>Tremont, Cleveland</b><span>Premium lifestyle market where updated homes move fast.</span><em>Selling in Tremont</em></a>
+      <a class="hub-area" href="https://clehomebuyers.com/sell-home-fast-in-ohio-city"><b>Ohio City, Cleveland</b><span>Consistent buyer activity driven by walkability and ongoing redevelopment.</span><em>Selling in Ohio City</em></a>
+      <a class="hub-area" href="https://clehomebuyers.com/sell-home-fast-lakewood"><b>Lakewood, Ohio</b><span>High buyer demand with limited inventory.</span><em>Selling in Lakewood</em></a>
+      <a class="hub-area" href="https://clehomebuyers.com/sell-home-fast-parma"><b>Parma, Ohio</b><span>High-volume family market where accurate pricing matters most.</span><em>Selling in Parma</em></a>
+      <a class="hub-area" href="https://clehomebuyers.com/sell-home-fast-brook-park"><b>Brook Park, Ohio</b><span>Value-focused buyers are active year-round.</span><em>Selling in Brook Park</em></a>
+      <a class="hub-area" href="https://clehomebuyers.com/sell-home-fast-brooklyn"><b>Brooklyn, Ohio</b><span>Stable, community-driven market where fair pricing attracts motivated buyers.</span><em>Selling in Brooklyn</em></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. SELLER FAQ (light) — visible only; FAQPage schema lives in the master block (SOP-4) -->
+<section class="hub-band hub-light" id="seller-faq" aria-labelledby="hub-faq">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Seller FAQ</span>
+      <h2 id="hub-faq">Common questions about selling a house in Cleveland</h2>
+    </div>
+    <div class="hub-faq">
+      <details>
+        <summary>How long does it take to sell a house in Cleveland?</summary>
+        <div class="hub-ans"><p>Move-in ready Cleveland homes typically sell in 7 to 21 days. Homes that are overpriced or need significant repairs can sit on the market for 120 days or more. Closing adds more time after you accept an offer.</p><p><a href="https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland">Read: How long do homes take to sell in Cleveland?</a></p></div>
+      </details>
+      <details>
+        <summary>When is the best time to sell a house in Cleveland?</summary>
+        <div class="hub-ans"><p>Spring — March through May — brings the most active buyers. A well-priced, well-presented home can still sell in any season, and pricing usually matters more than timing.</p><p><a href="https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland">Read: Best time to sell a house in Cleveland</a></p></div>
+      </details>
+      <details>
+        <summary>What affects my home’s value the most?</summary>
+        <div class="hub-ans"><p>Five factors: property condition, neighborhood demand, recent comparable sales, your pricing strategy, and the type of buyer you attract. Condition and pricing are the two you can actually control.</p><p><a href="https://clehomebuyers.com/what-determines-your-home-value-in-cleveland">Read: What determines your home value in Cleveland?</a></p></div>
+      </details>
+      <details>
+        <summary>Is a cash offer always lower than listing?</summary>
+        <div class="hub-ans"><p>Not always in what you keep. A listing can bring a higher sale price for a move-in ready home, but commissions, repairs, concessions and months of holding costs come out of it. Compare the money you would walk away with, not just the price.</p><p><a href="https://clehomebuyers.com/cash-vs-traditional-sale">Read: Cash vs. traditional sale</a></p></div>
+      </details>
+      <details>
+        <summary>Do I have to make repairs before selling?</summary>
+        <div class="hub-ans"><p>It depends on how you sell. Buyers using a mortgage often expect repairs or ask for credits after an inspection. A direct cash sale is usually as-is. Some Cleveland-area cities also have their own requirements when a home is sold, so check with your city before listing.</p></div>
+      </details>
+      <details>
+        <summary>Which areas does CLE Home Buyers serve?</summary>
+        <div class="hub-ans"><p>Tremont, Ohio City, Lakewood, Parma, Brook Park, Brooklyn and surrounding Greater Cleveland and Northeast Ohio communities.</p><p><a href="#neighborhoods">See neighborhood guides</a></p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 7. NEXT STEP (dark) -->
+<section class="hub-band hub-dark" aria-labelledby="hub-cta">
+  <div class="hub-wrap">
+    <div class="hub-cta">
+      <div>
+        <h2 id="hub-cta">Want to know what your home is worth?</h2>
+        <p>CLE Home Buyers analyzes your specific property — not just your zip code. Free, no obligation.</p>
+      </div>
+      <div class="hub-btns">
+        <button type="button" class="hub-btn hub-btn--gold" data-hub-valuation>Get Free Valuation</button>
+        <a class="hub-btn hub-btn--line" href="tel:+12167774150">Call (216) 777-4150</a>
+      </div>
+    </div>
+    <p class="hub-note">All guides and market analysis are written by the CLE Home Buyers team based in Cleveland, Ohio. We cover Tremont, Ohio City, Lakewood, Parma, Brook Park, Brooklyn, and surrounding Northeast Ohio communities.</p>
+  </div>
+</section>
+
+<script>
+(function () {
+  var btn = document.querySelector('[data-hub-valuation]');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var opener = document.querySelector('.chb-inner-open-modal'); // inner-page header popup form
+    if (opener) { opener.click(); return; }
+    window.location.href = 'tel:+12167774150';
+  });
+})();
+</script>
+</div>

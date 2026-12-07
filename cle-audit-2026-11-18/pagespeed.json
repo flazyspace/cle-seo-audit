@@ -1,0 +1,47 @@
+{
+  "/": {
+    "error": null,
+    "perfScore": 0.71,
+    "lab": {
+      "LCP_ms": 3732.519960190815,
+      "CLS": 0.0001163081172374005,
+      "TBT_ms": 695
+    },
+    "field": {
+      "LCP_ms": null,
+      "CLS": null,
+      "INP_ms": null
+    },
+    "lcpElement": null
+  },
+  "/sell-home-fast-lakewood": {
+    "error": null,
+    "perfScore": 0.44,
+    "lab": {
+      "LCP_ms": 15231.992228506753,
+      "CLS": 0,
+      "TBT_ms": 1941
+    },
+    "field": {
+      "LCP_ms": null,
+      "CLS": null,
+      "INP_ms": null
+    },
+    "lcpElement": null
+  },
+  "/how-to-sell-house-cleveland": {
+    "error": null,
+    "perfScore": 0.96,
+    "lab": {
+      "LCP_ms": 2038.5099932614496,
+      "CLS": 0,
+      "TBT_ms": 192.99999999999955
+    },
+    "field": {
+      "LCP_ms": null,
+      "CLS": null,
+      "INP_ms": null
+    },
+    "lcpElement": null
+  }
+}

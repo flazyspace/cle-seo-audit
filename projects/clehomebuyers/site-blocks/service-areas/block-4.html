@@ -1,0 +1,80 @@
+<!-- ============================================================
+     CLE HOME BUYERS | /service-areas | BLOCK 4 of 5: Service area FAQ — light (visible only; FAQ schema stays in master block, SOP-4)
+     2026-11-10 [XX]: new page block (client request: area cards off the homepage).
+     Self-contained (own styles). Non-A2P. No JSON-LD. Copy reused from the live site.
+     Order on page: 1 Intro, 2 Neighborhood cards, 3 How we value + at a glance, 4 FAQ, 5 CTA
+     ============================================================ -->
+<div class="chb-hub">
+<style>
+.chb-hub{--d-bg1:#0B0A06;--d-bg2:#161209;--d-card:#221e10;--d-line:rgba(200,164,74,.22);--d-text:#F7F1E4;--d-soft:#d9d0bb;--d-mute:#a99f86;
+  --l-card:#fff;--l-ink:#0b0b0d;--l-text:#4f493f;--l-mute:#655f52;--l-line:rgba(212,166,42,.22);
+  --gold:#C8A44A;--gold-lt:#DFBE6A;--gold-dk:#9A7220;--gold-ink:#8a6306;
+  font-family:'DM Sans',Arial,Helvetica,sans-serif}
+.chb-hub *{box-sizing:border-box}
+:where(.chb-hub) a{color:inherit}
+.chb-hub a:focus-visible,.chb-hub button:focus-visible,.chb-hub summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.hub-band{padding:80px 20px;scroll-margin-top:100px}
+.hub-wrap{max-width:1200px;margin:0 auto}
+.hub-dark{background:linear-gradient(180deg,var(--d-bg1) 0%,var(--d-bg2) 100%);color:var(--d-text)}
+.hub-light{background:linear-gradient(180deg,#f7f3e8 0%,#fff 100%);color:var(--l-ink)}
+/* headings */
+.hub-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hub-pill i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#f0d470,var(--gold-dk))}
+.hub-dark .hub-pill{border:1px solid var(--d-line);color:var(--gold-lt);background:rgba(200,164,74,.08)}
+.hub-light .hub-pill{border:1px solid var(--l-line);color:var(--l-ink);background:#fff}
+:where(.chb-hub) h1{margin:18px 0 18px;font-size:clamp(32px,4.6vw,54px);line-height:1.07;font-weight:800;letter-spacing:-.02em;color:#fff;max-width:880px}
+:where(.chb-hub) h2{margin:14px 0 10px;font-size:clamp(26px,3vw,36px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hub-dark h2{color:#fff}
+.hub-light h2{color:var(--l-ink)}
+.hub-head{max-width:720px;margin-bottom:32px}
+.hub-head p{margin:0;font-size:16.5px;line-height:1.7}
+.hub-dark .hub-head p{color:var(--d-soft)}
+.hub-light .hub-head p{color:var(--l-mute)}
+:where(.chb-hub) h3{margin:0;font-size:19.5px;line-height:1.3;font-weight:700}
+/* faq */
+.hub-faq{max-width:860px}
+.hub-faq details{background:#fff;border:1px solid var(--l-line);border-radius:14px;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.04)}
+.hub-faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 22px;position:relative;font-weight:700;font-size:17px;color:var(--l-ink)}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--gold-ink)}
+.hub-faq details[open] summary:after{content:"–"}
+.hub-faq .hub-ans{padding:0 22px 20px;font-size:15.5px;line-height:1.72;color:var(--l-text)}
+.hub-faq .hub-ans p{margin:0 0 10px}
+.hub-faq .hub-ans a{color:var(--gold-ink);font-weight:700}
+@media (max-width:640px){.hub-band{padding:56px 16px}.hub-faq summary{font-size:16px}}
+</style>
+<section class="hub-band hub-light" id="areas-faq" aria-labelledby="sa-faq">
+  <div class="hub-wrap">
+    <div class="hub-head">
+      <span class="hub-pill"><i></i>Service area FAQ</span>
+      <h2 id="sa-faq">Questions about the areas we serve</h2>
+    </div>
+    <div class="hub-faq">
+      <details>
+        <summary>Which Cleveland neighborhoods does CLE Home Buyers buy houses in?</summary>
+        <div class="hub-ans"><p>Tremont, Ohio City, Lakewood, Parma, Brook Park, and Brooklyn, plus surrounding Greater Cleveland and Northeast Ohio communities.</p></div>
+      </details>
+      <details>
+        <summary>Do you buy houses outside these neighborhoods?</summary>
+        <div class="hub-ans"><p>Yes. We serve all of Greater Cleveland and Northeast Ohio. Call <a href="tel:+12167774150">(216) 777-4150</a> or request a free valuation to check your address.</p></div>
+      </details>
+      <details>
+        <summary>Does my neighborhood change what my house is worth?</summary>
+        <div class="hub-ans"><p>Yes. Buyer demand, recent nearby sales and the type of buyers active in your area differ from one neighborhood to the next. We use local data for your specific property, not a zip-code average.</p><p><a href="https://clehomebuyers.com/what-determines-your-home-value-in-cleveland">Read: What determines your home value in Cleveland?</a></p></div>
+      </details>
+      <details>
+        <summary>Which Cleveland neighborhoods are growing fastest?</summary>
+        <div class="hub-ans"><p>Tremont, Ohio City, and Lakewood continue to lead Cleveland’s appreciation in 2026, driven by walkability, local investment, and buyer demand. Parma and Brook Park show steady value driven by affordability and consistent family buyer activity.</p><p><a href="https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest">Read: Which Cleveland neighborhoods are growing fastest?</a></p></div>
+      </details>
+      <details>
+        <summary>How long does it take to sell a house in Cleveland?</summary>
+        <div class="hub-ans"><p>Move-in ready Cleveland homes typically sell in 7 to 21 days. Homes that are overpriced or need significant repairs can sit on the market for 120 days or more.</p><p><a href="https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland">Read: How long do homes take to sell in Cleveland?</a></p></div>
+      </details>
+      <details>
+        <summary>Do you buy houses that need repairs?</summary>
+        <div class="hub-ans"><p>Yes. We buy houses for cash across Cleveland and Northeast Ohio in any condition, with no fees, no commissions, and a closing date you choose.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+</div>

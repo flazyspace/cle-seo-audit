@@ -1,0 +1,119 @@
+﻿<header class="chb-header" id="chb-header" role="banner">
+  <div class="chb-header-inner">
+
+    <!-- LOGO + BUSINESS NAME -->
+    <a
+      href="https://clehomebuyers.com/"
+      class="chb-logo"
+      aria-label="CLE Home Buyers — return to homepage"
+    >
+      <img
+        src="https://files.leadconnectorhq.com/file/6afac4ea77a01e4622217091/cle-logo-1.webp"
+        alt="CLE Home Buyers logo"
+        class="chb-logo-img"
+        width="40"
+        height="40"
+        loading="eager"
+        decoding="async"
+      >
+      <div class="chb-logo-text">
+        <span class="chb-logo-name">CLE Home Buyers</span>
+      </div>
+    </a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="chb-nav" aria-label="Main navigation">
+      <ul class="chb-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/"                         class="chb-nav-link">Home</a></li>
+        <li><a href="https://clehomebuyers.com/#how-it-works"             class="chb-nav-link">How It Works</a></li>
+        <li><a href="https://clehomebuyers.com/#about"                    class="chb-nav-link">About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas"            class="chb-nav-link">Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources"    class="chb-nav-link">Educational Resources</a></li>
+        <li><a href="https://clehomebuyers.com/#market-hub"               class="chb-nav-link">Market Hub</a></li>
+      </ul>
+    </nav>
+
+    <!-- FIXED: CTA opens modal instead of navigating away from article -->
+    <div class="chb-header-cta">
+      <button
+        type="button"
+        class="chb-header-btn chb-inner-open-modal"
+        aria-label="Get a free home valuation from CLE Home Buyers"
+      >
+        Get Free Valuation
+      </button>
+    </div>
+
+    <!-- MOBILE HAMBURGER -->
+    <button
+      class="chb-hamburger"
+      id="chb-hamburger"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="chb-mobile-menu"
+    >
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+      <span class="chb-ham-line"></span>
+    </button>
+
+  </div><!-- /.chb-header-inner -->
+
+  <!-- MOBILE MENU -->
+  <div
+    class="chb-mobile-menu"
+    id="chb-mobile-menu"
+    aria-hidden="true"
+    role="dialog"
+    aria-label="Mobile navigation"
+  >
+
+    <div class="chb-mobile-logo-wrap">
+      <img
+        src="https://files.leadconnectorhq.com/file/6afac4ea77a01e4622217091/cle-logo-1.webp"
+        alt="CLE Home Buyers"
+        class="chb-mobile-logo-img"
+        width="32"
+        height="32"
+        loading="lazy"
+      >
+      <span class="chb-mobile-logo-name">CLE Home Buyers</span>
+    </div>
+
+    <nav aria-label="Mobile main navigation">
+      <ul class="chb-mobile-nav-list" role="list">
+        <li><a href="https://clehomebuyers.com/"                       class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">🏠</span>Home</a></li>
+        <li><a href="https://clehomebuyers.com/#how-it-works"           class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">⚙️</span>How It Works</a></li>
+        <li><a href="https://clehomebuyers.com/#about"                  class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">👋</span>About Us</a></li>
+        <li><a href="https://clehomebuyers.com/service-areas"          class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📍</span>Service Areas</a></li>
+        <li><a href="https://clehomebuyers.com/educational-resources"  class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📚</span>Educational Resources</a></li>
+        <li><a href="https://clehomebuyers.com/#market-hub"             class="chb-mobile-link" onclick="closeMobileMenu()"><span class="chb-mobile-icon" aria-hidden="true">📊</span>Market Hub</a></li>
+      </ul>
+
+      <div class="chb-mobile-cta-wrap">
+
+        <!-- FIXED: opens modal instead of navigating away -->
+        <button
+          type="button"
+          class="chb-mobile-cta-btn chb-inner-open-modal"
+          onclick="closeMobileMenu()"
+          aria-label="Get a free home valuation"
+        >
+          Get Free Valuation →
+        </button>
+
+        <!-- FIXED: SVG phone icon instead of emoji -->
+        <a href="tel:+12167774150" class="chb-mobile-phone" aria-label="Call CLE Home Buyers at (216) 777-4150">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.3.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.28.19 2.47.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z"/>
+          </svg>
+          (216) 777-4150
+        </a>
+
+      </div>
+    </nav>
+  </div><!-- /.chb-mobile-menu -->
+
+  <div class="chb-backdrop" id="chb-backdrop" aria-hidden="true" onclick="closeMobileMenu()"></div>
+
+</header>

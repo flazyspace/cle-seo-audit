@@ -1,0 +1,310 @@
+<!-- 2026-11-11 [XX]: PageSpeed fixes: Google map is now click-to-load (button "Show map"), same size, no layout shift; page dots now 24x24px tap targets (dot drawn inside); popup "View on Google" link has a default href (was "link not crawlable"). -->
+<!-- ============================================================
+     CLE HOME BUYERS | GOOGLE REVIEWS CAROUSEL (own block, place right after the hero)
+     2026-11-10 [XX]: Reviews moved out of the How It Works block and rebuilt as a carousel.
+       - Same real Google reviews and styling as the Oct 29 section, map card and footer kept
+       - "Read full review" opens the complete review in a popup
+       - Optional LIVE mode: fill MAPS_KEY + PLACE_ID below and the latest Google reviews,
+         rating and review count load automatically (static reviews stay as fallback)
+       - Non-A2P block. No JSON-LD (SOP-4).
+     ============================================================ -->
+<section class="clehb-rev" id="reviews" aria-labelledby="clehb-rev-title">
+  <div class="clehb-rev__wrap">
+    <span class="clehb-rev__eyebrow"><span class="clehb-rev__dot"></span>Google Reviews</span>
+    <h2 class="clehb-rev__title" id="clehb-rev-title">Real Reviews from <em>Real Cleveland Homeowners</em></h2>
+    <a class="clehb-rev__score" href="https://g.page/r/CQudjZXf1KbQEAE" target="_blank" rel="noopener">
+      <span class="clehb-rev__g" aria-hidden="true">G</span>
+      <strong data-rev-rating>5.0</strong>
+      <span class="clehb-rev__stars" aria-hidden="true">★★★★★</span>
+      <span><span data-rev-count>28</span> Google reviews</span>
+    </a>
+
+    <div class="clehb-rev__carousel" aria-roledescription="carousel" aria-label="Customer reviews">
+      <button type="button" class="clehb-rev__nav clehb-rev__nav--prev" aria-label="Previous reviews">‹</button>
+      <div class="clehb-rev__track" tabindex="0" aria-label="Reviews, scroll sideways">
+        <!-- Static real reviews (always in the page; live reviews are added in front of these) -->
+        <figure class="clehb-rev__card" data-author="Ellis M.">
+          <div class="clehb-rev__stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Sam and his team helped me and my brother sell a rental we were tired of holding. Tenants had moved out, left a mess and it was a headache we didn’t want to deal with. Sam came in and got us a quick easy sale.”</blockquote>
+          <figcaption><span class="clehb-rev__av">E</span><span><b>Ellis M.</b><small>Google review</small></span></figcaption>
+        </figure>
+        <figure class="clehb-rev__card" data-author="Grant P.">
+          <div class="clehb-rev__stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Had a great experience with CLE Home Buyers. They made everything simple, gave me a fair cash offer, and closed fast. Couldn’t have asked for an easier process.”</blockquote>
+          <figcaption><span class="clehb-rev__av">G</span><span><b>Grant P.</b><small>Google review</small></span></figcaption>
+        </figure>
+        <figure class="clehb-rev__card" data-author="Caleb O.">
+          <div class="clehb-rev__stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Great company. They took care of me when I was looking to sell, and made it a quick process. They were very diligent and were easy to work with compared to the other groups who reached out in the past.”</blockquote>
+          <figcaption><span class="clehb-rev__av">C</span><span><b>Caleb O.</b><small>Google review</small></span></figcaption>
+        </figure>
+        <figure class="clehb-rev__card" data-author="Charlie W.">
+          <div class="clehb-rev__stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Great group of guys and a great company here in Cleveland, run by locals who really know the market in and out. Reach out to them if you are looking to sell your house quickly and effectively.”</blockquote>
+          <figcaption><span class="clehb-rev__av">C</span><span><b>Charlie W.</b><small>Google review</small></span></figcaption>
+        </figure>
+        <figure class="clehb-rev__card" data-author="Vanwayne C.">
+          <div class="clehb-rev__stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“The team at CLE Home Buyers was great to work with! They gave me an offer I liked and were honest throughout the process. Would definitely recommend.”</blockquote>
+          <figcaption><span class="clehb-rev__av">V</span><span><b>Vanwayne C.</b><small>Google review</small></span></figcaption>
+        </figure>
+        <figure class="clehb-rev__card" data-author="Carter B.">
+          <div class="clehb-rev__stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“When I was looking to sell, Sammy made it quick and painless. These guys are very professional and you can tell they love what they do.”</blockquote>
+          <figcaption><span class="clehb-rev__av">C</span><span><b>Carter B.</b><small>Google review</small></span></figcaption>
+        </figure>
+      </div>
+      <button type="button" class="clehb-rev__nav clehb-rev__nav--next" aria-label="Next reviews">›</button>
+      <div class="clehb-rev__dots" role="tablist" aria-label="Choose review page"></div>
+    </div>
+
+    <div class="clehb-rev__map">
+      <div class="clehb-rev__maphead">
+        <span class="clehb-rev__mapt"><span class="clehb-rev__dot"></span>Find CLE Home Buyers on Google Maps</span>
+        <a href="tel:+12167774150">Call (216) 777-4150</a>
+      </div>
+      <div class="clehb-rev__mapload" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d116208.44021079617!2d-81.75637069232967!3d41.34164494191619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd66a7c27e9e5f25%3A0xd0a6d4df958d9d0b!2sCLE%20Home%20Buyers!5e0!3m2!1sen!2sus!4v1794061072383!5m2!1sen!2sus">
+        <span class="clehb-rev__pin" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+        <b>CLE Home Buyers</b>
+        <span>3681 Green Road, Suite 306, Beachwood, OH 44122</span>
+        <span class="clehb-rev__mapbtns">
+          <button type="button" class="clehb-rev__mapshow">Show map</button>
+          <a href="https://g.page/r/CQudjZXf1KbQEAE" target="_blank" rel="noopener">Open in Google Maps</a>
+        </span>
+      </div>
+    </div>
+
+    <div class="clehb-rev__foot">
+      <a class="clehb-rev__btn" href="https://g.page/r/CQudjZXf1KbQEAE" target="_blank" rel="noopener">Read All <span data-rev-count>28</span> Reviews on Google</a>
+      <p>Reviews shown as written by customers on our Google Business Profile.</p>
+    </div>
+  </div>
+
+  <dialog class="clehb-rev__dlg" aria-labelledby="clehb-rev-dlg-name">
+    <div class="clehb-rev__dlgin">
+      <button type="button" class="clehb-rev__dlgx" aria-label="Close review">×</button>
+      <div class="clehb-rev__stars" data-dlg-stars></div>
+      <p class="clehb-rev__dlgtext" data-dlg-text></p>
+      <p class="clehb-rev__dlgwho"><b id="clehb-rev-dlg-name" data-dlg-name></b> <small data-dlg-when></small></p>
+      <a class="clehb-rev__dlglink" href="https://g.page/r/CQudjZXf1KbQEAE" data-dlg-link target="_blank" rel="noopener" hidden>View this review on Google</a>
+    </div>
+  </dialog>
+</section>
+
+<style>
+.clehb-rev{--cr-card:#fff;--cr-ink:#0b0b0d;--cr-mute:#655f52;--cr-gold:#a87908;--cr-gold2:#d4a62a;--cr-gold3:#f0d470;--cr-line:rgba(212,166,42,.18);background:linear-gradient(180deg,#f7f3e8 0%,#ffffff 100%);padding:84px 20px;font-family:Arial,Helvetica,sans-serif;color:var(--cr-ink)}
+.clehb-rev *{box-sizing:border-box}
+.clehb-rev__wrap{max-width:1140px;margin:0 auto;text-align:center}
+.clehb-rev__eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;padding:9px 14px;border:1px solid var(--cr-line);border-radius:999px;background:rgba(255,255,255,.94);color:var(--cr-ink);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 6px 18px rgba(0,0,0,.04)}
+.clehb-rev__dot{width:8px;height:8px;flex:0 0 8px;border-radius:999px;background:linear-gradient(135deg,var(--cr-gold3),var(--cr-gold));box-shadow:0 0 0 6px rgba(212,166,42,.12)}
+.clehb-rev__title{margin:0 auto 18px;max-width:760px;font-size:clamp(28px,3.6vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.03em;color:var(--cr-ink)}
+.clehb-rev__title em{color:var(--cr-gold2);font-style:italic}
+.clehb-rev__score{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;background:#fff;border:1px solid var(--cr-line);border-radius:999px;padding:9px 18px;color:var(--cr-ink);text-decoration:none;font-size:15px;box-shadow:0 2px 10px rgba(22,20,18,.05)}
+.clehb-rev__score:hover{border-color:var(--cr-gold2)}
+.clehb-rev__g{width:24px;height:24px;border-radius:50%;background:#fff;border:1px solid #ddd;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#4285f4;font-family:Arial,sans-serif}
+.clehb-rev__stars{color:#f5b301;letter-spacing:2px;font-size:16px;line-height:1}
+
+/* carousel */
+.clehb-rev__carousel{position:relative;margin-top:40px;text-align:left}
+.clehb-rev__track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 6px 34px;margin:0 -6px -16px;scroll-padding-inline:6px;scrollbar-width:none;outline:none}
+.clehb-rev__track::-webkit-scrollbar{display:none}
+.clehb-rev__track:focus-visible{box-shadow:0 0 0 2px var(--cr-gold2);border-radius:18px}
+.clehb-rev__card{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;margin:0;background:var(--cr-card);border:1px solid var(--cr-line);border-top:3px solid var(--cr-gold2);border-radius:18px;padding:24px 22px 20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 22px rgba(0,0,0,.06)}
+.clehb-rev__card blockquote{margin:0;font-size:15.8px;line-height:1.75;color:#4f493f;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.clehb-rev__more{align-self:flex-start;margin-top:-4px;background:none;border:0;padding:0;font:inherit;font-size:14px;font-weight:700;color:var(--cr-gold);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.clehb-rev__more:hover{color:var(--cr-ink)}
+.clehb-rev__card figcaption{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--cr-line)}
+.clehb-rev__card figcaption b{display:block;font-size:15px;color:var(--cr-ink)}
+.clehb-rev__card figcaption small{display:block;font-size:13px;color:var(--cr-mute)}
+.clehb-rev__av{width:40px;height:40px;flex:0 0 40px;border-radius:50%;background:var(--cr-ink);color:var(--cr-gold2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;overflow:hidden}
+.clehb-rev__av img{width:40px;height:40px;object-fit:cover;display:block}
+.clehb-rev__nav{position:absolute;top:calc(50% - 30px);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--cr-line);background:#fff;color:var(--cr-ink);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center;padding:0 0 4px}
+.clehb-rev__nav--prev{left:-22px}.clehb-rev__nav--next{right:-22px}
+.clehb-rev__nav:hover{border-color:var(--cr-gold2)}
+.clehb-rev__nav[disabled]{opacity:.35;cursor:default}
+.clehb-rev__dots{display:flex;justify-content:center;gap:4px;margin-top:6px}
+.clehb-rev__dots button{width:24px;height:24px;min-width:24px;border:0;padding:0;margin:0;background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.clehb-rev__dots button::before{content:"";display:block;width:10px;height:10px;border-radius:999px;background:rgba(168,121,8,.25);transition:width .2s ease,background .2s ease}
+.clehb-rev__dots button[aria-selected="true"]{width:34px}
+.clehb-rev__dots button[aria-selected="true"]::before{width:26px;background:var(--cr-gold)}
+.clehb-rev__dots button:focus-visible{outline:2px solid var(--cr-gold);outline-offset:2px;border-radius:999px}
+.clehb-rev button:focus-visible,.clehb-rev a:focus-visible{outline:2px solid var(--cr-gold);outline-offset:3px}
+
+/* full review popup */
+.clehb-rev__dlg{border:0;border-radius:18px;padding:0;max-width:560px;width:calc(100% - 32px);box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.clehb-rev__dlg::backdrop{background:rgba(11,11,13,.6)}
+.clehb-rev__dlgin{position:relative;padding:34px 28px 26px;border-top:3px solid var(--cr-gold2);text-align:left;font-family:Arial,Helvetica,sans-serif;color:var(--cr-ink)}
+.clehb-rev__dlgx{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--cr-mute)}
+.clehb-rev__dlgtext{margin:16px 0;font-size:16.5px;line-height:1.75;color:#4f493f;white-space:pre-line}
+.clehb-rev__dlgwho{margin:0;font-size:15px}.clehb-rev__dlgwho small{color:var(--cr-mute)}
+.clehb-rev__dlglink{display:inline-block;margin-top:14px;color:var(--cr-gold);font-weight:700;font-size:14px}
+.clehb-rev__dlglink[hidden]{display:none}
+
+.clehb-rev__map{margin:36px 0 0;background:#fff;border:1px solid var(--cr-line);border-top:3px solid var(--cr-gold2);border-radius:18px;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.06);text-align:left}
+.clehb-rev__maphead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--cr-line)}
+.clehb-rev__mapt{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:800;color:var(--cr-ink)}
+.clehb-rev__maphead a{color:var(--cr-gold);font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap}
+.clehb-rev__maphead a:hover{color:var(--cr-ink)}
+.clehb-rev__mapload{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:420px;padding:20px;text-align:center;color:var(--cr-ink);
+  background-color:#f3efe4;background-image:linear-gradient(rgba(168,121,8,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(168,121,8,.08) 1px,transparent 1px);background-size:44px 44px}
+.clehb-rev__mapload b{font-size:18px;font-weight:800}
+.clehb-rev__mapload > span{font-size:14px;color:#5b5448}
+.clehb-rev__pin{color:var(--cr-gold2);margin-bottom:4px}
+.clehb-rev__mapbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.clehb-rev__mapshow{background:linear-gradient(135deg,var(--cr-gold3),var(--cr-gold));color:#14110b;border:0;border-radius:10px;padding:12px 20px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
+.clehb-rev__mapbtns a{display:inline-flex;align-items:center;padding:12px 18px;border:1px solid var(--cr-line);border-radius:10px;background:#fff;color:var(--cr-ink);font-weight:700;font-size:14px;text-decoration:none}
+.clehb-rev__mapshow:focus-visible,.clehb-rev__mapbtns a:focus-visible{outline:2px solid var(--cr-gold);outline-offset:2px}
+.clehb-rev__map iframe{display:block;width:100%;height:420px;border:0}
+.clehb-rev__foot{margin-top:36px}
+.clehb-rev__btn{display:inline-block;background:linear-gradient(135deg,var(--cr-gold3),var(--cr-gold2) 50%,var(--cr-gold));color:#0b0b0d;font-weight:800;text-decoration:none;padding:14px 26px;border-radius:8px;font-size:16px;box-shadow:0 4px 14px rgba(212,166,42,.3)}
+.clehb-rev__btn:hover{filter:brightness(1.05)}
+.clehb-rev__foot p{margin:12px 0 0;font-size:13px;color:var(--cr-mute)}
+@media (max-width:1180px){.clehb-rev__nav--prev{left:-8px}.clehb-rev__nav--next{right:-8px}}
+@media (max-width:960px){.clehb-rev__card{flex-basis:calc((100% - 22px)/2)}}
+@media (max-width:640px){.clehb-rev{padding:52px 16px}.clehb-rev__carousel{margin-top:28px}.clehb-rev__track{gap:14px}.clehb-rev__card{flex-basis:86%}.clehb-rev__card blockquote{font-size:15px}.clehb-rev__nav{display:none}.clehb-rev__map iframe,.clehb-rev__mapload{height:320px}.clehb-rev__maphead{padding:12px 16px}}
+@media (prefers-reduced-motion:reduce){.clehb-rev__track{scroll-behavior:auto}}
+</style>
+
+<script>
+(function () {
+  /* ---- Optional live Google reviews. Leave empty to show only the static reviews above. ---- */
+  var MAPS_KEY = '';        // Maps JavaScript API key (restricted to clehomebuyers.com)
+  var PLACE_ID = '';        // starts with ChIJ...
+  /* ------------------------------------------------------------------------------------------ */
+
+  var root = document.getElementById('reviews');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+  var track = root.querySelector('.clehb-rev__track');
+  var prev = root.querySelector('.clehb-rev__nav--prev');
+  var next = root.querySelector('.clehb-rev__nav--next');
+  var dotsBox = root.querySelector('.clehb-rev__dots');
+  var dlg = root.querySelector('.clehb-rev__dlg');
+
+  function cards() { return Array.prototype.slice.call(track.querySelectorAll('.clehb-rev__card')); }
+  function perView() { var c = cards()[0]; return c ? Math.max(1, Math.round(track.clientWidth / (c.offsetWidth + 14))) : 1; }
+  function pages() { return Math.max(1, Math.ceil(cards().length / perView())); }
+  function page() { var c = cards()[0]; if (!c) return 0; var step = (c.offsetWidth + parseFloat(getComputedStyle(track).columnGap || 22)) * perView(); return Math.min(pages() - 1, Math.round(track.scrollLeft / step)); }
+  function goTo(p) { var c = cards()[Math.min(cards().length - 1, p * perView())]; if (c) track.scrollTo({ left: c.offsetLeft - track.offsetLeft, behavior: 'smooth' }); }
+
+  function buildDots() {
+    dotsBox.innerHTML = '';
+    for (var i = 0; i < pages(); i++) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('role', 'tab');
+      b.setAttribute('aria-label', 'Reviews page ' + (i + 1));
+      (function (n) { b.addEventListener('click', function () { goTo(n); }); })(i);
+      dotsBox.appendChild(b);
+    }
+    update();
+  }
+  function update() {
+    var p = page(), max = track.scrollWidth - track.clientWidth - 2;
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft >= max;
+    Array.prototype.forEach.call(dotsBox.children, function (d, i) { d.setAttribute('aria-selected', String(i === p)); });
+  }
+  prev.addEventListener('click', function () { goTo(Math.max(0, page() - 1)); });
+  next.addEventListener('click', function () { goTo(Math.min(pages() - 1, page() + 1)); });
+  track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
+  });
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { buildDots(); addMoreButtons(); }, 150); });
+
+  /* "Read full review" popup */
+  function openFull(card) {
+    var q = card.querySelector('blockquote');
+    dlg.querySelector('[data-dlg-stars]').textContent = card.querySelector('.clehb-rev__stars').textContent;
+    dlg.querySelector('[data-dlg-text]').textContent = card.dataset.full || q.textContent;
+    dlg.querySelector('[data-dlg-name]').textContent = card.dataset.author || '';
+    dlg.querySelector('[data-dlg-when]').textContent = card.dataset.when || 'Google review';
+    var link = dlg.querySelector('[data-dlg-link]');
+    link.href = card.dataset.link || root.querySelector('.clehb-rev__score').href;
+    link.textContent = card.dataset.link ? 'View this review on Google' : 'See all reviews on Google';
+    link.hidden = false;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  dlg.querySelector('.clehb-rev__dlgx').addEventListener('click', function () { dlg.close ? dlg.close() : dlg.removeAttribute('open'); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
+
+  function addMoreButtons() {
+    cards().forEach(function (card) {
+      var q = card.querySelector('blockquote');
+      var btn = card.querySelector('.clehb-rev__more');
+      var cut = q.scrollHeight > q.clientHeight + 2;
+      if (cut && !btn) {
+        btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'clehb-rev__more'; btn.textContent = 'Read full review';
+        btn.addEventListener('click', function () { openFull(card); });
+        card.insertBefore(btn, card.querySelector('figcaption'));
+      } else if (!cut && btn) { btn.remove(); }
+    });
+  }
+
+  /* Live Google reviews (only if configured): added in front of the static ones, no duplicates */
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function stars(n) { var s = ''; for (var i = 0; i < Math.round(n || 0); i++) s += '★'; return s; }
+  function shortName(n) { var p = (n || '').trim().split(/\s+/); return p.length > 1 ? p[0] + ' ' + p[p.length - 1].charAt(0) + '.' : (p[0] || 'Google user'); }
+
+  function addLive(place) {
+    if (place.rating) root.querySelector('[data-rev-rating]').textContent = place.rating.toFixed(1);
+    if (place.userRatingCount) Array.prototype.forEach.call(root.querySelectorAll('[data-rev-count]'), function (s) { s.textContent = place.userRatingCount; });
+    var existing = cards().map(function (c) { return (c.dataset.author || '').toLowerCase(); });
+    var first = track.firstElementChild;
+    (place.reviews || []).forEach(function (r) {
+      var a = r.authorAttribution || {};
+      var name = shortName(a.displayName);
+      if (!r.text || existing.indexOf(name.toLowerCase()) > -1) return;
+      var fig = el('figure', 'clehb-rev__card');
+      fig.dataset.author = name; fig.dataset.full = r.text;
+      fig.dataset.when = r.relativePublishTimeDescription ? 'Google review · ' + r.relativePublishTimeDescription : 'Google review';
+      if (a.uri) fig.dataset.link = a.uri;
+      var st = el('div', 'clehb-rev__stars', stars(r.rating)); st.setAttribute('aria-label', r.rating + ' stars');
+      var q = el('blockquote', null, '“' + r.text + '”');
+      var cap = el('figcaption'), av = el('span', 'clehb-rev__av');
+      if (a.photoURI) { var img = el('img'); img.src = a.photoURI; img.alt = ''; img.width = 40; img.height = 40; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; av.appendChild(img); }
+      else av.textContent = name.charAt(0);
+      var who = el('span'); who.appendChild(el('b', null, name)); who.appendChild(el('small', null, r.relativePublishTimeDescription || 'Google review'));
+      cap.appendChild(av); cap.appendChild(who);
+      fig.appendChild(st); fig.appendChild(q); fig.appendChild(cap);
+      track.insertBefore(fig, first);
+    });
+    buildDots(); addMoreButtons(); track.scrollLeft = 0;
+  }
+
+  function loadLive() {
+    if (!MAPS_KEY || !PLACE_ID) return;
+    window.gm_authFailure = function () {}; // bad key / quota: keep the static reviews, show nothing broken
+    window.__clehbRevInit = function () {
+      google.maps.importLibrary('places').then(function (lib) {
+        var p = new lib.Place({ id: PLACE_ID, requestedLanguage: 'en' });
+        return p.fetchFields({ fields: ['rating', 'userRatingCount', 'reviews'] }).then(function () { addLive(p); });
+      }).catch(function () {});
+    };
+    var s = document.createElement('script');
+    s.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(MAPS_KEY) + '&v=weekly&loading=async&callback=__clehbRevInit';
+    s.async = true; document.head.appendChild(s);
+  }
+
+  buildDots(); addMoreButtons();
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); loadLive(); } }, { rootMargin: '300px 0px' });
+    io.observe(root);
+  } else loadLive();
+})();
+
+/* 2026-11-11: map loads only when the visitor asks (saves ~1 MB of Google Maps code on page load) */
+(function () {
+  document.querySelectorAll('.clehb-rev__mapload').forEach(function (box) {
+    var btn = box.querySelector('.clehb-rev__mapshow'); if (!btn) return;
+    btn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = box.getAttribute('data-map-src'); f.title = 'CLE Home Buyers on Google Maps';
+      f.setAttribute('allowfullscreen', ''); f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      box.replaceWith(f); f.focus && f.focus();
+    });
+  });
+})();
+</script>

@@ -1,0 +1,560 @@
+page,device,element,tag,href,where,outcome,detail,problem,popup_form_status,closes_with
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,GET FREE VALUATION,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,GET FREE VALUATION →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,cgModal,,200,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Explore selling options ↓,a,#selling-options,page,SCROLLS,0 → 628px (#selling-options),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Get Free Valuation →,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Get a direct offer →,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Get Your Free Professional Valuation,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Your 3 selling options,a,#selling-options,page,SCROLLS,335 → 628px (#selling-options),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,How values are calculated,a,#home-values,page,SCROLLS,628 → 1864px (#home-values),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,The selling process,a,#selling-process,page,SCROLLS,416 → 2688px (#selling-process),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,5 mistakes to avoid,a,#costly-mistakes,page,SCROLLS,459 → 3548px (#costly-mistakes),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,When direct sales make sense,a,#direct-sale,page,SCROLLS,502 → 4490px (#direct-sale),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Get Free Valuation,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,desktop,Get Free Valuation,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,GET FREE VALUATION,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,GET FREE VALUATION →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,Get a Clear Home Valuation,button,,page,OPENS POPUP,cv2Modal,,200,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,See what impacts value ↓,a,#value-factors,page,SCROLLS,0 → 830px (#value-factors),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,Get Free Valuation →,button,,page,OPENS POPUP,cv2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,See your options →,button,,page,OPENS POPUP,cv2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,"Get a Clear, Data-Backed Valuation",button,,page,OPENS POPUP,cv2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,The 6 key value factors,a,#value-factors,page,SCROLLS,538 → 830px (#value-factors),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,Why online estimates fall short,a,#online-estimates,page,SCROLLS,830 → 2924px (#online-estimates),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,Get your free valuation,a,#valuation,page,SCROLLS,620 → 3730px (#valuation),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,Get Free Valuation,button,,page,OPENS POPUP,cv2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,desktop,Get Free Valuation,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/,desktop,How It Works,a,#how-it-works,page,SCROLLS,0 → 1202px (#how-it-works),,,
+https://clehomebuyers.com/,desktop,About Us,a,#about,page,SCROLLS,1202 → 3850px (#about),,,
+https://clehomebuyers.com/,desktop,Market Hub,a,#market-hub,page,SCROLLS,3850 → 5672px (#market-hub),,,
+https://clehomebuyers.com/,desktop,GET MY OFFER,a,#how-it-works,page,SCROLLS,5672 → 1202px (#how-it-works),,,
+https://clehomebuyers.com/,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbModal,,200,Esc
+https://clehomebuyers.com/,desktop,Get My Valuation →,button,,page,OPENS POPUP,chbModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/,desktop,Get Your Free Valuation,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/,desktop,Get My Free Valuation,button,,page,OPENS POPUP,chbProcModal,,200,Esc
+https://clehomebuyers.com/,desktop,‹,button,,page,DISABLED,"disabled at this point (e.g. ""previous"" on the first slide)",,,
+https://clehomebuyers.com/,desktop,›,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,desktop,Reviews page 1,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,desktop,Reviews page 2,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,desktop,Show map,button,,page,CHANGES CONTENT,"1 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/,desktop,×,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbCtaModal,,200,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,GET FREE VALUATION,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,GET FREE VALUATION →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get Cash Offer or Valuation,button,,page,OPENS POPUP,cs2Modal,,200,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Compare both options ↓,a,#comparison,page,SCROLLS,0 → 1776px (#comparison),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get Free Offer or Valuation →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get my cash offer →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get my valuation →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get my cash offer →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Compare my options →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,"Get Started — Free, No Obligation",button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Cash vs traditional breakdown,a,#options,page,SCROLLS,314 → 605px (#options),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Side-by-side comparison,a,#comparison,page,SCROLLS,605 → 1776px (#comparison),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Which option is right for you,a,#which-option,page,SCROLLS,396 → 2587px (#which-option),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Choose your path,a,#paths,page,SCROLLS,440 → 3138px (#paths),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get Free Offer or Valuation,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,desktop,Get Cash Offer or Valuation,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,inhFormModal,,200,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,inhFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,inhFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,GET MY FREE AS-IS OFFER,button,,page,OPENS POPUP,casFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,START STEP ONE — FREE OFFER,button,,page,OPENS POPUP,casFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,GET MY FREE AS-IS OFFER,button,,page,OPENS POPUP,casFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,Get My Free As-Is Offer →,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,rntFormModal,,200,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,PRICE MY RENTAL PORTFOLIO,button,,page,OPENS POPUP,rntFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,rntFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-rental-property-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,repFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,repFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,repFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,GET MY CONFIDENTIAL CASH OFFER,button,,page,OPENS POPUP,fclFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,Missed payments,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,Got court papers,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,Case in court,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,Sale date set,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,"Sale held, not confirmed",button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,GET MY CONFIDENTIAL CASH OFFER,button,,page,OPENS POPUP,fclFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,GET THE ESTATE A CASH OFFER,button,,page,OPENS POPUP,prbFormModal,,200,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,GET THE ESTATE A CASH OFFER,button,,page,OPENS POPUP,prbFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-probate-house-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,GET OUR FREE CASH OFFER,button,,page,OPENS POPUP,dvcFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,GET OUR FREE CASH OFFER,button,,page,OPENS POPUP,dvcFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,vacFormModal,,200,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,vacFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,Get My Cash Offer,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/service-areas,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/service-areas,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/service-areas,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/service-areas,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/service-areas,desktop,Tremont,a,#area-tremont,page,SCROLLS,0 → 766px (#area-tremont),,,
+https://clehomebuyers.com/service-areas,desktop,Ohio City,a,#area-ohio-city,page,SCROLLS,60 → 766px (#area-ohio-city),,,
+https://clehomebuyers.com/service-areas,desktop,Lakewood,a,#area-lakewood,page,SCROLLS,60 → 766px (#area-lakewood),,,
+https://clehomebuyers.com/service-areas,desktop,Parma,a,#area-parma,page,SCROLLS,60 → 1315px (#area-parma),,,
+https://clehomebuyers.com/service-areas,desktop,Brook Park,a,#area-brook-park,page,SCROLLS,60 → 1315px (#area-brook-park),,,
+https://clehomebuyers.com/service-areas,desktop,Brooklyn,a,#area-brooklyn,page,SCROLLS,60 → 1315px (#area-brooklyn),,,
+https://clehomebuyers.com/service-areas,desktop,How we value,a,#how-we-value,page,SCROLLS,60 → 1987px (#how-we-value),,,
+https://clehomebuyers.com/service-areas,desktop,FAQ,a,#areas-faq,page,SCROLLS,60 → 3055px (#areas-faq),,,
+https://clehomebuyers.com/service-areas,desktop,Which Cleveland neighborhoods does CLE Home Buyers buy houses in?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,desktop,Do you buy houses outside these neighborhoods?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,desktop,Does my neighborhood change what my house is worth?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,desktop,Which Cleveland neighborhoods are growing fastest?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,desktop,How long does it take to sell a house in Cleveland?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,desktop,Do you buy houses that need repairs?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,desktop,Get Free Valuation,button,,page,OPENS POPUP,chbInnerModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,Get My Cash Offer,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,How fast can I sell my house in Tremont? +,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,Do I need to make any repairs before selling? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,How do you determine my cash offer? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,Are there any fees or commissions? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,What if I have tenants or an occupied property? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,desktop,Start My Free Offer,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/educational-resources,desktop,GET MY OFFER,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/educational-resources,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/educational-resources,desktop,GET MY FREE OFFER →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/educational-resources,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/educational-resources,desktop,Selling guides,a,#seller-guides,page,SCROLLS,0 → 537px (#seller-guides),,,
+https://clehomebuyers.com/educational-resources,desktop,Guides by situation,a,#by-situation,page,SCROLLS,518 → 1303px (#by-situation),,,
+https://clehomebuyers.com/educational-resources,desktop,Market updates,a,#market-updates,page,SCROLLS,88 → 2149px (#market-updates),,,
+https://clehomebuyers.com/educational-resources,desktop,Your neighborhood,a,#neighborhoods,page,SCROLLS,88 → 3107px (#neighborhoods),,,
+https://clehomebuyers.com/educational-resources,desktop,Seller FAQ,a,#seller-faq,page,SCROLLS,88 → 3788px (#seller-faq),,,
+https://clehomebuyers.com/educational-resources,desktop,How long does it take to sell a house in Cleveland?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,desktop,When is the best time to sell a house in Cleveland?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,desktop,What affects my home’s value the most?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,desktop,Is a cash offer always lower than listing?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,desktop,Do I have to make repairs before selling?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,desktop,Which areas does CLE Home Buyers serve?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,desktop,,a,#neighborhoods,page,SCROLLS,4780 → 3107px (#neighborhoods),,,
+https://clehomebuyers.com/educational-resources,desktop,Get Free Valuation,button,,page,OPENS POPUP,chbInnerModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Get My Ohio City Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Get My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Get My Cash Offer →,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Get My As-Is Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Start My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,How fast can I sell my house in Ohio City?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Should I restore my historic home before selling?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,What about historic district restrictions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Are there fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,desktop,Request My Ohio City Offer Today →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Get My Lakewood Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Get My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Get My Cash Offer →,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Get My As-Is Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Start My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,How fast can I sell my house in Lakewood?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Should I renovate before selling my Lakewood home?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,What if my house needs repairs?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Are there fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Request My Lakewood Offer Today →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Get My Brook Park Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Get My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Get My Cash Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Get My As-Is Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Start My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,How fast can I sell my house in Brook Park?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Does airport proximity affect my home value?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,What if my house needs major repairs?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Are there fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brook-park,desktop,Request My Brook Park Offer Today →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Get My Cash Offer →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Get Started →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Get My Brooklyn Home Evaluation →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Get My Cash Offer →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Start My Free Offer →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,"How fast can I sell my house in Brooklyn, OH?",button,,page,SCROLLS,9707 → 9887px,,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Do I need to make repairs before selling?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Are there any fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,How do you determine my offer?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,desktop,Request My Free Cash Offer →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Get My Cash Offer →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Get My Free Parma Evaluation →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Get My Cash Offer →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Get My As-Is Offer →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Start My Free Evaluation →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-parma,desktop,How fast can I sell my house in Parma?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Should I make repairs before selling my Parma home?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Do you charge fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-parma,desktop,How do you determine my offer?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-parma,desktop,Request My Free Parma Offer →,button,,page,OPENS POPUP,mOverlay,,200,Esc
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,GET A FREE HOME VALUATION,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,EXPLORE THIS OPTION,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,GET A DIRECT OFFER,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,Is 2026 a good time to sell a house in Cleveland? +,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,Are home prices dropping in Cleveland? +,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,How long does it take to sell a house in Cleveland? +,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,Should I renovate before selling my Cleveland home? +,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,How do I know my Cleveland home's true market value? +,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,What if my Cleveland home needs significant repairs? +,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,REQUEST MY FREE ANALYSIS →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/cleveland-housing-market-trends-2026,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,FIND OUT MY TIMELINE →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,EXPLORE THIS PATH,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,GET A DIRECT OFFER,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,What is the average time to sell a house in Cleveland? +,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,Why is my house not selling in Cleveland? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,Can I sell my Cleveland house faster without listing it? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,Does lowering the price help sell a Cleveland home faster? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,REQUEST MY FREE EVALUATION →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/how-long-do-homes-take-to-sell-in-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,FIND MY BEST STRATEGY →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,EXPLORE THIS OPTION,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,GET A DIRECT OFFER,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,What is the best month to sell a house in Cleveland? +,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,Is it better to sell in winter or summer in Cleveland? +,button,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,Should I wait until spring to sell my Cleveland home? +,button,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,Does timing really affect home price in Cleveland? +,button,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,Can I sell my Cleveland home quickly regardless of season? +,button,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,REQUEST MY FREE EVALUATION →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/best-time-to-sell-a-house-in-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,SEE MY HOME'S POSITION →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,FIND MY PROPERTY'S POSITION →,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,"Which Cleveland, Ohio neighborhoods are increasing in value? +",button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,"Is Cleveland, Ohio real estate growing in 2026? +",button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,Should I invest in up-and-coming Cleveland neighborhoods? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,Do all homes increase in value in growing Cleveland neighborhoods? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,REQUEST MY FREE EVALUATION →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/cleveland-neighborhoods-growing-fastest,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,GET MY REAL HOME VALUE →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,1 BIGGEST VALUE DRIVER Property Condition −,div,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,"2 MICRO-MARKETS MATTER Location Within Cleveland, Ohio +",div,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,3 THE MARKET'S MEASURING STICK Comparable Sales (Comps) +,div,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,4 THE MARKET CONTEXT Buyer Demand & Market Conditions +,div,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,5 THE HIDDEN DRIVER Pricing Strategy +,div,,page,CHANGES CONTENT,"12 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,EXPLORE THIS OPTION,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,GET A DIRECT OFFER,button,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,What increases home value the most in Cleveland? +,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,Do renovations always increase home value in Cleveland? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,How accurate are Zillow estimates for Cleveland homes? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,How do I determine my home's real value in Cleveland? +,button,,page,CHANGES CONTENT,"10 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,REQUEST MY FREE VALUATION →,button,,page,OPENS POPUP,formModal,,200,Esc
+https://clehomebuyers.com/what-affects-home-value-in-cleveland,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbFooterFormModal,,200,Esc
+http://clehomebuyers.com/,desktop,How It Works,a,#how-it-works,page,SCROLLS,0 → 1202px (#how-it-works),,,
+http://clehomebuyers.com/,desktop,About Us,a,#about,page,SCROLLS,0 → 3850px (#about),,,
+http://clehomebuyers.com/,desktop,Market Hub,a,#market-hub,page,SCROLLS,0 → 5640px (#market-hub),,,
+http://clehomebuyers.com/,desktop,GET MY OFFER,a,#how-it-works,page,SCROLLS,0 → 1202px (#how-it-works),,,
+http://clehomebuyers.com/,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+http://clehomebuyers.com/,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+http://clehomebuyers.com/,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbModal,,200,Esc
+http://clehomebuyers.com/,desktop,Get My Valuation →,button,,page,OPENS POPUP,chbModal,,200,Esc
+http://clehomebuyers.com/,desktop,Get Your Free Valuation,button,,page,HIDDEN,not visible on desktop,,,
+http://clehomebuyers.com/,desktop,Get My Free Valuation,button,,page,OPENS POPUP,chbProcModal,,200,Esc
+http://clehomebuyers.com/,desktop,‹,button,,page,DISABLED,"disabled at this point (e.g. ""previous"" on the first slide)",,,
+http://clehomebuyers.com/,desktop,›,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+http://clehomebuyers.com/,desktop,Reviews page 1,button,,page,NO VISIBLE EFFECT,,"click did nothing visible (no popup, scroll, navigation or toggle)",,
+http://clehomebuyers.com/,desktop,Reviews page 2,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+http://clehomebuyers.com/,desktop,Show map,button,,page,CHANGES CONTENT,"1 change(s) in this section (tab, slider, accordion or map)",,,
+http://clehomebuyers.com/,desktop,×,button,,page,HIDDEN,not visible on desktop,,,
+http://clehomebuyers.com/,desktop,Get Your Free Valuation,button,,page,OPENS POPUP,chbCtaModal,,200,Esc
+https://clehomebuyers.com/privacy_policy,desktop,GET FREE VALUATION,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/privacy_policy,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/privacy_policy,desktop,GET FREE VALUATION →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/privacy_policy,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/terms_conditions,desktop,GET FREE VALUATION,button,,page,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/terms_conditions,desktop,,button,,menu button,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/terms_conditions,desktop,GET FREE VALUATION →,button,,mobile menu,HIDDEN,mobile menu not used on desktop,,,
+https://clehomebuyers.com/terms_conditions,desktop,,div,,page,HIDDEN,not visible on desktop,,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get Free Valuation,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,GET FREE VALUATION →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get Your Free Valuation,button,,page,OPENS POPUP,cgModal,,200,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Explore selling options ↓,a,#selling-options,page,SCROLLS,0 → 2169px (#selling-options),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get Free Valuation →,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get a direct offer →,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get Your Free Professional Valuation,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Your 3 selling options,a,#selling-options,page,SCROLLS,1062 → 2169px (#selling-options),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,How values are calculated,a,#home-values,page,SCROLLS,1100 → 4232px (#home-values),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,The selling process,a,#selling-process,page,SCROLLS,1143 → 5611px (#selling-process),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,5 mistakes to avoid,a,#costly-mistakes,page,SCROLLS,1186 → 6736px (#costly-mistakes),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,When direct sales make sense,a,#direct-sale,page,SCROLLS,1230 → 7926px (#direct-sale),,,
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get Free Valuation,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/how-to-sell-house-cleveland,mobile,Get Free Valuation,button,,page,OPENS POPUP,cgModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Get Free Valuation,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,GET FREE VALUATION →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Get a Clear Home Valuation,button,,page,OPENS POPUP,cv2Modal,,200,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,See what impacts value ↓,a,#value-factors,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Get Free Valuation →,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,See your options →,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,"Get a Clear, Data-Backed Valuation",button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,The 6 key value factors,a,#value-factors,page,SCROLLS,1407 → 2465px (#value-factors),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Why online estimates fall short,a,#online-estimates,page,SCROLLS,1445 → 5511px (#online-estimates),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Get your free valuation,a,#valuation,page,SCROLLS,1489 → 6720px (#valuation),,,
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Get Free Valuation,button,,page,OPENS POPUP,cv2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/what-determines-your-home-value-in-cleveland,mobile,Get Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/,mobile,How It Works,a,#how-it-works,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,About Us,a,#about,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Market Hub,a,#market-hub,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Get My Offer,a,#how-it-works,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Get Your Free Valuation,button,,page,OPENS POPUP,chbModal,,200,Esc
+https://clehomebuyers.com/,mobile,Get My Valuation →,button,,page,OPENS POPUP,chbModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/,mobile,Get Your Free Valuation,button,,page,OPENS POPUP,chbModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/,mobile,Get My Free Valuation,button,,page,OPENS POPUP,chbProcModal,,200,Esc
+https://clehomebuyers.com/,mobile,‹,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Read full review,button,,page,OPENS POPUP,clehb-rev__dlg,,,Esc
+https://clehomebuyers.com/,mobile,›,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Reviews page 1,button,,page,NO VISIBLE EFFECT,,"click did nothing visible (no popup, scroll, navigation or toggle)",,
+https://clehomebuyers.com/,mobile,Reviews page 2,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,mobile,Reviews page 3,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,mobile,Reviews page 4,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,mobile,Reviews page 5,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,mobile,Reviews page 6,button,,page,SLIDES,carousel/strip scrolled sideways,,,
+https://clehomebuyers.com/,mobile,Show map,button,,page,CHANGES CONTENT,"1 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/,mobile,×,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/,mobile,Get Your Free Valuation,button,,page,OPENS POPUP,chbCtaModal,,200,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get Free Valuation,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,GET FREE VALUATION →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get Cash Offer or Valuation,button,,page,OPENS POPUP,cs2Modal,,200,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Compare both options ↓,a,#comparison,page,SCROLLS,0 → 4359px (#comparison),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get Free Offer or Valuation →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get my cash offer →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get my valuation →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get my cash offer →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Compare my options →,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,"Get Started — Free, No Obligation",button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Cash vs traditional breakdown,a,#options,page,SCROLLS,1288 → 2391px (#options),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Side-by-side comparison,a,#comparison,page,SCROLLS,1326 → 4359px (#comparison),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Which option is right for you,a,#which-option,page,SCROLLS,1370 → 5206px (#which-option),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Choose your path,a,#paths,page,SCROLLS,1414 → 5936px (#paths),,,
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get Free Offer or Valuation,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/cash-vs-traditional-sale,mobile,Get Cash Offer or Valuation,button,,page,OPENS POPUP,cs2Modal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,inhFormModal,,200,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,inhFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,inhFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-inherited-house-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,GET MY FREE AS-IS OFFER,button,,page,OPENS POPUP,casFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,START STEP ONE — FREE OFFER,button,,page,OPENS POPUP,casFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,GET MY FREE AS-IS OFFER,button,,page,OPENS POPUP,casFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,GET MY FREE AS-IS OFFER →,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-as-is-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,rntFormModal,,200,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,PRICE MY RENTAL PORTFOLIO,button,,page,OPENS POPUP,rntFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,rntFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-rental-property-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,repFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,repFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,repFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-needs-repairs-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,GET MY CONFIDENTIAL CASH OFFER,button,,page,OPENS POPUP,fclFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Missed payments,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Got court papers,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Case in court,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Sale date set,button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,"Sale held, not confirmed",button,,page,CHANGES CONTENT,"14 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,GET MY CONFIDENTIAL CASH OFFER,button,,page,OPENS POPUP,fclFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-foreclosure-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,GET THE ESTATE A CASH OFFER,button,,page,OPENS POPUP,prbFormModal,,200,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,GET THE ESTATE A CASH OFFER,button,,page,OPENS POPUP,prbFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-probate-house-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,GET OUR FREE CASH OFFER,button,,page,OPENS POPUP,dvcFormModal,,200,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,GET OUR FREE CASH OFFER,button,,page,OPENS POPUP,dvcFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-house-during-divorce-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,vacFormModal,,200,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,GET MY FREE CASH OFFER,button,,page,OPENS POPUP,vacFormModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,GET MY CASH OFFER,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-vacant-house-cleveland,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/service-areas,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/service-areas,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/service-areas,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/service-areas,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/service-areas,mobile,Tremont,a,#area-tremont,page,SCROLLS,0 → 964px (#area-tremont),,,
+https://clehomebuyers.com/service-areas,mobile,Ohio City,a,#area-ohio-city,page,SCROLLS,190 → 1509px (#area-ohio-city),,,
+https://clehomebuyers.com/service-areas,mobile,Lakewood,a,#area-lakewood,page,SCROLLS,190 → 2053px (#area-lakewood),,,
+https://clehomebuyers.com/service-areas,mobile,Parma,a,#area-parma,page,SCROLLS,239 → 2572px (#area-parma),,,
+https://clehomebuyers.com/service-areas,mobile,Brook Park,a,#area-brook-park,page,SCROLLS,239 → 3065px (#area-brook-park),,,
+https://clehomebuyers.com/service-areas,mobile,Brooklyn,a,#area-brooklyn,page,SCROLLS,239 → 3583px (#area-brooklyn),,,
+https://clehomebuyers.com/service-areas,mobile,How we value,a,#how-we-value,page,SCROLLS,288 → 4301px (#how-we-value),,,
+https://clehomebuyers.com/service-areas,mobile,FAQ,a,#areas-faq,page,SCROLLS,288 → 5945px (#areas-faq),,,
+https://clehomebuyers.com/service-areas,mobile,Which Cleveland neighborhoods does CLE Home Buyers buy houses in?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,mobile,Do you buy houses outside these neighborhoods?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/service-areas,mobile,Does my neighborhood change what my house is worth?,summary,,page,SCROLLS,5945 → 6318px,,,
+https://clehomebuyers.com/service-areas,mobile,Which Cleveland neighborhoods are growing fastest?,summary,,page,SCROLLS,6318 → 6631px,,,
+https://clehomebuyers.com/service-areas,mobile,How long does it take to sell a house in Cleveland?,summary,,page,SCROLLS,6631 → 6997px,,,
+https://clehomebuyers.com/service-areas,mobile,Do you buy houses that need repairs?,summary,,page,SCROLLS,6997 → 7282px,,,
+https://clehomebuyers.com/service-areas,mobile,Get Free Valuation,button,,page,OPENS POPUP,chbInnerModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,Get My Cash Offer,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,How fast can I sell my house in Tremont? +,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,Do I need to make any repairs before selling? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,How do you determine my cash offer? +,button,,page,SCROLLS,5114 → 5017px,,,
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,Are there any fees or commissions? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,What if I have tenants or an occupied property? +,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-house-fast-tremont,mobile,Start My Free Offer,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/educational-resources,mobile,Get My Offer,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/educational-resources,mobile,Open navigation menu,button,,menu button,TOGGLES,menu opened,,,Esc
+https://clehomebuyers.com/educational-resources,mobile,GET MY FREE OFFER →,button,,mobile menu,OPENS POPUP,chbInnerModal,,200,Esc
+https://clehomebuyers.com/educational-resources,mobile,,div,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/educational-resources,mobile,Selling guides,a,#seller-guides,page,SCROLLS,0 → 689px (#seller-guides),,,
+https://clehomebuyers.com/educational-resources,mobile,Guides by situation,a,#by-situation,page,SCROLLS,194 → 2556px (#by-situation),,,
+https://clehomebuyers.com/educational-resources,mobile,Market updates,a,#market-updates,page,SCROLLS,243 → 4488px (#market-updates),,,
+https://clehomebuyers.com/educational-resources,mobile,Your neighborhood,a,#neighborhoods,page,SCROLLS,243 → 6451px (#neighborhoods),,,
+https://clehomebuyers.com/educational-resources,mobile,Seller FAQ,a,#seller-faq,page,SCROLLS,292 → 7693px (#seller-faq),,,
+https://clehomebuyers.com/educational-resources,mobile,How long does it take to sell a house in Cleveland?,summary,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/educational-resources,mobile,When is the best time to sell a house in Cleveland?,summary,,page,SCROLLS,7693 → 7972px,,,
+https://clehomebuyers.com/educational-resources,mobile,What affects my home’s value the most?,summary,,page,SCROLLS,7972 → 8284px,,,
+https://clehomebuyers.com/educational-resources,mobile,Is a cash offer always lower than listing?,summary,,page,SCROLLS,8284 → 8624px,,,
+https://clehomebuyers.com/educational-resources,mobile,Do I have to make repairs before selling?,summary,,page,SCROLLS,8624 → 8936px,,,
+https://clehomebuyers.com/educational-resources,mobile,Which areas does CLE Home Buyers serve?,summary,,page,SCROLLS,8936 → 9239px,,,
+https://clehomebuyers.com/educational-resources,mobile,,a,#neighborhoods,page,SCROLLS,9239 → 6451px (#neighborhoods),,,
+https://clehomebuyers.com/educational-resources,mobile,Get Free Valuation,button,,page,OPENS POPUP,chbInnerModal,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Get My Ohio City Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Get My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Get My Cash Offer →,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Get My As-Is Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Start My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,How fast can I sell my house in Ohio City?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Should I restore my historic home before selling?,button,,page,SCROLLS,12978 → 12902px,,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,What about historic district restrictions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Are there fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-in-ohio-city,mobile,Request My Ohio City Offer Today →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Get My Lakewood Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Get My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Get My Cash Offer →,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Get My As-Is Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Start My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,How fast can I sell my house in Lakewood?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Should I renovate before selling my Lakewood home?,button,,page,SCROLLS,12719 → 12643px,,,
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,What if my house needs repairs?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Are there fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Request My Lakewood Offer Today →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-lakewood,mobile,Get Your Free Valuation,button,,page,ERROR,,locator.click: Timeout 4000ms exceeded.,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Get My Brook Park Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Get My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Skip the Wait — Get My Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Get My Cash Offer →,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Get My As-Is Offer →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Start My Free Evaluation →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,How fast can I sell my house in Brook Park?,button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Does airport proximity affect my home value?,button,,page,SCROLLS,12450 → 12347px,,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,What if my house needs major repairs?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Are there fees or commissions?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brook-park,mobile,Request My Brook Park Offer Today →,button,,page,OPENS POPUP,modalOverlay,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,,button,,page,HIDDEN,not visible on mobile,,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Get My Cash Offer →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Get Started →,button,,page,OPENS POPUP,mOv,,200,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Get My Brooklyn Home Evaluation →,button,,page,OPENS POPUP,mOv,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Get My Cash Offer →,button,,page,OPENS POPUP,mOv,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Start My Free Offer →,button,,page,OPENS POPUP,mOv,,not loaded within 6s,Esc
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,"How fast can I sell my house in Brooklyn, OH?",button,,page,TOGGLES,accordion/expand,,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Do I need to make repairs before selling?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Are there any fees or commissions?,button,,page,SCROLLS,10926 → 10876px,,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,How do you determine my offer?,button,,page,CHANGES CONTENT,"6 change(s) in this section (tab, slider, accordion or map)",,,
+https://clehomebuyers.com/sell-home-fast-brooklyn,mobile,Request My Free Cash Offer →,button,,page,OPENS POPUP,mOv,,not loaded within 6s,Esc
